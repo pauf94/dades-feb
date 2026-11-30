@@ -1026,12 +1026,17 @@
   {
    "equip": "CB ISLA BONITA SANO SANO CATERING",
    "V": 6,
-   "D": 0
+   "D": 1
   },
   {
    "equip": "GRUPO INTERBUS ALCOBENDAS",
    "V": 5,
    "D": 1
+  },
+  {
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "V": 5,
+   "D": 2
   },
   {
    "equip": "SERNOVA RENOVABLES REAL CANOE",
@@ -1052,11 +1057,6 @@
    "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
    "V": 4,
    "D": 3
-  },
-  {
-   "equip": "MARISCOS ANTÓN CORTEGADA",
-   "V": 4,
-   "D": 2
   },
   {
    "equip": "C.B. LAS ROZAS",

@@ -578,8 +578,8 @@
    "rival": "C.B. LAS ROZAS",
    "metrica": "ritme",
    "valor": 87.74,
-   "mitjana": 79.3033,
-   "z": 1.78
+   "mitjana": 78.8229,
+   "z": 1.98
   },
   {
    "equip": "C.B. LAS ROZAS",
@@ -798,9 +798,9 @@
    "pm": 26,
    "doble_doble": true,
    "TS": 0.786,
-   "VAL_mitjana": 16.67,
-   "z": 1.57,
-   "partits_previs": 6
+   "VAL_mitjana": 17.29,
+   "z": 1.66,
+   "partits_previs": 7
   },
   {
    "id": 2524749,
@@ -898,9 +898,9 @@
    "pm": 7,
    "doble_doble": false,
    "TS": 0.768,
-   "VAL_mitjana": 10.67,
-   "z": 0.92,
-   "partits_previs": 6
+   "VAL_mitjana": 10.86,
+   "z": 0.99,
+   "partits_previs": 7
   },
   {
    "id": 2524747,
@@ -958,9 +958,9 @@
    "pm": 26,
    "doble_doble": false,
    "TS": 0.571,
-   "VAL_mitjana": 9.67,
-   "z": 1.44,
-   "partits_previs": 6
+   "VAL_mitjana": 9.86,
+   "z": 1.55,
+   "partits_previs": 7
   },
   {
    "id": 2524752,
@@ -1138,9 +1138,9 @@
    "pm": 25,
    "doble_doble": false,
    "TS": 0.674,
-   "VAL_mitjana": 5.2,
-   "z": 2.11,
-   "partits_previs": 5
+   "VAL_mitjana": 6.33,
+   "z": 1.87,
+   "partits_previs": 6
   },
   {
    "id": 2524748,
@@ -1198,9 +1198,29 @@
    "pm": 29,
    "doble_doble": true,
    "TS": 0.312,
-   "VAL_mitjana": 6.5,
-   "z": 0.81,
-   "partits_previs": 6
+   "VAL_mitjana": 5.43,
+   "z": 0.96,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524746,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "jugadora": "M. COLOM ELOSÚA",
+   "min": 27.63,
+   "PT": 5,
+   "REB": 2,
+   "AS": 5,
+   "BP": 0,
+   "T2": "2/3",
+   "T3": "0/2",
+   "TL": "1/2",
+   "VAL": 11,
+   "pm": 10,
+   "doble_doble": false,
+   "TS": 0.425,
+   "VAL_mitjana": 0.2,
+   "z": 1.92,
+   "partits_previs": 5
   },
   {
    "id": 2524747,
@@ -1318,9 +1338,9 @@
    "pm": -8,
    "doble_doble": false,
    "TS": 0.101,
-   "VAL_mitjana": 8.67,
-   "z": -2.49,
-   "partits_previs": 6
+   "VAL_mitjana": 9,
+   "z": -2.75,
+   "partits_previs": 7
   },
   {
    "id": 2524750,
@@ -1709,12 +1729,17 @@
   {
    "equip": "CB ISLA BONITA SANO SANO CATERING",
    "V": 7,
-   "D": 0
+   "D": 1
   },
   {
    "equip": "GRUPO INTERBUS ALCOBENDAS",
    "V": 6,
    "D": 1
+  },
+  {
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "V": 6,
+   "D": 2
   },
   {
    "equip": "SERNOVA RENOVABLES REAL CANOE",
@@ -1725,11 +1750,6 @@
    "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
    "V": 5,
    "D": 3
-  },
-  {
-   "equip": "MARISCOS ANTÓN CORTEGADA",
-   "V": 5,
-   "D": 2
   },
   {
    "equip": "ACEITES ABRIL ADBA SANFER",

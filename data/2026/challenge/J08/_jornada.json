@@ -59,146 +59,145 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-11-26T14:47:48.900295+00:00",
+ "generated": "2026-11-30T16:38:12.350994+00:00",
  "games": [
   {
    "id": 2524511,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "C.B. AL-QAZERES EXTREMADURA",
+    "MIPELLETYMAS B.F. LEON"
+   ],
+   "score": [
+    79,
+    63
+   ],
+   "error": null,
    "date": "28/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "C.B. AL-QAZERES EXTREMADURA - MIPELLETYMAS B.F. LEON *-* 28/11/2026 18:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524512,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "FUSTECMA NBF CASTELLÓ",
+    "MELILLA CIUDAD DEL DEPORTE LA SALLE"
+   ],
+   "score": [
+    58,
+    74
+   ],
+   "error": null,
    "date": "28/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "FUSTECMA NBF CASTELLÓ - MELILLA CIUDAD DEL DEPORTE LA SALLE *-* 28/11/2026 19:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524513,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "SPARKING TRUTH MARISTAS",
+    "SEVILLA CAJASOL GARDENSTORE BALONCESTO"
+   ],
+   "score": [
+    60,
+    64
+   ],
+   "error": null,
    "date": "28/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "SPARKING TRUTH MARISTAS - SEVILLA CAJASOL GARDENSTORE BALONCESTO *-* 28/11/2026 18:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524514,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "DOMUSA TEKNIK ISB",
+    "CLUB JOVENTUT BADALONA"
+   ],
+   "score": [
+    70,
+    74
+   ],
+   "error": null,
    "date": "28/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "DOMUSA TEKNIK ISB - CLUB JOVENTUT BADALONA *-* 28/11/2026 18:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524515,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "UNICAJA MIJAS",
+    "BOSONIT UNIBASKET"
+   ],
+   "score": [
+    67,
+    65
+   ],
+   "error": null,
    "date": "28/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "UNICAJA MIJAS - BOSONIT UNIBASKET *-* 28/11/2026 17:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524516,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "OSES CONSTRUCCION",
+    "MCR LIMA-HORTA BARCELONA"
+   ],
+   "score": [
+    102,
+    60
+   ],
+   "error": null,
    "date": "29/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "OSES CONSTRUCCION - MCR LIMA-HORTA BARCELONA *-* 29/11/2026 12:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524517,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "VALENCIA BASKET",
+    "SPAR GRAN CANARIA"
+   ],
+   "score": [
+    61,
+    63
+   ],
+   "error": null,
    "date": "28/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "VALENCIA BASKET - SPAR GRAN CANARIA *-* 28/11/2026 18:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524518,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "RECOLETAS ZAMORA",
+    "LA LAGUNA TOYOTA ADAREVA"
+   ],
+   "score": [
+    82,
+    76
+   ],
+   "error": null,
    "date": "29/11/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "RECOLETAS ZAMORA - LA LAGUNA TOYOTA ADAREVA *-* 29/11/2026 12:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   }
  ],
- "pendents": [
-  {
-   "id": 2524511,
-   "date": "28/11/2026",
-   "fila": "C.B. AL-QAZERES EXTREMADURA - MIPELLETYMAS B.F. LEON *-* 28/11/2026 18:00"
-  },
-  {
-   "id": 2524512,
-   "date": "28/11/2026",
-   "fila": "FUSTECMA NBF CASTELLÓ - MELILLA CIUDAD DEL DEPORTE LA SALLE *-* 28/11/2026 19:30"
-  },
-  {
-   "id": 2524513,
-   "date": "28/11/2026",
-   "fila": "SPARKING TRUTH MARISTAS - SEVILLA CAJASOL GARDENSTORE BALONCESTO *-* 28/11/2026 18:00"
-  },
-  {
-   "id": 2524514,
-   "date": "28/11/2026",
-   "fila": "DOMUSA TEKNIK ISB - CLUB JOVENTUT BADALONA *-* 28/11/2026 18:00"
-  },
-  {
-   "id": 2524515,
-   "date": "28/11/2026",
-   "fila": "UNICAJA MIJAS - BOSONIT UNIBASKET *-* 28/11/2026 17:30"
-  },
-  {
-   "id": 2524516,
-   "date": "29/11/2026",
-   "fila": "OSES CONSTRUCCION - MCR LIMA-HORTA BARCELONA *-* 29/11/2026 12:00"
-  },
-  {
-   "id": 2524517,
-   "date": "28/11/2026",
-   "fila": "VALENCIA BASKET - SPAR GRAN CANARIA *-* 28/11/2026 18:00"
-  },
-  {
-   "id": 2524518,
-   "date": "29/11/2026",
-   "fila": "RECOLETAS ZAMORA - LA LAGUNA TOYOTA ADAREVA *-* 29/11/2026 12:30"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }

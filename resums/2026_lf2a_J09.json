@@ -1,0 +1,1687 @@
+{
+ "jornada": 9,
+ "partits": [
+  {
+   "id": 2524753,
+   "equips": [
+    "CB ISLA BONITA SANO SANO CATERING",
+    "C.B. LAS ROZAS"
+   ],
+   "marcador": [
+    48,
+    66
+   ],
+   "data": "28/11/2026",
+   "parcials": [
+    "20/21",
+    "10/13",
+    "9/17",
+    "9/15"
+   ],
+   "metriques": [
+    {
+     "PF": 48,
+     "PR": 66,
+     "poss": 78.92,
+     "ritme": 77.42,
+     "OER": 0.6082,
+     "DER": 0.8693,
+     "eFG": 0.3173,
+     "eFG_riv": 0.4912,
+     "pRO": 0.2581,
+     "pRD": 0.8235,
+     "pBP": 0.3421,
+     "pBP_riv": 0.2239,
+     "FTr": 0.3462,
+     "t3r": 0.3077,
+     "pT2": 0.3333,
+     "pT3": 0.1875,
+     "pTL": 0.8333,
+     "pAS": 0.7333,
+     "RO": 8,
+     "BP": 27,
+     "BR": 8,
+     "AS": 11,
+     "net": -0.2611
+    },
+    {
+     "PF": 66,
+     "PR": 48,
+     "poss": 75.92,
+     "ritme": 77.42,
+     "OER": 0.8693,
+     "DER": 0.6082,
+     "eFG": 0.4912,
+     "eFG_riv": 0.3173,
+     "pRO": 0.1765,
+     "pRD": 0.7419,
+     "pBP": 0.2239,
+     "pBP_riv": 0.3421,
+     "FTr": 0.3158,
+     "t3r": 0.386,
+     "pT2": 0.4571,
+     "pT3": 0.3636,
+     "pTL": 0.5556,
+     "pAS": 0.625,
+     "RO": 6,
+     "BP": 17,
+     "BR": 17,
+     "AS": 15,
+     "net": 0.2611
+    }
+   ]
+  },
+  {
+   "id": 2524754,
+   "equips": [
+    "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO",
+    "MARISCOS ANTÓN CORTEGADA"
+   ],
+   "marcador": [
+    72,
+    86
+   ],
+   "data": "28/11/2026",
+   "parcials": [
+    "16/21",
+    "15/23",
+    "17/19",
+    "24/23"
+   ],
+   "metriques": [
+    {
+     "PF": 72,
+     "PR": 86,
+     "poss": 77.88,
+     "ritme": 76.56,
+     "OER": 0.9245,
+     "DER": 1.143,
+     "eFG": 0.4407,
+     "eFG_riv": 0.5075,
+     "pRO": 0.1143,
+     "pRD": 0.7143,
+     "pBP": 0.1412,
+     "pBP_riv": 0.1196,
+     "FTr": 0.4576,
+     "t3r": 0.3559,
+     "pT2": 0.4474,
+     "pT3": 0.2857,
+     "pTL": 0.7407,
+     "pAS": 0.3478,
+     "RO": 4,
+     "BP": 11,
+     "BR": 8,
+     "AS": 8,
+     "net": -0.2185
+    },
+    {
+     "PF": 86,
+     "PR": 72,
+     "poss": 75.24,
+     "ritme": 76.56,
+     "OER": 1.143,
+     "DER": 0.9245,
+     "eFG": 0.5075,
+     "eFG_riv": 0.4407,
+     "pRO": 0.2857,
+     "pRD": 0.8857,
+     "pBP": 0.1196,
+     "pBP_riv": 0.1412,
+     "FTr": 0.3134,
+     "t3r": 0.4478,
+     "pT2": 0.5135,
+     "pT3": 0.3333,
+     "pTL": 0.8571,
+     "pAS": 0.4138,
+     "RO": 10,
+     "BP": 9,
+     "BR": 7,
+     "AS": 12,
+     "net": 0.2185
+    }
+   ]
+  },
+  {
+   "id": 2524755,
+   "equips": [
+    "CB POZUELO",
+    "SIROKO GIJON BASKETBALL"
+   ],
+   "marcador": [
+    71,
+    59
+   ],
+   "data": "28/11/2026",
+   "parcials": [
+    "16/8",
+    "24/21",
+    "24/9",
+    "7/21"
+   ],
+   "metriques": [
+    {
+     "PF": 71,
+     "PR": 59,
+     "poss": 77.96,
+     "ritme": 80.2,
+     "OER": 0.9107,
+     "DER": 0.7157,
+     "eFG": 0.4554,
+     "eFG_riv": 0.3306,
+     "pRO": 0.2647,
+     "pRD": 0.6111,
+     "pBP": 0.2052,
+     "pBP_riv": 0.279,
+     "FTr": 0.6071,
+     "t3r": 0.4643,
+     "pT2": 0.4,
+     "pT3": 0.3462,
+     "pTL": 0.5882,
+     "pAS": 0.7619,
+     "RO": 9,
+     "BP": 16,
+     "BR": 12,
+     "AS": 16,
+     "net": 0.1951
+    },
+    {
+     "PF": 59,
+     "PR": 71,
+     "poss": 82.44,
+     "ritme": 80.2,
+     "OER": 0.7157,
+     "DER": 0.9107,
+     "eFG": 0.3306,
+     "eFG_riv": 0.4554,
+     "pRO": 0.3889,
+     "pRD": 0.7353,
+     "pBP": 0.279,
+     "pBP_riv": 0.2052,
+     "FTr": 0.4194,
+     "t3r": 0.4194,
+     "pT2": 0.3611,
+     "pT3": 0.1923,
+     "pTL": 0.6923,
+     "pAS": 0.6111,
+     "RO": 14,
+     "BP": 23,
+     "BR": 9,
+     "AS": 11,
+     "net": -0.1951
+    }
+   ]
+  },
+  {
+   "id": 2524756,
+   "equips": [
+    "ACEITES ABRIL ADBA SANFER",
+    "SERNOVA RENOVABLES REAL CANOE"
+   ],
+   "marcador": [
+    60,
+    66
+   ],
+   "data": "28/11/2026",
+   "parcials": [
+    "18/12",
+    "20/21",
+    "12/16",
+    "10/17"
+   ],
+   "metriques": [
+    {
+     "PF": 60,
+     "PR": 66,
+     "poss": 72.64,
+     "ritme": 73.34,
+     "OER": 0.826,
+     "DER": 0.8914,
+     "eFG": 0.4911,
+     "eFG_riv": 0.4385,
+     "pRO": 0.2759,
+     "pRD": 0.7568,
+     "pBP": 0.3029,
+     "pBP_riv": 0.1486,
+     "FTr": 0.1071,
+     "t3r": 0.3036,
+     "pT2": 0.5128,
+     "pT3": 0.2941,
+     "pTL": 0.8333,
+     "pAS": 0.6,
+     "RO": 8,
+     "BP": 22,
+     "BR": 3,
+     "AS": 15,
+     "net": -0.0654
+    },
+    {
+     "PF": 66,
+     "PR": 60,
+     "poss": 74.04,
+     "ritme": 73.34,
+     "OER": 0.8914,
+     "DER": 0.826,
+     "eFG": 0.4385,
+     "eFG_riv": 0.4911,
+     "pRO": 0.2432,
+     "pRD": 0.7241,
+     "pBP": 0.1486,
+     "pBP_riv": 0.3029,
+     "FTr": 0.2462,
+     "t3r": 0.4308,
+     "pT2": 0.4054,
+     "pT3": 0.3214,
+     "pTL": 0.5625,
+     "pAS": 0.5833,
+     "RO": 9,
+     "BP": 11,
+     "BR": 10,
+     "AS": 14,
+     "net": 0.0654
+    }
+   ]
+  },
+  {
+   "id": 2524757,
+   "equips": [
+    "SPAR GRAN CANARIA",
+    "GRUPO INTERBUS ALCOBENDAS"
+   ],
+   "marcador": [
+    55,
+    84
+   ],
+   "data": "28/11/2026",
+   "parcials": [
+    "22/23",
+    "10/18",
+    "15/16",
+    "8/27"
+   ],
+   "metriques": [
+    {
+     "PF": 55,
+     "PR": 84,
+     "poss": 78.04,
+     "ritme": 78.22,
+     "OER": 0.7048,
+     "DER": 1.0714,
+     "eFG": 0.386,
+     "eFG_riv": 0.4176,
+     "pRO": 0.2222,
+     "pRD": 0.5179,
+     "pBP": 0.2819,
+     "pBP_riv": 0.1276,
+     "FTr": 0.2807,
+     "t3r": 0.2982,
+     "pT2": 0.4,
+     "pT3": 0.2353,
+     "pTL": 0.6875,
+     "pAS": 0.6,
+     "RO": 8,
+     "BP": 22,
+     "BR": 5,
+     "AS": 12,
+     "net": -0.3667
+    },
+    {
+     "PF": 84,
+     "PR": 55,
+     "poss": 78.4,
+     "ritme": 78.22,
+     "OER": 1.0714,
+     "DER": 0.7048,
+     "eFG": 0.4176,
+     "eFG_riv": 0.386,
+     "pRO": 0.4821,
+     "pRD": 0.7778,
+     "pBP": 0.1276,
+     "pBP_riv": 0.2819,
+     "FTr": 0.1099,
+     "t3r": 0.5934,
+     "pT2": 0.4595,
+     "pT3": 0.2593,
+     "pTL": 0.8,
+     "pAS": 0.6774,
+     "RO": 27,
+     "BP": 10,
+     "BR": 14,
+     "AS": 21,
+     "net": 0.3667
+    }
+   ]
+  },
+  {
+   "id": 2524758,
+   "equips": [
+    "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+    "EL COCHINILLO SEGOVIANO SL"
+   ],
+   "marcador": [
+    78,
+    65
+   ],
+   "data": "28/11/2026",
+   "parcials": [
+    "22/19",
+    "23/11",
+    "17/15",
+    "16/20"
+   ],
+   "metriques": [
+    {
+     "PF": 78,
+     "PR": 65,
+     "poss": 85.76,
+     "ritme": 84.2,
+     "OER": 0.9095,
+     "DER": 0.7865,
+     "eFG": 0.4143,
+     "eFG_riv": 0.4018,
+     "pRO": 0.25,
+     "pRD": 0.7895,
+     "pBP": 0.1516,
+     "pBP_riv": 0.2541,
+     "FTr": 0.4143,
+     "t3r": 0.3714,
+     "pT2": 0.3864,
+     "pT3": 0.3077,
+     "pTL": 0.6897,
+     "pAS": 0.8,
+     "RO": 10,
+     "BP": 13,
+     "BR": 11,
+     "AS": 20,
+     "net": 0.123
+    },
+    {
+     "PF": 65,
+     "PR": 78,
+     "poss": 82.64,
+     "ritme": 84.2,
+     "OER": 0.7865,
+     "DER": 0.9095,
+     "eFG": 0.4018,
+     "eFG_riv": 0.4143,
+     "pRO": 0.2105,
+     "pRD": 0.75,
+     "pBP": 0.2541,
+     "pBP_riv": 0.1516,
+     "FTr": 0.5536,
+     "t3r": 0.4643,
+     "pT2": 0.3,
+     "pT3": 0.3462,
+     "pTL": 0.6452,
+     "pAS": 0.6111,
+     "RO": 8,
+     "BP": 21,
+     "BR": 9,
+     "AS": 11,
+     "net": -0.123
+    }
+   ]
+  },
+  {
+   "id": 2524759,
+   "equips": [
+    "CESUR DISTRITO OLIMPICO",
+    "HIERROS DÍAZ EXTREMADURA MIRALVALLE"
+   ],
+   "marcador": [
+    73,
+    56
+   ],
+   "data": "28/11/2026",
+   "parcials": [
+    "19/14",
+    "17/15",
+    "20/9",
+    "17/18"
+   ],
+   "metriques": [
+    {
+     "PF": 73,
+     "PR": 56,
+     "poss": 79.6,
+     "ritme": 78.98,
+     "OER": 0.9171,
+     "DER": 0.7147,
+     "eFG": 0.5164,
+     "eFG_riv": 0.3962,
+     "pRO": 0.28,
+     "pRD": 1.0,
+     "pBP": 0.2387,
+     "pBP_riv": 0.2169,
+     "FTr": 0.2459,
+     "t3r": 0.4426,
+     "pT2": 0.6176,
+     "pT3": 0.2593,
+     "pTL": 0.6667,
+     "pAS": 0.3929,
+     "RO": 7,
+     "BP": 19,
+     "BR": 7,
+     "AS": 11,
+     "net": 0.2024
+    },
+    {
+     "PF": 56,
+     "PR": 73,
+     "poss": 78.36,
+     "ritme": 78.98,
+     "OER": 0.7147,
+     "DER": 0.9171,
+     "eFG": 0.3962,
+     "eFG_riv": 0.5164,
+     "pRO": 0.0,
+     "pRD": 0.72,
+     "pBP": 0.2169,
+     "pBP_riv": 0.2387,
+     "FTr": 0.3585,
+     "t3r": 0.3585,
+     "pT2": 0.3529,
+     "pT3": 0.3158,
+     "pTL": 0.7368,
+     "pAS": 0.4444,
+     "RO": 0,
+     "BP": 17,
+     "BR": 11,
+     "AS": 8,
+     "net": -0.2024
+    }
+   ]
+  }
+ ],
+ "desviacions": [
+  {
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "rival": "C.B. LAS ROZAS",
+   "metrica": "punts per possessió",
+   "valor": 0.6082,
+   "mitjana": 0.9171,
+   "z": -1.95
+  },
+  {
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "rival": "C.B. LAS ROZAS",
+   "metrica": "% pèrdues",
+   "valor": 0.3421,
+   "mitjana": 0.2054,
+   "z": 2.15
+  },
+  {
+   "equip": "C.B. LAS ROZAS",
+   "rival": "CB ISLA BONITA SANO SANO CATERING",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.6082,
+   "mitjana": 0.8339,
+   "z": -1.54
+  },
+  {
+   "equip": "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO",
+   "rival": "MARISCOS ANTÓN CORTEGADA",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.1143,
+   "mitjana": 0.3108,
+   "z": -2.68
+  },
+  {
+   "equip": "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO",
+   "rival": "MARISCOS ANTÓN CORTEGADA",
+   "metrica": "ràtio de TL",
+   "valor": 0.4576,
+   "mitjana": 0.2523,
+   "z": 3.25
+  },
+  {
+   "equip": "CB POZUELO",
+   "rival": "SIROKO GIJON BASKETBALL",
+   "metrica": "punts per possessió",
+   "valor": 0.9107,
+   "mitjana": 0.628,
+   "z": 1.59
+  },
+  {
+   "equip": "CB POZUELO",
+   "rival": "SIROKO GIJON BASKETBALL",
+   "metrica": "% pèrdues",
+   "valor": 0.2052,
+   "mitjana": 0.3068,
+   "z": -1.84
+  },
+  {
+   "equip": "SIROKO GIJON BASKETBALL",
+   "rival": "CB POZUELO",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.3889,
+   "mitjana": 0.2339,
+   "z": 1.82
+  },
+  {
+   "equip": "SIROKO GIJON BASKETBALL",
+   "rival": "CB POZUELO",
+   "metrica": "ràtio de TL",
+   "valor": 0.4194,
+   "mitjana": 0.2286,
+   "z": 2.16
+  },
+  {
+   "equip": "ACEITES ABRIL ADBA SANFER",
+   "rival": "SERNOVA RENOVABLES REAL CANOE",
+   "metrica": "% pèrdues",
+   "valor": 0.3029,
+   "mitjana": 0.2018,
+   "z": 2.18
+  },
+  {
+   "equip": "ACEITES ABRIL ADBA SANFER",
+   "rival": "SERNOVA RENOVABLES REAL CANOE",
+   "metrica": "ràtio de TL",
+   "valor": 0.1071,
+   "mitjana": 0.331,
+   "z": -1.89
+  },
+  {
+   "equip": "SERNOVA RENOVABLES REAL CANOE",
+   "rival": "ACEITES ABRIL ADBA SANFER",
+   "metrica": "% pèrdues",
+   "valor": 0.1486,
+   "mitjana": 0.202,
+   "z": -1.87
+  },
+  {
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "rival": "SPAR GRAN CANARIA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.7048,
+   "mitjana": 0.8675,
+   "z": -1.72
+  },
+  {
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "rival": "SPAR GRAN CANARIA",
+   "metrica": "ràtio de TL",
+   "valor": 0.1099,
+   "mitjana": 0.3445,
+   "z": -1.95
+  },
+  {
+   "equip": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+   "rival": "EL COCHINILLO SEGOVIANO SL",
+   "metrica": "% pèrdues",
+   "valor": 0.1516,
+   "mitjana": 0.2091,
+   "z": -2.37
+  },
+  {
+   "equip": "EL COCHINILLO SEGOVIANO SL",
+   "rival": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+   "metrica": "ràtio de TL",
+   "valor": 0.5536,
+   "mitjana": 0.2992,
+   "z": 2.67
+  },
+  {
+   "equip": "EL COCHINILLO SEGOVIANO SL",
+   "rival": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+   "metrica": "ritme",
+   "valor": 84.2,
+   "mitjana": 78.0457,
+   "z": 1.98
+  },
+  {
+   "equip": "CESUR DISTRITO OLIMPICO",
+   "rival": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+   "metrica": "%eFG",
+   "valor": 0.5164,
+   "mitjana": 0.3931,
+   "z": 1.76
+  },
+  {
+   "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+   "rival": "CESUR DISTRITO OLIMPICO",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.0,
+   "mitjana": 0.2582,
+   "z": -3.33
+  }
+ ],
+ "sorpreses": [
+  {
+   "id": 2524756,
+   "guanyador": "SERNOVA RENOVABLES REAL CANOE",
+   "tipus": "guanya tirant pitjor",
+   "eFG": [
+    0.491,
+    0.438
+   ]
+  }
+ ],
+ "ratxes": [
+  {
+   "id": 2524753,
+   "equip": "C.B. LAS ROZAS",
+   "punts": 16,
+   "de": "Q1 01:02",
+   "a": "Q2 07:16",
+   "marcador": "20-13 → 20-29",
+   "quintet": "C.UGOCHUKWU / E.FLOREZ / J.FORD / M.ARANDA / M.GONZÁLEZ",
+   "quintet_rival": "A.DÉNES / B.MANIVESA / G.JORGE / I.BAUTISTA / N.CUNILL",
+   "temps_mort": []
+  },
+  {
+   "id": 2524755,
+   "equip": "CB POZUELO",
+   "punts": 13,
+   "de": "Q3 02:39",
+   "a": "Q3 00:17",
+   "marcador": "51-38 → 64-38",
+   "quintet": "A.LOZANO / A.MORAES / I.UGARTE / R.GARCIA / S.ALONSO",
+   "quintet_rival": "C.ALLER / L.GARCIA / M.GARCIA / S.HAMIDI / S.LLANOS",
+   "temps_mort": []
+  },
+  {
+   "id": 2524753,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "punts": 11,
+   "de": "Q2 01:55",
+   "a": "Q3 09:25",
+   "marcador": "22-34 → 33-34",
+   "quintet": "B.MANIVESA / G.JORGE / O.BETANCOURT / P.GARCIA / P.LAURENSON",
+   "quintet_rival": "C.CASO / E.FLOREZ / F.BALDÉ / L.RIESTRA / M.GONZÁLEZ",
+   "temps_mort": [
+    "Q2 00:10"
+   ]
+  },
+  {
+   "id": 2524754,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "punts": 11,
+   "de": "Q2 07:56",
+   "a": "Q2 04:25",
+   "marcador": "21-24 → 21-35",
+   "quintet": ".RAIDA / L.TESSON / M.ANGULO / M.CABELLO / M.SANCHEZ",
+   "quintet_rival": "A.HERNANDEZ / E.DAVLAKOU / M.HOFSCHILD / N.LAGO / T.BURKE",
+   "temps_mort": [
+    "Q2 07:17"
+   ]
+  },
+  {
+   "id": 2524759,
+   "equip": "CESUR DISTRITO OLIMPICO",
+   "punts": 11,
+   "de": "Q3 09:34",
+   "a": "Q3 07:01",
+   "marcador": "36-29 → 47-29",
+   "quintet": "B.ARMENGOL / C.LEAL / M.TSONEVA / N.MITCHELL / S.FRANCISCO",
+   "quintet_rival": "I.SERRANO / L.NAVAS / M.ROMERO / P.VALDERRABANO / S.TORRUELLA",
+   "temps_mort": []
+  },
+  {
+   "id": 2524755,
+   "equip": "CB POZUELO",
+   "punts": 10,
+   "de": "Q3 09:01",
+   "a": "Q3 05:00",
+   "marcador": "40-31 → 50-31",
+   "quintet": "A.JIMENEZ / C.DE / H.DIAGNE / L.MARTIN / M.VALDEANDE",
+   "quintet_rival": "C.LOPEZ / G.LOPEZ / L.GARCIA / P.NDIAYE / S.HAMIDI",
+   "temps_mort": [
+    "Q3 07:48"
+   ]
+  },
+  {
+   "id": 2524755,
+   "equip": "SIROKO GIJON BASKETBALL",
+   "punts": 10,
+   "de": "Q4 09:30",
+   "a": "Q4 04:52",
+   "marcador": "64-38 → 64-48",
+   "quintet": "C.ALLER / C.LOPEZ / G.LOPEZ / P.NDIAYE / S.HAMIDI",
+   "quintet_rival": "A.ARDANZA / A.LOZANO / B.PEREZ / C.DE / I.UGARTE",
+   "temps_mort": [
+    "Q4 06:29"
+   ]
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "punts": 10,
+   "de": "Q4 09:09",
+   "a": "Q4 07:32",
+   "marcador": "47-57 → 47-67",
+   "quintet": "C.RODRIGUEZ / M.BLANCO / N.FIGUEROA / N.KALAYDJIEV / P.GONZALEZ",
+   "quintet_rival": "A.GARCIA / A.MATEJKOVA / G.EZEANATOGU / M.DORESTE / M.REDONDO",
+   "temps_mort": []
+  },
+  {
+   "id": 2524759,
+   "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+   "punts": 10,
+   "de": "Q3 00:24",
+   "a": "Q4 07:23",
+   "marcador": "56-36 → 56-46",
+   "quintet": "A.MORALES / L.NAVAS / M.ROMERO / N.MARTÍNEZ / S.GARCIA",
+   "quintet_rival": "A.EMUSI / A.MARTÍNEZ / L.LLORENTE / M.MARTINEZ / P.VALENZUELA",
+   "temps_mort": [
+    "Q4 08:22"
+   ]
+  },
+  {
+   "id": 2524755,
+   "equip": "SIROKO GIJON BASKETBALL",
+   "punts": 9,
+   "de": "Q4 01:41",
+   "a": "Q4 00:42",
+   "marcador": "67-50 → 67-59",
+   "quintet": "A.MENENDEZ / C.ALLER / L.MERA / S.HAMIDI / S.LLANOS",
+   "quintet_rival": "A.JIMENEZ / C.DE / H.DIAGNE / L.MARTIN / S.ALONSO",
+   "temps_mort": [
+    "Q4 00:58"
+   ]
+  },
+  {
+   "id": 2524758,
+   "equip": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+   "punts": 9,
+   "de": "Q2 07:48",
+   "a": "Q2 06:26",
+   "marcador": "22-20 → 31-20",
+   "quintet": "B.RODRÍGUEZ / D.VAQUERO / E.ABUBAKAR / M.GOMEZ / N.GOMEZ",
+   "quintet_rival": "L.GARCIA / M.SANROMA / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
+   "temps_mort": [
+    "Q2 07:30"
+   ]
+  },
+  {
+   "id": 2524756,
+   "equip": "SERNOVA RENOVABLES REAL CANOE",
+   "punts": 8,
+   "de": "Q4 03:26",
+   "a": "Q4 00:32",
+   "marcador": "58-58 → 58-66",
+   "quintet": "C.MATO / D.MILIAUSKAITE / N.IPO / P.DE / P.REAL",
+   "quintet_rival": "A.TORNE / C.GARCÍA / L.KIEFER / L.ROZING / S.FRAILE",
+   "temps_mort": [
+    "Q4 03:03",
+    "Q4 01:59"
+   ]
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "punts": 8,
+   "de": "Q2 08:39",
+   "a": "Q2 06:51",
+   "marcador": "23-25 → 23-33",
+   "quintet": "C.PENIDE / I.CAMIÑA / M.BLANCO / N.FIGUEROA / N.KALAYDJIEV",
+   "quintet_rival": "G.EZEANATOGU / I.TRUJILLO / M.DORESTE / M.OCURTO / M.REDONDO",
+   "temps_mort": [
+    "Q2 08:18"
+   ]
+  }
+ ],
+ "individuals": [
+  {
+   "id": 2524759,
+   "equip": "CESUR DISTRITO OLIMPICO",
+   "jugadora": "N. MITCHELL",
+   "min": 30.57,
+   "PT": 17,
+   "REB": 11,
+   "AS": 1,
+   "BP": 1,
+   "T2": "4/5",
+   "T3": "2/2",
+   "TL": "3/4",
+   "VAL": 29,
+   "pm": 16,
+   "doble_doble": true,
+   "TS": 0.97,
+   "VAL_mitjana": 12,
+   "z": 2.51,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524756,
+   "equip": "ACEITES ABRIL ADBA SANFER",
+   "jugadora": "L. KIEFER",
+   "min": 29.73,
+   "PT": 8,
+   "REB": 13,
+   "AS": 3,
+   "BP": 2,
+   "T2": "2/2",
+   "T3": "1/1",
+   "TL": "1/1",
+   "VAL": 28,
+   "pm": -9,
+   "doble_doble": false,
+   "TS": 1.163,
+   "VAL_mitjana": 29.43,
+   "z": -0.13,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524758,
+   "equip": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+   "jugadora": "D. VAQUERO MARTINEZ",
+   "min": 19.08,
+   "PT": 25,
+   "REB": 3,
+   "AS": 0,
+   "BP": 1,
+   "T2": "4/8",
+   "T3": "2/3",
+   "TL": "11/14",
+   "VAL": 28,
+   "pm": 9,
+   "doble_doble": false,
+   "TS": 0.728,
+   "VAL_mitjana": 3.88,
+   "z": 5.76,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524754,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "jugadora": "L. TESSON",
+   "min": 28.52,
+   "PT": 21,
+   "REB": 5,
+   "AS": 3,
+   "BP": 2,
+   "T2": "7/11",
+   "T3": "1/2",
+   "TL": "4/4",
+   "VAL": 26,
+   "pm": 11,
+   "doble_doble": false,
+   "TS": 0.711,
+   "VAL_mitjana": 11.38,
+   "z": 1.74,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "jugadora": "C. RODRIGUEZ NUÑEZ",
+   "min": 34.03,
+   "PT": 8,
+   "REB": 15,
+   "AS": 2,
+   "BP": 2,
+   "T2": "4/7",
+   "T3": "0/0",
+   "TL": "0/0",
+   "VAL": 23,
+   "pm": 20,
+   "doble_doble": false,
+   "TS": 0.571,
+   "VAL_mitjana": 18.43,
+   "z": 0.55,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524755,
+   "equip": "CB POZUELO",
+   "jugadora": "A. LOZANO DAVILA",
+   "min": 14.53,
+   "PT": 18,
+   "REB": 6,
+   "AS": 0,
+   "BP": 0,
+   "T2": "2/2",
+   "T3": "3/7",
+   "TL": "5/5",
+   "VAL": 22,
+   "pm": 8,
+   "doble_doble": false,
+   "TS": 0.804,
+   "VAL_mitjana": 4,
+   "z": 2.35,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "jugadora": "L. TOGORES CARPINTERO",
+   "min": 27.35,
+   "PT": 11,
+   "REB": 5,
+   "AS": 8,
+   "BP": 3,
+   "T2": "3/6",
+   "T3": "0/0",
+   "TL": "5/6",
+   "VAL": 22,
+   "pm": 10,
+   "doble_doble": false,
+   "TS": 0.637,
+   "VAL_mitjana": 15.29,
+   "z": 1.16,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524758,
+   "equip": "EL COCHINILLO SEGOVIANO SL",
+   "jugadora": "L. GARCIA BLANCO",
+   "min": 29.23,
+   "PT": 19,
+   "REB": 2,
+   "AS": 3,
+   "BP": 4,
+   "T2": "3/3",
+   "T3": "2/7",
+   "TL": "7/9",
+   "VAL": 22,
+   "pm": -1,
+   "doble_doble": false,
+   "TS": 0.681,
+   "VAL_mitjana": 16.86,
+   "z": 1.14,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "jugadora": "N. KALAYDJIEV",
+   "min": 32.5,
+   "PT": 17,
+   "REB": 8,
+   "AS": 2,
+   "BP": 2,
+   "T2": "5/5",
+   "T3": "2/7",
+   "TL": "1/1",
+   "VAL": 21,
+   "pm": 33,
+   "doble_doble": false,
+   "TS": 0.683,
+   "VAL_mitjana": 11,
+   "z": 1.34,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524756,
+   "equip": "SERNOVA RENOVABLES REAL CANOE",
+   "jugadora": "P. DE MIER ESPINA",
+   "min": 27.28,
+   "PT": 12,
+   "REB": 2,
+   "AS": 5,
+   "BP": 1,
+   "T2": "3/4",
+   "T3": "2/5",
+   "TL": "0/0",
+   "VAL": 19,
+   "pm": 6,
+   "doble_doble": false,
+   "TS": 0.667,
+   "VAL_mitjana": 9.25,
+   "z": 1.14,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524754,
+   "equip": "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO",
+   "jugadora": "M. HOFSCHILD",
+   "min": 36.22,
+   "PT": 20,
+   "REB": 4,
+   "AS": 2,
+   "BP": 4,
+   "T2": "3/7",
+   "T3": "2/5",
+   "TL": "8/8",
+   "VAL": 18,
+   "pm": -9,
+   "doble_doble": false,
+   "TS": 0.644,
+   "VAL_mitjana": 14.88,
+   "z": 0.38,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524757,
+   "equip": "SPAR GRAN CANARIA",
+   "jugadora": "A. MATEJKOVA",
+   "min": 32.92,
+   "PT": 11,
+   "REB": 13,
+   "AS": 1,
+   "BP": 3,
+   "T2": "4/9",
+   "T3": "0/0",
+   "TL": "3/4",
+   "VAL": 18,
+   "pm": -18,
+   "doble_doble": true,
+   "TS": 0.511,
+   "VAL_mitjana": 4.4,
+   "z": 4.72,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524759,
+   "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+   "jugadora": "I. SERRANO ALVAREZ",
+   "min": 25.67,
+   "PT": 14,
+   "REB": 5,
+   "AS": 2,
+   "BP": 1,
+   "T2": "4/6",
+   "T3": "2/2",
+   "TL": "0/1",
+   "VAL": 17,
+   "pm": 1,
+   "doble_doble": false,
+   "TS": 0.829,
+   "VAL_mitjana": 5.25,
+   "z": 2.92,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524755,
+   "equip": "SIROKO GIJON BASKETBALL",
+   "jugadora": "S. HAMIDI SHEVELEVA",
+   "min": 31.2,
+   "PT": 11,
+   "REB": 15,
+   "AS": 0,
+   "BP": 5,
+   "T2": "3/11",
+   "T3": "0/2",
+   "TL": "5/7",
+   "VAL": 16,
+   "pm": -4,
+   "doble_doble": true,
+   "TS": 0.342,
+   "VAL_mitjana": 5.8,
+   "z": 1.51,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524753,
+   "equip": "C.B. LAS ROZAS",
+   "jugadora": "M. ARANDA FRAILE",
+   "min": 29.25,
+   "PT": 10,
+   "REB": 2,
+   "AS": 3,
+   "BP": 1,
+   "T2": "0/0",
+   "T3": "3/5",
+   "TL": "1/2",
+   "VAL": 14,
+   "pm": 21,
+   "doble_doble": false,
+   "TS": 0.85,
+   "VAL_mitjana": 3.62,
+   "z": 2.83,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524754,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "jugadora": "M. SANCHEZ VALENZUELA",
+   "min": 26.32,
+   "PT": 19,
+   "REB": 4,
+   "AS": 0,
+   "BP": 0,
+   "T2": "2/3",
+   "T3": "5/11",
+   "TL": "0/0",
+   "VAL": 14,
+   "pm": 4,
+   "doble_doble": false,
+   "TS": 0.679,
+   "VAL_mitjana": 4,
+   "z": 1.27,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "jugadora": "I. CAMIÑA RODRIGUEZ",
+   "min": 25.47,
+   "PT": 11,
+   "REB": 11,
+   "AS": 3,
+   "BP": 0,
+   "T2": "0/2",
+   "T3": "3/12",
+   "TL": "2/2",
+   "VAL": 13,
+   "pm": 6,
+   "doble_doble": true,
+   "TS": 0.37,
+   "VAL_mitjana": 4.43,
+   "z": 1.65,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "jugadora": "N. FIGUEROA ALVAREZ",
+   "min": 29.48,
+   "PT": 22,
+   "REB": 5,
+   "AS": 2,
+   "BP": 2,
+   "T2": "2/6",
+   "T3": "6/18",
+   "TL": "0/0",
+   "VAL": 12,
+   "pm": 19,
+   "doble_doble": false,
+   "TS": 0.458,
+   "VAL_mitjana": 11.71,
+   "z": 0.03,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524754,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "jugadora": ". RAIDA DOS SANTOS",
+   "min": 16.18,
+   "PT": 4,
+   "REB": 7,
+   "AS": 0,
+   "BP": 0,
+   "T2": "1/2",
+   "T3": "0/0",
+   "TL": "2/2",
+   "VAL": 10,
+   "pm": 6,
+   "doble_doble": false,
+   "TS": 0.694,
+   "VAL_mitjana": 2.12,
+   "z": 2.41,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524753,
+   "equip": "C.B. LAS ROZAS",
+   "jugadora": "J. FORD",
+   "min": 20.57,
+   "PT": 8,
+   "REB": 3,
+   "AS": 0,
+   "BP": 1,
+   "T2": "2/4",
+   "T3": "1/2",
+   "TL": "1/2",
+   "VAL": 8,
+   "pm": 15,
+   "doble_doble": false,
+   "TS": 0.581,
+   "VAL_mitjana": 1,
+   "z": 2.47,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524753,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "jugadora": "E. SEVILLA ANTON",
+   "min": 20.45,
+   "PT": 6,
+   "REB": 8,
+   "AS": 0,
+   "BP": 4,
+   "T2": "3/7",
+   "T3": "0/4",
+   "TL": "0/0",
+   "VAL": -1,
+   "pm": -4,
+   "doble_doble": false,
+   "TS": 0.273,
+   "VAL_mitjana": 12,
+   "z": -2.13,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524753,
+   "equip": "C.B. LAS ROZAS",
+   "jugadora": "I. BAEZA DIEZ",
+   "min": 10.55,
+   "PT": 0,
+   "REB": 4,
+   "AS": 0,
+   "BP": 2,
+   "T2": "0/3",
+   "T3": "0/0",
+   "TL": "0/0",
+   "VAL": -3,
+   "pm": 7,
+   "doble_doble": false,
+   "TS": 0.0,
+   "VAL_mitjana": 15.5,
+   "z": -3.38,
+   "partits_previs": 6
+  },
+  {
+   "id": 2524753,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "jugadora": "B. MANIVESA DOPICO",
+   "min": 22.93,
+   "PT": 2,
+   "REB": 2,
+   "AS": 1,
+   "BP": 6,
+   "T2": "1/4",
+   "T3": "0/0",
+   "TL": "0/0",
+   "VAL": -4,
+   "pm": -15,
+   "doble_doble": false,
+   "TS": 0.25,
+   "VAL_mitjana": 3.12,
+   "z": -1.84,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524756,
+   "equip": "ACEITES ABRIL ADBA SANFER",
+   "jugadora": "S. FRAILE DIAZ",
+   "min": 25.65,
+   "PT": 6,
+   "REB": 4,
+   "AS": 1,
+   "BP": 3,
+   "T2": "3/8",
+   "T3": "0/4",
+   "TL": "0/0",
+   "VAL": -5,
+   "pm": -6,
+   "doble_doble": false,
+   "TS": 0.25,
+   "VAL_mitjana": 4.2,
+   "z": -3.32,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524759,
+   "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+   "jugadora": "M. ROMERO GARRIDO",
+   "min": 28.68,
+   "PT": 5,
+   "REB": 2,
+   "AS": 1,
+   "BP": 6,
+   "T2": "1/6",
+   "T3": "1/4",
+   "TL": "0/0",
+   "VAL": -8,
+   "pm": -16,
+   "doble_doble": false,
+   "TS": 0.25,
+   "VAL_mitjana": 5.62,
+   "z": -2.01,
+   "partits_previs": 8
+  }
+ ],
+ "finals_ajustats": [
+  {
+   "id": 2524756,
+   "equips": [
+    "ACEITES ABRIL ADBA SANFER",
+    "SERNOVA RENOVABLES REAL CANOE"
+   ],
+   "marcador": [
+    60,
+    66
+   ],
+   "marge_a_5_min": -2,
+   "marge_minim": 0,
+   "clutch": {
+    "minuts": 4.5,
+    "parcial": "ACEITES ABRIL ADBA SANFER 2-8 SERNOVA RENOVABLES REAL CANOE",
+    "destacada": "P. REAL BERMUDEZ"
+   }
+  }
+ ],
+ "quintets": [
+  {
+   "id": 2524753,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "mes_usat": {
+    "quintet": "E.SEVILLA / M.COLOM / O.BETANCOURT / P.GARCIA / P.LAURENSON",
+    "minuts": 10.5,
+    "dif": 3
+   },
+   "millor": {
+    "quintet": "E.SEVILLA / M.COLOM / O.BETANCOURT / P.GARCIA / P.LAURENSON",
+    "minuts": 10.5,
+    "dif": 3
+   },
+   "pitjor": {
+    "quintet": "A.DÉNES / B.MANIVESA / G.JORGE / I.BAUTISTA / N.CUNILL",
+    "minuts": 6.3,
+    "dif": -12
+   }
+  },
+  {
+   "id": 2524753,
+   "equip": "C.B. LAS ROZAS",
+   "mes_usat": {
+    "quintet": "C.CASO / E.FLOREZ / J.FORD / M.ARANDA / M.GONZÁLEZ",
+    "minuts": 4.7,
+    "dif": 0
+   },
+   "millor": {
+    "quintet": "C.UGOCHUKWU / F.BALDÉ / J.FORD / M.ARANDA / M.PÉREZ",
+    "minuts": 4.6,
+    "dif": 8
+   },
+   "pitjor": {
+    "quintet": "C.CASO / E.FLOREZ / F.BALDÉ / J.FORD / M.GONZÁLEZ",
+    "minuts": 4.6,
+    "dif": -1
+   }
+  },
+  {
+   "id": 2524754,
+   "equip": "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO",
+   "mes_usat": {
+    "quintet": "A.MOYANO / E.DAVLAKOU / M.HOFSCHILD / T.BURKE / Y.GARCIA",
+    "minuts": 9.5,
+    "dif": 0
+   },
+   "millor": {
+    "quintet": "A.MOYANO / M.HOFSCHILD / P.ASUMU / T.BURKE / Y.GARCIA",
+    "minuts": 6.5,
+    "dif": 2
+   },
+   "pitjor": {
+    "quintet": "A.MOYANO / M.HOFSCHILD / N.LAGO / T.BURKE / Y.GARCIA",
+    "minuts": 5.8,
+    "dif": -2
+   }
+  },
+  {
+   "id": 2524754,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "mes_usat": {
+    "quintet": "C.LOUREIRO / L.TESSON / M.ANGULO / N.ZABALA / S.ANNE",
+    "minuts": 5.5,
+    "dif": 0
+   },
+   "millor": {
+    "quintet": "C.LOUREIRO / L.TESSON / M.ANGULO / N.ZABALA / S.ANNE",
+    "minuts": 5.5,
+    "dif": 0
+   },
+   "pitjor": {
+    "quintet": ".RAIDA / M.CABELLO / M.SANCHEZ / M.SANMARTÍN / S.ANNE",
+    "minuts": 4.5,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2524755,
+   "equip": "CB POZUELO",
+   "mes_usat": {
+    "quintet": "A.JIMENEZ / C.DE / H.DIAGNE / L.MARTIN / M.VALDEANDE",
+    "minuts": 9.6,
+    "dif": 7
+   },
+   "millor": {
+    "quintet": "A.JIMENEZ / C.DE / H.DIAGNE / L.MARTIN / M.VALDEANDE",
+    "minuts": 9.6,
+    "dif": 7
+   },
+   "pitjor": {
+    "quintet": "A.JIMENEZ / C.DE / H.DIAGNE / L.MARTIN / M.VALDEANDE",
+    "minuts": 9.6,
+    "dif": 7
+   }
+  },
+  {
+   "id": 2524755,
+   "equip": "SIROKO GIJON BASKETBALL",
+   "mes_usat": {
+    "quintet": "C.LOPEZ / G.LOPEZ / L.GARCIA / P.NDIAYE / S.HAMIDI",
+    "minuts": 5.9,
+    "dif": -4
+   },
+   "millor": {
+    "quintet": "C.ALLER / C.LOPEZ / G.LOPEZ / P.NDIAYE / S.HAMIDI",
+    "minuts": 4.4,
+    "dif": 7
+   },
+   "pitjor": {
+    "quintet": "C.LOPEZ / G.LOPEZ / L.GARCIA / P.NDIAYE / S.HAMIDI",
+    "minuts": 5.9,
+    "dif": -4
+   }
+  },
+  {
+   "id": 2524756,
+   "equip": "ACEITES ABRIL ADBA SANFER",
+   "mes_usat": {
+    "quintet": "C.GARCÍA / E.LARSEN / L.ANDEREGG / L.KIEFER / S.FRAILE",
+    "minuts": 13.3,
+    "dif": 0
+   },
+   "millor": {
+    "quintet": "C.GARCÍA / E.LARSEN / L.ANDEREGG / L.KIEFER / S.FRAILE",
+    "minuts": 13.3,
+    "dif": 0
+   },
+   "pitjor": {
+    "quintet": "C.GARCÍA / E.LARSEN / L.ANDEREGG / L.KIEFER / S.FRAILE",
+    "minuts": 13.3,
+    "dif": 0
+   }
+  },
+  {
+   "id": 2524756,
+   "equip": "SERNOVA RENOVABLES REAL CANOE",
+   "mes_usat": {
+    "quintet": "C.MATO / D.MILIAUSKAITE / N.PADROSA / P.DE / P.REAL",
+    "minuts": 10.6,
+    "dif": -4
+   },
+   "millor": {
+    "quintet": "C.MATO / D.MILIAUSKAITE / N.IPO / P.DE / P.REAL",
+    "minuts": 5.3,
+    "dif": 7
+   },
+   "pitjor": {
+    "quintet": "C.MATO / D.MILIAUSKAITE / N.PADROSA / P.DE / P.REAL",
+    "minuts": 10.6,
+    "dif": -4
+   }
+  },
+  {
+   "id": 2524757,
+   "equip": "SPAR GRAN CANARIA",
+   "mes_usat": {
+    "quintet": "A.MATEJKOVA / G.EZEANATOGU / I.TRUJILLO / M.OCURTO / P.DIAZ",
+    "minuts": 9.0,
+    "dif": -1
+   },
+   "millor": {
+    "quintet": "A.MATEJKOVA / G.EZEANATOGU / I.TRUJILLO / M.OCURTO / P.DIAZ",
+    "minuts": 9.0,
+    "dif": -1
+   },
+   "pitjor": {
+    "quintet": "A.GARCIA / A.MATEJKOVA / I.TRUJILLO / M.OCURTO / P.DIAZ",
+    "minuts": 5.9,
+    "dif": -8
+   }
+  },
+  {
+   "id": 2524757,
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "mes_usat": {
+    "quintet": "C.RODRIGUEZ / I.CAMIÑA / L.TOGORES / N.FIGUEROA / N.KALAYDJIEV",
+    "minuts": 9.1,
+    "dif": 6
+   },
+   "millor": {
+    "quintet": "C.RODRIGUEZ / I.CAMIÑA / L.TOGORES / N.FIGUEROA / N.KALAYDJIEV",
+    "minuts": 9.1,
+    "dif": 6
+   },
+   "pitjor": {
+    "quintet": "C.RODRIGUEZ / I.CAMIÑA / M.BLANCO / N.FIGUEROA / N.KALAYDJIEV",
+    "minuts": 5.1,
+    "dif": 3
+   }
+  },
+  {
+   "id": 2524758,
+   "equip": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+   "mes_usat": {
+    "quintet": "A.PEREDO / B.RODRÍGUEZ / E.ABUBAKAR / L.FLORES / M.GOMEZ",
+    "minuts": 6.8,
+    "dif": -3
+   },
+   "millor": {
+    "quintet": "B.RODRÍGUEZ / E.ABUBAKAR / L.FLORES / M.GOMEZ / N.GOMEZ",
+    "minuts": 5.4,
+    "dif": 4
+   },
+   "pitjor": {
+    "quintet": "A.PEREDO / B.RODRÍGUEZ / E.ABUBAKAR / L.FLORES / M.GOMEZ",
+    "minuts": 6.8,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2524758,
+   "equip": "EL COCHINILLO SEGOVIANO SL",
+   "mes_usat": {
+    "quintet": "C.RAMIREZ / L.GARCIA / M.SANROMA / N.MURUGARREN / P.HOYUELOS",
+    "minuts": 11.8,
+    "dif": 5
+   },
+   "millor": {
+    "quintet": "C.RAMIREZ / L.GARCIA / M.SANROMA / N.MURUGARREN / P.HOYUELOS",
+    "minuts": 11.8,
+    "dif": 5
+   },
+   "pitjor": {
+    "quintet": "C.RAMIREZ / L.GARCIA / L.GARCIA / M.CORREA / N.HERNANDEZ",
+    "minuts": 4.3,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2524759,
+   "equip": "CESUR DISTRITO OLIMPICO",
+   "mes_usat": {
+    "quintet": "B.ARMENGOL / C.LEAL / M.TSONEVA / N.MITCHELL / S.FRANCISCO",
+    "minuts": 11.7,
+    "dif": 5
+   },
+   "millor": {
+    "quintet": "A.EMUSI / B.ARMENGOL / C.LEAL / N.MITCHELL / S.FRANCISCO",
+    "minuts": 9.2,
+    "dif": 9
+   },
+   "pitjor": {
+    "quintet": "B.ARMENGOL / C.LEAL / M.TSONEVA / N.MITCHELL / S.FRANCISCO",
+    "minuts": 11.7,
+    "dif": 5
+   }
+  },
+  {
+   "id": 2524759,
+   "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+   "mes_usat": {
+    "quintet": "A.MORALES / I.SERRANO / L.NAVAS / M.ROMERO / S.GARCIA",
+    "minuts": 6.0,
+    "dif": 3
+   },
+   "millor": {
+    "quintet": "A.MORALES / I.SERRANO / L.NAVAS / M.ROMERO / S.GARCIA",
+    "minuts": 6.0,
+    "dif": 3
+   },
+   "pitjor": {
+    "quintet": "A.MORALES / I.SERRANO / L.NAVAS / M.ROMERO / S.GARCIA",
+    "minuts": 6.0,
+    "dif": 3
+   }
+  }
+ ],
+ "classificacio": [
+  {
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "V": 7,
+   "D": 2
+  },
+  {
+   "equip": "GRUPO INTERBUS ALCOBENDAS",
+   "V": 7,
+   "D": 1
+  },
+  {
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "V": 7,
+   "D": 2
+  },
+  {
+   "equip": "SERNOVA RENOVABLES REAL CANOE",
+   "V": 7,
+   "D": 2
+  },
+  {
+   "equip": "CESUR DISTRITO OLIMPICO",
+   "V": 5,
+   "D": 4
+  },
+  {
+   "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+   "V": 5,
+   "D": 4
+  },
+  {
+   "equip": "ACEITES ABRIL ADBA SANFER",
+   "V": 4,
+   "D": 4
+  },
+  {
+   "equip": "C.B. LAS ROZAS",
+   "V": 4,
+   "D": 5
+  },
+  {
+   "equip": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+   "V": 4,
+   "D": 5
+  },
+  {
+   "equip": "SPAR GRAN CANARIA",
+   "V": 4,
+   "D": 5
+  },
+  {
+   "equip": "EL COCHINILLO SEGOVIANO SL",
+   "V": 3,
+   "D": 5
+  },
+  {
+   "equip": "CB POZUELO",
+   "V": 2,
+   "D": 6
+  },
+  {
+   "equip": "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO",
+   "V": 2,
+   "D": 7
+  },
+  {
+   "equip": "SIROKO GIJON BASKETBALL",
+   "V": 0,
+   "D": 9
+  }
+ ],
+ "avis": []
+}

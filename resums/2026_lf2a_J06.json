@@ -490,6 +490,76 @@
      "net": 0.5634
     }
    ]
+  },
+  {
+   "id": 2524739,
+   "equips": [
+    "CB ISLA BONITA SANO SANO CATERING",
+    "MARISCOS ANTÓN CORTEGADA"
+   ],
+   "marcador": [
+    64,
+    76
+   ],
+   "data": "29/11/2026",
+   "parcials": [
+    "14/22",
+    "10/22",
+    "19/19",
+    "21/13"
+   ],
+   "metriques": [
+    {
+     "PF": 64,
+     "PR": 76,
+     "poss": 74.76,
+     "ritme": 75.94,
+     "OER": 0.8561,
+     "DER": 0.9855,
+     "eFG": 0.3814,
+     "eFG_riv": 0.4453,
+     "pRO": 0.2,
+     "pRD": 0.7436,
+     "pBP": 0.1471,
+     "pBP_riv": 0.1686,
+     "FTr": 0.4915,
+     "t3r": 0.3729,
+     "pT2": 0.2432,
+     "pT3": 0.4091,
+     "pTL": 0.6552,
+     "pAS": 0.3889,
+     "RO": 8,
+     "BP": 11,
+     "BR": 9,
+     "AS": 7,
+     "net": -0.1294
+    },
+    {
+     "PF": 76,
+     "PR": 64,
+     "poss": 77.12,
+     "ritme": 75.94,
+     "OER": 0.9855,
+     "DER": 0.8561,
+     "eFG": 0.4453,
+     "eFG_riv": 0.3814,
+     "pRO": 0.2564,
+     "pRD": 0.8,
+     "pBP": 0.1686,
+     "pBP_riv": 0.1471,
+     "FTr": 0.3594,
+     "t3r": 0.3594,
+     "pT2": 0.5122,
+     "pT3": 0.2174,
+     "pTL": 0.8261,
+     "pAS": 0.2692,
+     "RO": 10,
+     "BP": 13,
+     "BR": 3,
+     "AS": 7,
+     "net": 0.1294
+    }
+   ]
   }
  ],
  "desviacions": [
@@ -756,6 +826,30 @@
    "valor": 0.0862,
    "mitjana": 0.1966,
    "z": -3.95
+  },
+  {
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "rival": "MARISCOS ANTÓN CORTEGADA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.9855,
+   "mitjana": 0.8443,
+   "z": 1.52
+  },
+  {
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "rival": "MARISCOS ANTÓN CORTEGADA",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.2,
+   "mitjana": 0.4378,
+   "z": -1.56
+  },
+  {
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "rival": "MARISCOS ANTÓN CORTEGADA",
+   "metrica": "ràtio de TL",
+   "valor": 0.4915,
+   "mitjana": 0.202,
+   "z": 4.79
   }
  ],
  "sorpreses": [
@@ -839,6 +933,20 @@
    "quintet": "C.LOUREIRO / L.TESSON / M.ANGULO / M.SANCHEZ / S.ANNE",
    "quintet_rival": "L.GARCIA / L.OROSZ / M.GARCIA / P.NDIAYE / S.LLANOS",
    "temps_mort": []
+  },
+  {
+   "id": 2524739,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "punts": 13,
+   "de": "Q2 06:09",
+   "a": "Q2 03:52",
+   "marcador": "20-27 → 20-40",
+   "quintet": ".RAIDA / L.TESSON / M.ANGULO / M.SANCHEZ / N.ZABALA",
+   "quintet_rival": "A.DÉNES / E.SEVILLA / M.COLOM / P.GARCIA / P.LAURENSON",
+   "temps_mort": [
+    "Q2 06:09",
+    "Q2 04:19"
+   ]
   },
   {
    "id": 2524736,
@@ -1014,6 +1122,26 @@
    "partits_previs": 5
   },
   {
+   "id": 2524739,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "jugadora": "C. LOUREIRO CURRAS",
+   "min": 33.22,
+   "PT": 20,
+   "REB": 11,
+   "AS": 0,
+   "BP": 1,
+   "T2": "6/9",
+   "T3": "1/1",
+   "TL": "5/6",
+   "VAL": 29,
+   "pm": 6,
+   "doble_doble": true,
+   "TS": 0.791,
+   "VAL_mitjana": 13.8,
+   "z": 2.41,
+   "partits_previs": 5
+  },
+  {
    "id": 2524738,
    "equip": "MARISCOS ANTÓN CORTEGADA",
    "jugadora": "M. ANGULO QUINTANA",
@@ -1111,6 +1239,26 @@
    "TS": 0.875,
    "VAL_mitjana": 18.6,
    "z": 0.24,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524739,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "jugadora": "M. ANGULO QUINTANA",
+   "min": 21.98,
+   "PT": 18,
+   "REB": 8,
+   "AS": 1,
+   "BP": 3,
+   "T2": "8/9",
+   "T3": "0/1",
+   "TL": "2/2",
+   "VAL": 21,
+   "pm": 19,
+   "doble_doble": false,
+   "TS": 0.827,
+   "VAL_mitjana": 14.8,
+   "z": 0.43,
    "partits_previs": 5
   },
   {
@@ -1311,6 +1459,46 @@
    "TS": 0.487,
    "VAL_mitjana": 2.6,
    "z": 2.04,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524739,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "jugadora": "G. JORGE GARCIA",
+   "min": 28.48,
+   "PT": 12,
+   "REB": 11,
+   "AS": 0,
+   "BP": 0,
+   "T2": "0/8",
+   "T3": "2/7",
+   "TL": "6/10",
+   "VAL": 12,
+   "pm": 6,
+   "doble_doble": true,
+   "TS": 0.309,
+   "VAL_mitjana": 13.6,
+   "z": -0.14,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524739,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "jugadora": "B. MANIVESA DOPICO",
+   "min": 27.7,
+   "PT": 10,
+   "REB": 6,
+   "AS": 1,
+   "BP": 5,
+   "T2": "1/4",
+   "T3": "2/2",
+   "TL": "2/2",
+   "VAL": 9,
+   "pm": -1,
+   "doble_doble": false,
+   "TS": 0.727,
+   "VAL_mitjana": 1.2,
+   "z": 3.01,
    "partits_previs": 5
   },
   {
@@ -1798,18 +1986,61 @@
     "minuts": 4.0,
     "dif": 4
    }
+  },
+  {
+   "id": 2524739,
+   "equip": "CB ISLA BONITA SANO SANO CATERING",
+   "mes_usat": {
+    "quintet": "A.DÉNES / E.SEVILLA / M.COLOM / P.GARCIA / P.LAURENSON",
+    "minuts": 5.2,
+    "dif": -10
+   },
+   "millor": {
+    "quintet": "B.MANIVESA / E.SEVILLA / G.JORGE / M.COLOM / P.GARCIA",
+    "minuts": 5.1,
+    "dif": -2
+   },
+   "pitjor": {
+    "quintet": "A.DÉNES / E.SEVILLA / M.COLOM / P.GARCIA / P.LAURENSON",
+    "minuts": 5.2,
+    "dif": -10
+   }
+  },
+  {
+   "id": 2524739,
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "mes_usat": {
+    "quintet": "C.LOUREIRO / L.TESSON / M.ANGULO / N.ZABALA / S.ANNE",
+    "minuts": 11.2,
+    "dif": 8
+   },
+   "millor": {
+    "quintet": "C.LOUREIRO / L.TESSON / M.ANGULO / N.ZABALA / S.ANNE",
+    "minuts": 11.2,
+    "dif": 8
+   },
+   "pitjor": {
+    "quintet": "C.LOUREIRO / M.CABELLO / M.SANCHEZ / M.SANMARTÍN / S.ANNE",
+    "minuts": 4.9,
+    "dif": -6
+   }
   }
  ],
  "classificacio": [
   {
    "equip": "CB ISLA BONITA SANO SANO CATERING",
    "V": 6,
-   "D": 0
+   "D": 1
   },
   {
    "equip": "GRUPO INTERBUS ALCOBENDAS",
    "V": 5,
    "D": 1
+  },
+  {
+   "equip": "MARISCOS ANTÓN CORTEGADA",
+   "V": 5,
+   "D": 2
   },
   {
    "equip": "ACEITES ABRIL ADBA SANFER",
@@ -1818,11 +2049,6 @@
   },
   {
    "equip": "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
-   "V": 4,
-   "D": 2
-  },
-  {
-   "equip": "MARISCOS ANTÓN CORTEGADA",
    "V": 4,
    "D": 2
   },
