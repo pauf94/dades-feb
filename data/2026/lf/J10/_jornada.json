@@ -1,0 +1,204 @@
+{
+ "comp": "lf",
+ "season": 2026,
+ "fase": "Liga Regular Único",
+ "jornada": 10,
+ "jornada_text": "Jornada 10(05/12/2026)",
+ "dates": {
+  "1": "2026-10-03",
+  "2": "2026-10-09",
+  "3": "2026-10-11",
+  "4": "2026-10-17",
+  "5": "2026-10-24",
+  "6": "2026-10-31",
+  "7": "2026-11-06",
+  "8": "2026-11-22",
+  "9": "2026-11-28",
+  "10": "2026-12-05",
+  "11": "2026-12-09",
+  "12": "2026-12-13",
+  "13": "2026-12-19",
+  "14": "2026-12-22",
+  "15": "2026-12-29",
+  "16": "2027-01-03",
+  "17": "2027-01-09",
+  "18": "2027-01-16",
+  "19": "2027-01-23",
+  "20": "2027-01-30",
+  "21": "2027-02-05",
+  "22": "2027-02-21",
+  "23": "2027-02-27",
+  "24": "2027-03-06",
+  "25": "2027-03-13",
+  "26": "2027-03-17",
+  "27": "2027-03-20",
+  "28": "2027-04-03",
+  "29": "2027-04-11",
+  "30": "2027-04-21"
+ },
+ "altres_jornades": [
+  2522855,
+  2522856,
+  2522857,
+  2522858,
+  2522859,
+  2522860,
+  2522861,
+  2522862
+ ],
+ "data": "05/12/2026",
+ "ids": [
+  2522847,
+  2522848,
+  2522849,
+  2522850,
+  2522851,
+  2522852,
+  2522853,
+  2522854
+ ],
+ "desplacats": [],
+ "ids_method": 3,
+ "generated": "2026-12-03T04:33:36.729269+00:00",
+ "games": [
+  {
+   "id": 2522847,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "05/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "BAXI FERROL - MOVISTAR ESTUDIANTES *-* 05/12/2026 18:30"
+  },
+  {
+   "id": 2522848,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "05/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "MIRAI EUSKOTREN - KUTXABANK ARASKI *-* 05/12/2026 18:00"
+  },
+  {
+   "id": 2522849,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "05/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "IMPULSO 360 ESTEPONA - CADI LA SEU *-* 05/12/2026 19:00"
+  },
+  {
+   "id": 2522850,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "06/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "HOZONO GLOBAL JAIRIS - DURÁN MAQUINARIA ENSINO *-* 06/12/2026 12:00"
+  },
+  {
+   "id": 2522851,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "05/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "CELTA FEMXA ZORKA - AZULMARINO MALLORCA PALMA *-* 05/12/2026 16:30"
+  },
+  {
+   "id": 2522852,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "05/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "MEINS AVENIDA - INNOVA-TSN LEGANÉS *-* 05/12/2026 17:00"
+  },
+  {
+   "id": 2522853,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "05/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "INVERSUS GERNIKA BIZKAIA - VALENCIA B.C. *-* 05/12/2026 19:00"
+  },
+  {
+   "id": 2522854,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "06/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "CASADEMONT ZARAGOZA - SPAR GIRONA *-* 06/12/2026 12:15"
+  }
+ ],
+ "pendents": [
+  {
+   "id": 2522847,
+   "date": "05/12/2026",
+   "fila": "BAXI FERROL - MOVISTAR ESTUDIANTES *-* 05/12/2026 18:30"
+  },
+  {
+   "id": 2522848,
+   "date": "05/12/2026",
+   "fila": "MIRAI EUSKOTREN - KUTXABANK ARASKI *-* 05/12/2026 18:00"
+  },
+  {
+   "id": 2522849,
+   "date": "05/12/2026",
+   "fila": "IMPULSO 360 ESTEPONA - CADI LA SEU *-* 05/12/2026 19:00"
+  },
+  {
+   "id": 2522850,
+   "date": "06/12/2026",
+   "fila": "HOZONO GLOBAL JAIRIS - DURÁN MAQUINARIA ENSINO *-* 06/12/2026 12:00"
+  },
+  {
+   "id": 2522851,
+   "date": "05/12/2026",
+   "fila": "CELTA FEMXA ZORKA - AZULMARINO MALLORCA PALMA *-* 05/12/2026 16:30"
+  },
+  {
+   "id": 2522852,
+   "date": "05/12/2026",
+   "fila": "MEINS AVENIDA - INNOVA-TSN LEGANÉS *-* 05/12/2026 17:00"
+  },
+  {
+   "id": 2522853,
+   "date": "05/12/2026",
+   "fila": "INVERSUS GERNIKA BIZKAIA - VALENCIA B.C. *-* 05/12/2026 19:00"
+  },
+  {
+   "id": 2522854,
+   "date": "06/12/2026",
+   "fila": "CASADEMONT ZARAGOZA - SPAR GIRONA *-* 06/12/2026 12:15"
+  }
+ ],
+ "completa": false
+}
