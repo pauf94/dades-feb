@@ -60,7 +60,7 @@
   2524520
  ],
  "ids_method": 3,
- "generated": "2026-12-07T16:44:41.016038+00:00",
+ "generated": "2026-12-07T22:28:32.709168+00:00",
  "games": [
   {
    "id": 2524519,
@@ -72,12 +72,9 @@
     51,
     76
    ],
-   "error": null,
    "date": "06/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524520,
@@ -95,12 +92,9 @@
     59,
     65
    ],
-   "error": null,
    "date": "05/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524522,
@@ -112,12 +106,9 @@
     81,
     70
    ],
-   "error": null,
    "date": "05/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524523,
@@ -129,12 +120,9 @@
     95,
     60
    ],
-   "error": null,
    "date": "05/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524524,
@@ -146,12 +134,9 @@
     68,
     43
    ],
-   "error": null,
    "date": "06/12/2026",
    "pbp_ok": false,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524525,
@@ -163,12 +148,9 @@
     52,
     60
    ],
-   "error": null,
    "date": "06/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524526,
@@ -180,14 +162,9 @@
     92,
     59
    ],
-   "error": null,
    "date": "05/12/2026",
    "pbp_ok": false,
-   "shots_ok": false,
-   "shot_mismatch": [
-    "J. EDWARDS 7/8"
-   ],
-   "shot_orphans": []
+   "shots_ok": false
   },
   {
    "id": 2524527,
