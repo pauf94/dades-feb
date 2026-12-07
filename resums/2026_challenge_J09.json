@@ -1,0 +1,1814 @@
+{
+ "jornada": 9,
+ "partits": [
+  {
+   "id": 2524519,
+   "equips": [
+    "MCR LIMA-HORTA BARCELONA",
+    "UNICAJA MIJAS"
+   ],
+   "marcador": [
+    51,
+    76
+   ],
+   "data": "06/12/2026",
+   "parcials": [
+    "10/21",
+    "15/20",
+    "14/15",
+    "12/20"
+   ],
+   "metriques": [
+    {
+     "PF": 51,
+     "PR": 76,
+     "poss": 78.16,
+     "ritme": 78.6,
+     "OER": 0.6525,
+     "DER": 0.9615,
+     "eFG": 0.3548,
+     "eFG_riv": 0.5159,
+     "pRO": 0.1795,
+     "pRD": 0.8387,
+     "pBP": 0.2175,
+     "pBP_riv": 0.1771,
+     "FTr": 0.2258,
+     "t3r": 0.3065,
+     "pT2": 0.3023,
+     "pT3": 0.3158,
+     "pTL": 0.5,
+     "pAS": 0.7895,
+     "RO": 7,
+     "BP": 17,
+     "BR": 8,
+     "AS": 15,
+     "net": -0.309
+    },
+    {
+     "PF": 76,
+     "PR": 51,
+     "poss": 79.04,
+     "ritme": 78.6,
+     "OER": 0.9615,
+     "DER": 0.6525,
+     "eFG": 0.5159,
+     "eFG_riv": 0.3548,
+     "pRO": 0.1613,
+     "pRD": 0.8205,
+     "pBP": 0.1771,
+     "pBP_riv": 0.2175,
+     "FTr": 0.254,
+     "t3r": 0.3492,
+     "pT2": 0.4634,
+     "pT3": 0.4091,
+     "pTL": 0.6875,
+     "pAS": 0.6071,
+     "RO": 5,
+     "BP": 14,
+     "BR": 10,
+     "AS": 17,
+     "net": 0.309
+    }
+   ]
+  },
+  {
+   "id": 2524521,
+   "equips": [
+    "MIPELLETYMAS B.F. LEON",
+    "DOMUSA TEKNIK ISB"
+   ],
+   "marcador": [
+    59,
+    65
+   ],
+   "data": "05/12/2026",
+   "parcials": [
+    "16/12",
+    "16/21",
+    "10/12",
+    "17/20"
+   ],
+   "metriques": [
+    {
+     "PF": 59,
+     "PR": 65,
+     "poss": 70.96,
+     "ritme": 73.06,
+     "OER": 0.8315,
+     "DER": 0.8648,
+     "eFG": 0.4492,
+     "eFG_riv": 0.3873,
+     "pRO": 0.2424,
+     "pRD": 0.6444,
+     "pBP": 0.2255,
+     "pBP_riv": 0.1863,
+     "FTr": 0.1525,
+     "t3r": 0.339,
+     "pT2": 0.3333,
+     "pT3": 0.45,
+     "pTL": 0.6667,
+     "pAS": 0.7727,
+     "RO": 8,
+     "BP": 16,
+     "BR": 6,
+     "AS": 17,
+     "net": -0.0334
+    },
+    {
+     "PF": 65,
+     "PR": 59,
+     "poss": 75.16,
+     "ritme": 73.06,
+     "OER": 0.8648,
+     "DER": 0.8315,
+     "eFG": 0.3873,
+     "eFG_riv": 0.4492,
+     "pRO": 0.3556,
+     "pRD": 0.7576,
+     "pBP": 0.1863,
+     "pBP_riv": 0.2255,
+     "FTr": 0.1972,
+     "t3r": 0.4789,
+     "pT2": 0.3784,
+     "pT3": 0.2647,
+     "pTL": 0.7143,
+     "pAS": 0.5652,
+     "RO": 16,
+     "BP": 14,
+     "BR": 9,
+     "AS": 13,
+     "net": 0.0334
+    }
+   ]
+  },
+  {
+   "id": 2524522,
+   "equips": [
+    "BOSONIT UNIBASKET",
+    "VALENCIA BASKET"
+   ],
+   "marcador": [
+    81,
+    70
+   ],
+   "data": "05/12/2026",
+   "parcials": [
+    "18/22",
+    "20/18",
+    "17/21",
+    "26/9"
+   ],
+   "metriques": [
+    {
+     "PF": 81,
+     "PR": 70,
+     "poss": 73.24,
+     "ritme": 76.2,
+     "OER": 1.106,
+     "DER": 0.8843,
+     "eFG": 0.6364,
+     "eFG_riv": 0.3987,
+     "pRO": 0.36,
+     "pRD": 0.5897,
+     "pBP": 0.2458,
+     "pBP_riv": 0.1263,
+     "FTr": 0.3818,
+     "t3r": 0.4545,
+     "pT2": 0.5667,
+     "pT3": 0.48,
+     "pTL": 0.5238,
+     "pAS": 0.7931,
+     "RO": 9,
+     "BP": 18,
+     "BR": 8,
+     "AS": 23,
+     "net": 0.2217
+    },
+    {
+     "PF": 70,
+     "PR": 81,
+     "poss": 79.16,
+     "ritme": 76.2,
+     "OER": 0.8843,
+     "DER": 1.106,
+     "eFG": 0.3987,
+     "eFG_riv": 0.6364,
+     "pRO": 0.4103,
+     "pRD": 0.64,
+     "pBP": 0.1263,
+     "pBP_riv": 0.2458,
+     "FTr": 0.1772,
+     "t3r": 0.3038,
+     "pT2": 0.4909,
+     "pT3": 0.125,
+     "pTL": 0.5,
+     "pAS": 0.4667,
+     "RO": 16,
+     "BP": 10,
+     "BR": 11,
+     "AS": 14,
+     "net": -0.2217
+    }
+   ]
+  },
+  {
+   "id": 2524523,
+   "equips": [
+    "OSES CONSTRUCCION",
+    "RECOLETAS ZAMORA"
+   ],
+   "marcador": [
+    95,
+    60
+   ],
+   "data": "05/12/2026",
+   "parcials": [
+    "24/13",
+    "21/16",
+    "24/13",
+    "26/18"
+   ],
+   "metriques": [
+    {
+     "PF": 95,
+     "PR": 60,
+     "poss": 82.48,
+     "ritme": 83.26,
+     "OER": 1.1518,
+     "DER": 0.7139,
+     "eFG": 0.5704,
+     "eFG_riv": 0.3879,
+     "pRO": 0.4412,
+     "pRD": 0.875,
+     "pBP": 0.2304,
+     "pBP_riv": 0.2737,
+     "FTr": 0.2394,
+     "t3r": 0.2958,
+     "pT2": 0.54,
+     "pT3": 0.4286,
+     "pTL": 0.8235,
+     "pAS": 0.5833,
+     "RO": 15,
+     "BP": 19,
+     "BR": 12,
+     "AS": 21,
+     "net": 0.4378
+    },
+    {
+     "PF": 60,
+     "PR": 95,
+     "poss": 84.04,
+     "ritme": 83.26,
+     "OER": 0.7139,
+     "DER": 1.1518,
+     "eFG": 0.3879,
+     "eFG_riv": 0.5704,
+     "pRO": 0.125,
+     "pRD": 0.5588,
+     "pBP": 0.2737,
+     "pBP_riv": 0.2304,
+     "FTr": 0.2759,
+     "t3r": 0.2931,
+     "pT2": 0.439,
+     "pT3": 0.1765,
+     "pTL": 0.9375,
+     "pAS": 0.5238,
+     "RO": 4,
+     "BP": 23,
+     "BR": 9,
+     "AS": 11,
+     "net": -0.4378
+    }
+   ]
+  },
+  {
+   "id": 2524524,
+   "equips": [
+    "SPAR GRAN CANARIA",
+    "FUSTECMA NBF CASTELLÓ"
+   ],
+   "marcador": [
+    68,
+    43
+   ],
+   "data": "06/12/2026",
+   "parcials": [
+    "20/13",
+    "15/9",
+    "17/17",
+    "16/4"
+   ],
+   "metriques": [
+    {
+     "PF": 68,
+     "PR": 43,
+     "poss": 73.92,
+     "ritme": 71.48,
+     "OER": 0.9199,
+     "DER": 0.6228,
+     "eFG": 0.4531,
+     "eFG_riv": 0.3364,
+     "pRO": 0.4,
+     "pRD": 0.7778,
+     "pBP": 0.1894,
+     "pBP_riv": 0.2173,
+     "FTr": 0.2812,
+     "t3r": 0.375,
+     "pT2": 0.575,
+     "pT3": 0.1667,
+     "pTL": 0.5556,
+     "pAS": 0.5926,
+     "RO": 12,
+     "BP": 14,
+     "BR": 8,
+     "AS": 16,
+     "net": 0.2971
+    },
+    {
+     "PF": 43,
+     "PR": 68,
+     "poss": 69.04,
+     "ritme": 71.48,
+     "OER": 0.6228,
+     "DER": 0.9199,
+     "eFG": 0.3364,
+     "eFG_riv": 0.4531,
+     "pRO": 0.2222,
+     "pRD": 0.6,
+     "pBP": 0.2173,
+     "pBP_riv": 0.1894,
+     "FTr": 0.2909,
+     "t3r": 0.6182,
+     "pT2": 0.381,
+     "pT3": 0.2059,
+     "pTL": 0.375,
+     "pAS": 0.5333,
+     "RO": 8,
+     "BP": 15,
+     "BR": 8,
+     "AS": 8,
+     "net": -0.2971
+    }
+   ]
+  },
+  {
+   "id": 2524525,
+   "equips": [
+    "LA LAGUNA TOYOTA ADAREVA",
+    "SPARKING TRUTH MARISTAS"
+   ],
+   "marcador": [
+    52,
+    60
+   ],
+   "data": "06/12/2026",
+   "parcials": [
+    "15/14",
+    "9/4",
+    "18/18",
+    "10/24"
+   ],
+   "metriques": [
+    {
+     "PF": 52,
+     "PR": 60,
+     "poss": 72.8,
+     "ritme": 74.38,
+     "OER": 0.7143,
+     "DER": 0.7899,
+     "eFG": 0.3558,
+     "eFG_riv": 0.3714,
+     "pRO": 0.2353,
+     "pRD": 0.7674,
+     "pBP": 0.2747,
+     "pBP_riv": 0.158,
+     "FTr": 0.3846,
+     "t3r": 0.3654,
+     "pT2": 0.3333,
+     "pT3": 0.2632,
+     "pTL": 0.75,
+     "pAS": 0.6875,
+     "RO": 8,
+     "BP": 20,
+     "BR": 7,
+     "AS": 11,
+     "net": -0.0756
+    },
+    {
+     "PF": 60,
+     "PR": 52,
+     "poss": 75.96,
+     "ritme": 74.38,
+     "OER": 0.7899,
+     "DER": 0.7143,
+     "eFG": 0.3714,
+     "eFG_riv": 0.3558,
+     "pRO": 0.2326,
+     "pRD": 0.7647,
+     "pBP": 0.158,
+     "pBP_riv": 0.2747,
+     "FTr": 0.1286,
+     "t3r": 0.4571,
+     "pT2": 0.3684,
+     "pT3": 0.25,
+     "pTL": 0.8889,
+     "pAS": 0.4545,
+     "RO": 10,
+     "BP": 12,
+     "BR": 12,
+     "AS": 10,
+     "net": 0.0756
+    }
+   ]
+  },
+  {
+   "id": 2524526,
+   "equips": [
+    "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+    "C.B. AL-QAZERES EXTREMADURA"
+   ],
+   "marcador": [
+    92,
+    59
+   ],
+   "data": "05/12/2026",
+   "parcials": [
+    "18/21",
+    "22/9",
+    "26/17",
+    "26/12"
+   ],
+   "metriques": [
+    {
+     "PF": 92,
+     "PR": 59,
+     "poss": 77.76,
+     "ritme": 78.46,
+     "OER": 1.1831,
+     "DER": 0.7453,
+     "eFG": 0.5938,
+     "eFG_riv": 0.3406,
+     "pRO": 0.5588,
+     "pRD": 0.8095,
+     "pBP": 0.2572,
+     "pBP_riv": 0.1516,
+     "FTr": 0.4531,
+     "t3r": 0.4219,
+     "pT2": 0.5405,
+     "pT3": 0.4444,
+     "pTL": 0.5517,
+     "pAS": 0.5938,
+     "RO": 19,
+     "BP": 20,
+     "BR": 9,
+     "AS": 19,
+     "net": 0.4378
+    },
+    {
+     "PF": 59,
+     "PR": 92,
+     "poss": 79.16,
+     "ritme": 78.46,
+     "OER": 0.7453,
+     "DER": 1.1831,
+     "eFG": 0.3406,
+     "eFG_riv": 0.5938,
+     "pRO": 0.1905,
+     "pRD": 0.4412,
+     "pBP": 0.1516,
+     "pBP_riv": 0.2572,
+     "FTr": 0.2029,
+     "t3r": 0.2464,
+     "pT2": 0.3077,
+     "pT3": 0.2941,
+     "pTL": 0.8571,
+     "pAS": 0.4762,
+     "RO": 8,
+     "BP": 12,
+     "BR": 9,
+     "AS": 10,
+     "net": -0.4378
+    }
+   ]
+  }
+ ],
+ "desviacions": [
+  {
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "rival": "UNICAJA MIJAS",
+   "metrica": "punts per possessió",
+   "valor": 0.6525,
+   "mitjana": 0.8001,
+   "z": -1.62
+  },
+  {
+   "equip": "UNICAJA MIJAS",
+   "rival": "MCR LIMA-HORTA BARCELONA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.6525,
+   "mitjana": 0.9036,
+   "z": -1.92
+  },
+  {
+   "equip": "UNICAJA MIJAS",
+   "rival": "MCR LIMA-HORTA BARCELONA",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.1613,
+   "mitjana": 0.2978,
+   "z": -2.98
+  },
+  {
+   "equip": "MIPELLETYMAS B.F. LEON",
+   "rival": "DOMUSA TEKNIK ISB",
+   "metrica": "ràtio de TL",
+   "valor": 0.1525,
+   "mitjana": 0.2757,
+   "z": -1.69
+  },
+  {
+   "equip": "DOMUSA TEKNIK ISB",
+   "rival": "MIPELLETYMAS B.F. LEON",
+   "metrica": "ràtio de TL",
+   "valor": 0.1972,
+   "mitjana": 0.3519,
+   "z": -1.65
+  },
+  {
+   "equip": "BOSONIT UNIBASKET",
+   "rival": "VALENCIA BASKET",
+   "metrica": "punts per possessió",
+   "valor": 1.106,
+   "mitjana": 0.8551,
+   "z": 1.53
+  },
+  {
+   "equip": "BOSONIT UNIBASKET",
+   "rival": "VALENCIA BASKET",
+   "metrica": "%eFG",
+   "valor": 0.6364,
+   "mitjana": 0.4296,
+   "z": 3.25
+  },
+  {
+   "equip": "BOSONIT UNIBASKET",
+   "rival": "VALENCIA BASKET",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.36,
+   "mitjana": 0.287,
+   "z": 2.28
+  },
+  {
+   "equip": "BOSONIT UNIBASKET",
+   "rival": "VALENCIA BASKET",
+   "metrica": "ràtio de TL",
+   "valor": 0.3818,
+   "mitjana": 0.1889,
+   "z": 3.27
+  },
+  {
+   "equip": "VALENCIA BASKET",
+   "rival": "BOSONIT UNIBASKET",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.4103,
+   "mitjana": 0.2475,
+   "z": 2.27
+  },
+  {
+   "equip": "VALENCIA BASKET",
+   "rival": "BOSONIT UNIBASKET",
+   "metrica": "% pèrdues",
+   "valor": 0.1263,
+   "mitjana": 0.269,
+   "z": -5.12
+  },
+  {
+   "equip": "VALENCIA BASKET",
+   "rival": "BOSONIT UNIBASKET",
+   "metrica": "ritme",
+   "valor": 76.2,
+   "mitjana": 84.44,
+   "z": -1.55
+  },
+  {
+   "equip": "OSES CONSTRUCCION",
+   "rival": "RECOLETAS ZAMORA",
+   "metrica": "%eFG",
+   "valor": 0.5704,
+   "mitjana": 0.4678,
+   "z": 1.96
+  },
+  {
+   "equip": "OSES CONSTRUCCION",
+   "rival": "RECOLETAS ZAMORA",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.4412,
+   "mitjana": 0.2703,
+   "z": 3.24
+  },
+  {
+   "equip": "OSES CONSTRUCCION",
+   "rival": "RECOLETAS ZAMORA",
+   "metrica": "% pèrdues",
+   "valor": 0.2304,
+   "mitjana": 0.166,
+   "z": 2.3
+  },
+  {
+   "equip": "RECOLETAS ZAMORA",
+   "rival": "OSES CONSTRUCCION",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.1518,
+   "mitjana": 0.807,
+   "z": 2.0
+  },
+  {
+   "equip": "RECOLETAS ZAMORA",
+   "rival": "OSES CONSTRUCCION",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.125,
+   "mitjana": 0.3428,
+   "z": -2.12
+  },
+  {
+   "equip": "RECOLETAS ZAMORA",
+   "rival": "OSES CONSTRUCCION",
+   "metrica": "ritme",
+   "valor": 83.26,
+   "mitjana": 75.045,
+   "z": 2.26
+  },
+  {
+   "equip": "SPAR GRAN CANARIA",
+   "rival": "FUSTECMA NBF CASTELLÓ",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.6228,
+   "mitjana": 0.8379,
+   "z": -1.97
+  },
+  {
+   "equip": "SPARKING TRUTH MARISTAS",
+   "rival": "LA LAGUNA TOYOTA ADAREVA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.7143,
+   "mitjana": 0.9093,
+   "z": -1.64
+  },
+  {
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "rival": "C.B. AL-QAZERES EXTREMADURA",
+   "metrica": "punts per possessió",
+   "valor": 1.1831,
+   "mitjana": 0.8451,
+   "z": 4.93
+  },
+  {
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "rival": "C.B. AL-QAZERES EXTREMADURA",
+   "metrica": "%eFG",
+   "valor": 0.5938,
+   "mitjana": 0.4046,
+   "z": 3.27
+  },
+  {
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "rival": "C.B. AL-QAZERES EXTREMADURA",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.5588,
+   "mitjana": 0.361,
+   "z": 2.23
+  },
+  {
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "rival": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "metrica": "punts per possessió",
+   "valor": 0.7453,
+   "mitjana": 0.908,
+   "z": -1.53
+  },
+  {
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "rival": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.1831,
+   "mitjana": 0.8969,
+   "z": 2.36
+  },
+  {
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "rival": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "metrica": "%eFG",
+   "valor": 0.3406,
+   "mitjana": 0.436,
+   "z": -1.68
+  },
+  {
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "rival": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.1905,
+   "mitjana": 0.3315,
+   "z": -1.67
+  }
+ ],
+ "sorpreses": [
+  {
+   "id": 2524521,
+   "guanyador": "DOMUSA TEKNIK ISB",
+   "tipus": "guanya tirant pitjor",
+   "eFG": [
+    0.449,
+    0.387
+   ]
+  }
+ ],
+ "ratxes": [
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "punts": 15,
+   "de": "Q3 04:25",
+   "a": "Q3 00:59",
+   "marcador": "53-40 → 68-40",
+   "quintet": "C.CAPELLAN / C.GARCIA / C.LANGARITA / M.BLANCO / V.GAUNA",
+   "quintet_rival": "A.HERNANGOMEZ / A.PEREZ / C.PEREZ / J.NAVARRO / L.SOARES",
+   "temps_mort": [
+    "Q3 03:56",
+    "Q3 01:53"
+   ]
+  },
+  {
+   "id": 2524522,
+   "equip": "BOSONIT UNIBASKET",
+   "punts": 14,
+   "de": "Q4 07:17",
+   "a": "Q4 03:01",
+   "marcador": "61-65 → 75-65",
+   "quintet": "C.ALDECOA / E.JACQUOT / L.GUTIERREZ / N.ZUBIAGA / S.HART",
+   "quintet_rival": "A.ALONSO / A.LISHCHUK / I.HERNANDEZ / L.SEGURA / M.SANZ",
+   "temps_mort": [
+    "Q4 03:35"
+   ]
+  },
+  {
+   "id": 2524525,
+   "equip": "SPARKING TRUTH MARISTAS",
+   "punts": 14,
+   "de": "Q4 05:45",
+   "a": "Q4 00:57",
+   "marcador": "49-46 → 49-60",
+   "quintet": "A.JIMENEZ / B.FONTANA / J.ZEBALLOS / M.NGNAWO / N.RIOS",
+   "quintet_rival": "F.BOHRÉ / M.BARNEDA / S.BASAEZ / S.CASTRO / T.BROWN",
+   "temps_mort": [
+    "Q4 00:57"
+   ]
+  },
+  {
+   "id": 2524519,
+   "equip": "UNICAJA MIJAS",
+   "punts": 13,
+   "de": "Q1 02:15",
+   "a": "Q2 08:43",
+   "marcador": "10-10 → 10-23",
+   "quintet": "A.ZUÑIGA / C.GUILLEN / D.REIS / L.VINDEL / S.AFONSO",
+   "quintet_rival": "A.BADOSA / C.RIPOLL / J.PUENTE / L.ROIG / M.COS",
+   "temps_mort": [
+    "Q1 01:18"
+   ]
+  },
+  {
+   "id": 2524524,
+   "equip": "SPAR GRAN CANARIA",
+   "punts": 12,
+   "de": "Q4 07:55",
+   "a": "Q4 02:52",
+   "marcador": "54-42 → 66-42",
+   "quintet": "A.MBENGUE / J.NOBLE / L.PEREZ / L.TOURE / M.DOUMBIA",
+   "quintet_rival": "J.POWELL / L.REAL / L.RUIZ / L.TCHIDA / T.DA",
+   "temps_mort": [
+    "Q4 06:24"
+   ]
+  },
+  {
+   "id": 2524526,
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "punts": 12,
+   "de": "Q3 06:15",
+   "a": "Q3 03:15",
+   "marcador": "47-34 → 59-34",
+   "quintet": "A.SENOSIAIN / E.MORENO / I.ARAÚJO / J.EDWARDS / M.NESTOR",
+   "quintet_rival": "C.FERREIRA / C.GONZALEZ / C.PRATTER / C.SUÁREZ / M.BARATA",
+   "temps_mort": [
+    "Q3 04:19"
+   ]
+  },
+  {
+   "id": 2524519,
+   "equip": "UNICAJA MIJAS",
+   "punts": 11,
+   "de": "Q4 05:55",
+   "a": "Q4 03:15",
+   "marcador": "46-60 → 46-71",
+   "quintet": "D.REIS / F.PARRA / S.AFONSO / S.GALERON / S.SAMUEL",
+   "quintet_rival": "A.BADOSA / C.RIPOLL / J.PUENTE / L.ROIG / M.COS",
+   "temps_mort": []
+  },
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "punts": 10,
+   "de": "Q1 06:28",
+   "a": "Q1 04:15",
+   "marcador": "7-10 → 17-10",
+   "quintet": "A.WONE / C.CAPELLAN / C.GARCIA / M.BLANCO / V.GAUNA",
+   "quintet_rival": "A.HERNANGOMEZ / A.PEREZ / J.NAVARRO / L.SOARES / S.KOSAREVA",
+   "temps_mort": []
+  },
+  {
+   "id": 2524526,
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "punts": 10,
+   "de": "Q1 08:25",
+   "a": "Q1 06:18",
+   "marcador": "2-0 → 2-10",
+   "quintet": "C.FERREIRA / C.GONZALEZ / C.PRATTER / C.SUÁREZ / N.LISTE",
+   "quintet_rival": "A.SENOSIAIN / E.MORENO / I.ARAÚJO / J.EDWARDS / M.NESTOR",
+   "temps_mort": []
+  },
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "punts": 9,
+   "de": "Q2 05:32",
+   "a": "Q2 03:27",
+   "marcador": "32-25 → 41-25",
+   "quintet": "A.DIEZ / A.WONE / C.CAPELLAN / C.GARCIA / C.LANGARITA",
+   "quintet_rival": "A.HERNANGOMEZ / A.PEREZ / C.PEREZ / J.NAVARRO / S.KOSAREVA",
+   "temps_mort": [
+    "Q2 05:03"
+   ]
+  },
+  {
+   "id": 2524525,
+   "equip": "LA LAGUNA TOYOTA ADAREVA",
+   "punts": 9,
+   "de": "Q2 07:03",
+   "a": "Q2 01:27",
+   "marcador": "15-16 → 24-16",
+   "quintet": "A.NEGRIN / F.BOHRÉ / M.GOMEZ / S.CASTRO / T.BROWN",
+   "quintet_rival": "A.COULIBALY / A.JIMENEZ / B.FONTANA / E.FILGUEIRA / N.RIOS",
+   "temps_mort": [
+    "Q2 06:20",
+    "Q2 03:03"
+   ]
+  },
+  {
+   "id": 2524526,
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "punts": 9,
+   "de": "Q2 09:07",
+   "a": "Q2 06:17",
+   "marcador": "16-22 → 25-22",
+   "quintet": "A.ALCANTARA / J.EDWARDS / L.FONTELA / L.MOYA / R.LEHTORANTA",
+   "quintet_rival": "C.FERREIRA / C.PRATTER / C.PRIETO / L.SALMERON / N.LISTE",
+   "temps_mort": [
+    "Q2 08:04"
+   ]
+  },
+  {
+   "id": 2524521,
+   "equip": "MIPELLETYMAS B.F. LEON",
+   "punts": 8,
+   "de": "Q1 05:19",
+   "a": "Q1 03:09",
+   "marcador": "5-10 → 13-10",
+   "quintet": "A.BOQUETE / A.MARTIN / F.DEMBELE / J.MARTINEZ / M.FERRERAS",
+   "quintet_rival": "A.ESNAL / A.LIZUNDIA / A.NDIBA / K.FILEWICH / L.FINAU",
+   "temps_mort": [
+    "Q1 04:40"
+   ]
+  },
+  {
+   "id": 2524521,
+   "equip": "DOMUSA TEKNIK ISB",
+   "punts": 8,
+   "de": "Q4 09:36",
+   "a": "Q4 08:36",
+   "marcador": "42-45 → 42-53",
+   "quintet": "A.ESNAL / A.LIZUNDIA / A.NDIBA / D.GUTIERREZ / L.FINAU",
+   "quintet_rival": "C.CELAYA / D.DÍAZ / J.MARTINEZ / L.MELERO / S.CASTRO",
+   "temps_mort": [
+    "Q4 09:04"
+   ]
+  },
+  {
+   "id": 2524521,
+   "equip": "MIPELLETYMAS B.F. LEON",
+   "punts": 8,
+   "de": "Q4 07:16",
+   "a": "Q4 04:46",
+   "marcador": "46-59 → 54-59",
+   "quintet": "A.BOQUETE / A.MARTIN / J.MARTINEZ / M.FERRERAS / S.CASTRO",
+   "quintet_rival": "A.ESNAL / A.LIZUNDIA / A.NDIBA / D.GUTIERREZ / G.LEAUPEPE",
+   "temps_mort": [
+    "Q4 04:46"
+   ]
+  },
+  {
+   "id": 2524524,
+   "equip": "SPAR GRAN CANARIA",
+   "punts": 8,
+   "de": "Q3 04:51",
+   "a": "Q3 02:23",
+   "marcador": "40-31 → 48-31",
+   "quintet": "A.MBENGUE / E.SOLE / J.NOBLE / L.TOURE / M.DOUMBIA",
+   "quintet_rival": "J.GOMEZ / J.POWELL / L.CAMPOS / L.JOVENA / L.TCHIDA",
+   "temps_mort": [
+    "Q3 02:23"
+   ]
+  }
+ ],
+ "individuals": [
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "jugadora": "C. CAPELLAN SANTANA",
+   "min": 32.28,
+   "PT": 25,
+   "REB": 3,
+   "AS": 5,
+   "BP": 2,
+   "T2": "5/8",
+   "T3": "2/4",
+   "TL": "9/10",
+   "VAL": 37,
+   "pm": 34,
+   "doble_doble": false,
+   "TS": 0.762,
+   "VAL_mitjana": 15.38,
+   "z": 1.51,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524522,
+   "equip": "BOSONIT UNIBASKET",
+   "jugadora": "E. JACQUOT",
+   "min": 31.22,
+   "PT": 23,
+   "REB": 8,
+   "AS": 1,
+   "BP": 1,
+   "T2": "3/4",
+   "T3": "5/7",
+   "TL": "2/4",
+   "VAL": 29,
+   "pm": 22,
+   "doble_doble": false,
+   "TS": 0.901,
+   "VAL_mitjana": 12.12,
+   "z": 1.46,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524524,
+   "equip": "SPAR GRAN CANARIA",
+   "jugadora": "J. NOBLE",
+   "min": 40.0,
+   "PT": 15,
+   "REB": 10,
+   "AS": 5,
+   "BP": 0,
+   "T2": "3/4",
+   "T3": "3/7",
+   "TL": "0/0",
+   "VAL": 28,
+   "pm": 25,
+   "doble_doble": true,
+   "TS": 0.682,
+   "VAL_mitjana": 17.5,
+   "z": 1.41,
+   "partits_previs": 6
+  },
+  {
+   "id": 2524519,
+   "equip": "UNICAJA MIJAS",
+   "jugadora": "F. PARRA",
+   "min": 29.45,
+   "PT": 14,
+   "REB": 4,
+   "AS": 6,
+   "BP": 0,
+   "T2": "2/2",
+   "T3": "1/4",
+   "TL": "7/8",
+   "VAL": 26,
+   "pm": 18,
+   "doble_doble": false,
+   "TS": 0.735,
+   "VAL_mitjana": 10.38,
+   "z": 2.24,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "jugadora": "C. GARCIA PAUNERO",
+   "min": 26.83,
+   "PT": 20,
+   "REB": 9,
+   "AS": 2,
+   "BP": 1,
+   "T2": "4/6",
+   "T3": "4/6",
+   "TL": "0/0",
+   "VAL": 26,
+   "pm": 27,
+   "doble_doble": false,
+   "TS": 0.833,
+   "VAL_mitjana": 16,
+   "z": 1.22,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524519,
+   "equip": "UNICAJA MIJAS",
+   "jugadora": "S. GALERON ALVAREZ",
+   "min": 32.23,
+   "PT": 12,
+   "REB": 11,
+   "AS": 3,
+   "BP": 2,
+   "T2": "3/6",
+   "T3": "2/3",
+   "TL": "0/0",
+   "VAL": 24,
+   "pm": 20,
+   "doble_doble": true,
+   "TS": 0.667,
+   "VAL_mitjana": 16.43,
+   "z": 0.77,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "jugadora": "C. LANGARITA HERNANDEZ",
+   "min": 23.3,
+   "PT": 18,
+   "REB": 3,
+   "AS": 3,
+   "BP": 0,
+   "T2": "7/11",
+   "T3": "0/1",
+   "TL": "4/6",
+   "VAL": 23,
+   "pm": 27,
+   "doble_doble": false,
+   "TS": 0.615,
+   "VAL_mitjana": 2.5,
+   "z": 5.37,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524524,
+   "equip": "SPAR GRAN CANARIA",
+   "jugadora": "M. DOUMBIA",
+   "min": 36.25,
+   "PT": 19,
+   "REB": 10,
+   "AS": 3,
+   "BP": 4,
+   "T2": "7/12",
+   "T3": "0/2",
+   "TL": "5/7",
+   "VAL": 23,
+   "pm": 24,
+   "doble_doble": true,
+   "TS": 0.556,
+   "VAL_mitjana": 12.25,
+   "z": 0.95,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524521,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "A. ESNAL AGUIRRE",
+   "min": 28.45,
+   "PT": 14,
+   "REB": 4,
+   "AS": 5,
+   "BP": 2,
+   "T2": "2/4",
+   "T3": "2/5",
+   "TL": "4/4",
+   "VAL": 21,
+   "pm": 0,
+   "doble_doble": false,
+   "TS": 0.651,
+   "VAL_mitjana": 7.71,
+   "z": 2.46,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524522,
+   "equip": "BOSONIT UNIBASKET",
+   "jugadora": "L. GUTIERREZ LANCHO",
+   "min": 30.58,
+   "PT": 14,
+   "REB": 2,
+   "AS": 7,
+   "BP": 2,
+   "T2": "3/6",
+   "T3": "2/4",
+   "TL": "2/2",
+   "VAL": 21,
+   "pm": 26,
+   "doble_doble": false,
+   "TS": 0.643,
+   "VAL_mitjana": 8.5,
+   "z": 1.63,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524523,
+   "equip": "RECOLETAS ZAMORA",
+   "jugadora": "L. SOARES JOSEFINO",
+   "min": 26.4,
+   "PT": 13,
+   "REB": 6,
+   "AS": 1,
+   "BP": 3,
+   "T2": "4/5",
+   "T3": "0/3",
+   "TL": "5/5",
+   "VAL": 20,
+   "pm": -21,
+   "doble_doble": false,
+   "TS": 0.637,
+   "VAL_mitjana": 14.62,
+   "z": 0.85,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524526,
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "jugadora": "C. PRATTER",
+   "min": 30.67,
+   "PT": 19,
+   "REB": 6,
+   "AS": 2,
+   "BP": 4,
+   "T2": "7/15",
+   "T3": "0/0",
+   "TL": "5/5",
+   "VAL": 19,
+   "pm": -13,
+   "doble_doble": false,
+   "TS": 0.552,
+   "VAL_mitjana": 14.25,
+   "z": 0.52,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524522,
+   "equip": "VALENCIA BASKET",
+   "jugadora": "L. SEGURA MORENO",
+   "min": 23.08,
+   "PT": 12,
+   "REB": 4,
+   "AS": 2,
+   "BP": 0,
+   "T2": "3/3",
+   "T3": "2/3",
+   "TL": "0/0",
+   "VAL": 18,
+   "pm": -9,
+   "doble_doble": false,
+   "TS": 1.0,
+   "VAL_mitjana": 4.8,
+   "z": 6.09,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "jugadora": "V. GAUNA",
+   "min": 27.27,
+   "PT": 10,
+   "REB": 10,
+   "AS": 1,
+   "BP": 3,
+   "T2": "3/6",
+   "T3": "1/3",
+   "TL": "1/1",
+   "VAL": 17,
+   "pm": 28,
+   "doble_doble": true,
+   "TS": 0.53,
+   "VAL_mitjana": 9.75,
+   "z": 1.42,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524526,
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "jugadora": "L. MOYA BLANCH",
+   "min": 19.6,
+   "PT": 15,
+   "REB": 7,
+   "AS": 1,
+   "BP": 1,
+   "T2": "4/5",
+   "T3": "2/4",
+   "TL": "1/2",
+   "VAL": 16,
+   "pm": 17,
+   "doble_doble": false,
+   "TS": 0.759,
+   "VAL_mitjana": 2.71,
+   "z": 4.29,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524526,
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "jugadora": "M. NESTOR",
+   "min": 18.87,
+   "PT": 13,
+   "REB": 10,
+   "AS": 1,
+   "BP": 5,
+   "T2": "4/7",
+   "T3": "0/0",
+   "TL": "5/9",
+   "VAL": 16,
+   "pm": 1,
+   "doble_doble": true,
+   "TS": 0.593,
+   "VAL_mitjana": 10,
+   "z": null,
+   "partits_previs": 1
+  },
+  {
+   "id": 2524519,
+   "equip": "UNICAJA MIJAS",
+   "jugadora": "S. AFONSO GONZALEZ",
+   "min": 22.43,
+   "PT": 11,
+   "REB": 3,
+   "AS": 4,
+   "BP": 3,
+   "T2": "0/0",
+   "T3": "3/6",
+   "TL": "2/4",
+   "VAL": 15,
+   "pm": 22,
+   "doble_doble": false,
+   "TS": 0.709,
+   "VAL_mitjana": 4.25,
+   "z": 3.36,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524521,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "G. LEAUPEPE",
+   "min": 30.47,
+   "PT": 19,
+   "REB": 2,
+   "AS": 2,
+   "BP": 2,
+   "T2": "3/7",
+   "T3": "3/11",
+   "TL": "4/8",
+   "VAL": 13,
+   "pm": -4,
+   "doble_doble": false,
+   "TS": 0.441,
+   "VAL_mitjana": 16.57,
+   "z": -0.56,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524525,
+   "equip": "SPARKING TRUTH MARISTAS",
+   "jugadora": "J. ZEBALLOS RODDA",
+   "min": 27.85,
+   "PT": 20,
+   "REB": 1,
+   "AS": 2,
+   "BP": 3,
+   "T2": "0/4",
+   "T3": "5/12",
+   "TL": "5/5",
+   "VAL": 13,
+   "pm": 14,
+   "doble_doble": false,
+   "TS": 0.549,
+   "VAL_mitjana": 1.5,
+   "z": 2.63,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524526,
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "jugadora": "N. LISTE ALFONSIN",
+   "min": 25.78,
+   "PT": 6,
+   "REB": 3,
+   "AS": 2,
+   "BP": 0,
+   "T2": "2/7",
+   "T3": "0/0",
+   "TL": "2/4",
+   "VAL": 4,
+   "pm": -18,
+   "doble_doble": false,
+   "TS": 0.342,
+   "VAL_mitjana": 25.25,
+   "z": -2.3,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524519,
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "jugadora": "E. MORALES LÓPEZ",
+   "min": 22.32,
+   "PT": 4,
+   "REB": 5,
+   "AS": 1,
+   "BP": 2,
+   "T2": "2/10",
+   "T3": "0/1",
+   "TL": "0/2",
+   "VAL": -1,
+   "pm": -2,
+   "doble_doble": false,
+   "TS": 0.168,
+   "VAL_mitjana": 12.86,
+   "z": -2.38,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524521,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "L. FINAU",
+   "min": 14.72,
+   "PT": 5,
+   "REB": 1,
+   "AS": 1,
+   "BP": 3,
+   "T2": "0/1",
+   "T3": "1/4",
+   "TL": "2/2",
+   "VAL": -4,
+   "pm": 5,
+   "doble_doble": false,
+   "TS": 0.425,
+   "VAL_mitjana": 4.71,
+   "z": -1.89,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524526,
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "jugadora": "A. SUBIRATS TERUEL",
+   "min": 14.32,
+   "PT": 0,
+   "REB": 1,
+   "AS": 0,
+   "BP": 0,
+   "T2": "0/2",
+   "T3": "0/3",
+   "TL": "0/0",
+   "VAL": -7,
+   "pm": -10,
+   "doble_doble": false,
+   "TS": 0.0,
+   "VAL_mitjana": -0.12,
+   "z": -3.17,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524522,
+   "equip": "BOSONIT UNIBASKET",
+   "jugadora": "C. SAÑUDO TRILLO",
+   "min": 13.27,
+   "PT": 0,
+   "REB": 0,
+   "AS": 0,
+   "BP": 3,
+   "T2": "0/1",
+   "T3": "0/1",
+   "TL": "0/0",
+   "VAL": -8,
+   "pm": -11,
+   "doble_doble": false,
+   "TS": 0.0,
+   "VAL_mitjana": 1.38,
+   "z": -2.81,
+   "partits_previs": 8
+  }
+ ],
+ "finals_ajustats": [
+  {
+   "id": 2524521,
+   "equips": [
+    "MIPELLETYMAS B.F. LEON",
+    "DOMUSA TEKNIK ISB"
+   ],
+   "marcador": [
+    59,
+    65
+   ],
+   "marge_a_5_min": -7,
+   "marge_minim": 2,
+   "clutch": {
+    "minuts": 3.8,
+    "parcial": "MIPELLETYMAS B.F. LEON 2-6 DOMUSA TEKNIK ISB",
+    "destacada": "A. MARTIN CASTAÑEDA"
+   }
+  },
+  {
+   "id": 2524522,
+   "equips": [
+    "BOSONIT UNIBASKET",
+    "VALENCIA BASKET"
+   ],
+   "marcador": [
+    81,
+    70
+   ],
+   "marge_a_5_min": 1,
+   "marge_minim": 1,
+   "clutch": {
+    "minuts": 1.8,
+    "parcial": "BOSONIT UNIBASKET 7-0 VALENCIA BASKET",
+    "destacada": "M. TERRER VAN GOOL"
+   }
+  },
+  {
+   "id": 2524525,
+   "equips": [
+    "LA LAGUNA TOYOTA ADAREVA",
+    "SPARKING TRUTH MARISTAS"
+   ],
+   "marcador": [
+    52,
+    60
+   ],
+   "marge_a_5_min": -4,
+   "marge_minim": 4,
+   "clutch": {
+    "minuts": 0.6,
+    "parcial": "LA LAGUNA TOYOTA ADAREVA 0-2 SPARKING TRUTH MARISTAS",
+    "destacada": "M. NGNAWO NGUIENSAM"
+   }
+  }
+ ],
+ "quintets": [
+  {
+   "id": 2524519,
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "mes_usat": {
+    "quintet": "A.BADOSA / C.RIPOLL / J.PUENTE / L.ROIG / M.COS",
+    "minuts": 5.1,
+    "dif": -16
+   },
+   "millor": {
+    "quintet": "A.BADOSA / C.RIPOLL / J.PUENTE / L.ROIG / M.COS",
+    "minuts": 5.1,
+    "dif": -16
+   },
+   "pitjor": {
+    "quintet": "A.BADOSA / C.RIPOLL / J.PUENTE / L.ROIG / M.COS",
+    "minuts": 5.1,
+    "dif": -16
+   }
+  },
+  {
+   "id": 2524519,
+   "equip": "UNICAJA MIJAS",
+   "mes_usat": {
+    "quintet": "D.REIS / F.PARRA / L.VINDEL / S.GALERON / S.SAMUEL",
+    "minuts": 8.5,
+    "dif": 5
+   },
+   "millor": {
+    "quintet": "D.REIS / F.PARRA / L.VINDEL / S.GALERON / S.SAMUEL",
+    "minuts": 8.5,
+    "dif": 5
+   },
+   "pitjor": {
+    "quintet": "A.ZUÑIGA / D.REIS / F.PARRA / L.VINDEL / S.GALERON",
+    "minuts": 4.2,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2524521,
+   "equip": "MIPELLETYMAS B.F. LEON",
+   "mes_usat": {
+    "quintet": "A.BOQUETE / A.MARTIN / J.MARTINEZ / M.FERRERAS / S.CASTRO",
+    "minuts": 13.1,
+    "dif": 1
+   },
+   "millor": {
+    "quintet": "A.BOQUETE / J.MARTINEZ / L.MELERO / M.FERRERAS / S.CASTRO",
+    "minuts": 7.0,
+    "dif": 4
+   },
+   "pitjor": {
+    "quintet": "A.BOQUETE / A.MARTIN / F.DEMBELE / J.MARTINEZ / M.FERRERAS",
+    "minuts": 9.6,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2524521,
+   "equip": "DOMUSA TEKNIK ISB",
+   "mes_usat": {
+    "quintet": "A.ESNAL / A.NDIBA / G.LEAUPEPE / K.FILEWICH / M.GUTIERREZ",
+    "minuts": 4.1,
+    "dif": 3
+   },
+   "millor": {
+    "quintet": "A.ESNAL / A.NDIBA / G.LEAUPEPE / K.FILEWICH / M.GUTIERREZ",
+    "minuts": 4.1,
+    "dif": 3
+   },
+   "pitjor": {
+    "quintet": "A.ESNAL / A.NDIBA / G.LEAUPEPE / K.FILEWICH / M.GUTIERREZ",
+    "minuts": 4.1,
+    "dif": 3
+   }
+  },
+  {
+   "id": 2524522,
+   "equip": "BOSONIT UNIBASKET",
+   "mes_usat": {
+    "quintet": "E.JACQUOT / L.GUTIERREZ / M.ALONSO / N.ZUBIAGA / S.HART",
+    "minuts": 7.2,
+    "dif": 10
+   },
+   "millor": {
+    "quintet": "E.JACQUOT / L.GUTIERREZ / M.ALONSO / N.ZUBIAGA / S.HART",
+    "minuts": 7.2,
+    "dif": 10
+   },
+   "pitjor": {
+    "quintet": "C.SAÑUDO / E.JACQUOT / L.GUTIERREZ / N.ZUBIAGA / S.HART",
+    "minuts": 4.0,
+    "dif": 5
+   }
+  },
+  {
+   "id": 2524522,
+   "equip": "VALENCIA BASKET",
+   "mes_usat": {
+    "quintet": "A.ALONSO / C.CHE / F.FILOR / I.BRONCANO / I.HERNANDEZ",
+    "minuts": 3.4,
+    "dif": 1
+   },
+   "millor": null,
+   "pitjor": null
+  },
+  {
+   "id": 2524523,
+   "equip": "OSES CONSTRUCCION",
+   "mes_usat": {
+    "quintet": "A.WONE / C.CAPELLAN / C.GARCIA / M.BLANCO / V.GAUNA",
+    "minuts": 12.2,
+    "dif": 4
+   },
+   "millor": {
+    "quintet": "A.DIEZ / C.CAPELLAN / C.LANGARITA / M.BLANCO / P.GARCIA",
+    "minuts": 4.8,
+    "dif": 6
+   },
+   "pitjor": {
+    "quintet": "A.WONE / C.CAPELLAN / C.GARCIA / M.BLANCO / V.GAUNA",
+    "minuts": 12.2,
+    "dif": 4
+   }
+  },
+  {
+   "id": 2524523,
+   "equip": "RECOLETAS ZAMORA",
+   "mes_usat": {
+    "quintet": "A.HERNANGOMEZ / A.PEREZ / J.NAVARRO / L.SOARES / S.KOSAREVA",
+    "minuts": 8.4,
+    "dif": -10
+   },
+   "millor": {
+    "quintet": "A.PEREZ / C.PEREZ / J.NAVARRO / L.SOARES / S.KOSAREVA",
+    "minuts": 8.0,
+    "dif": -6
+   },
+   "pitjor": {
+    "quintet": "A.HERNANGOMEZ / A.PEREZ / J.NAVARRO / L.SOARES / S.KOSAREVA",
+    "minuts": 8.4,
+    "dif": -10
+   }
+  },
+  {
+   "id": 2524524,
+   "equip": "SPAR GRAN CANARIA",
+   "mes_usat": {
+    "quintet": "A.MBENGUE / J.NOBLE / L.PEREZ / L.TOURE / M.DOUMBIA",
+    "minuts": 10.5,
+    "dif": 10
+   },
+   "millor": {
+    "quintet": "A.MBENGUE / J.NOBLE / L.PEREZ / L.TOURE / M.DOUMBIA",
+    "minuts": 10.5,
+    "dif": 10
+   },
+   "pitjor": {
+    "quintet": "J.NOBLE / L.PEREZ / L.TOURE / M.DOUMBIA / T.EZEANATOGU",
+    "minuts": 5.9,
+    "dif": 1
+   }
+  },
+  {
+   "id": 2524524,
+   "equip": "FUSTECMA NBF CASTELLÓ",
+   "mes_usat": {
+    "quintet": "C.ARFINENGO / J.GOMEZ / J.POWELL / L.CAMPOS / L.TCHIDA",
+    "minuts": 5.6,
+    "dif": -5
+   },
+   "millor": {
+    "quintet": "J.GOMEZ / J.POWELL / L.CAMPOS / L.JOVENA / L.TCHIDA",
+    "minuts": 5.2,
+    "dif": 2
+   },
+   "pitjor": {
+    "quintet": "C.ARFINENGO / J.GOMEZ / J.POWELL / L.CAMPOS / L.TCHIDA",
+    "minuts": 5.6,
+    "dif": -5
+   }
+  },
+  {
+   "id": 2524525,
+   "equip": "LA LAGUNA TOYOTA ADAREVA",
+   "mes_usat": {
+    "quintet": "M.BARNEDA / M.GOMEZ / S.BASAEZ / S.CASTRO / T.BROWN",
+    "minuts": 6.9,
+    "dif": -6
+   },
+   "millor": {
+    "quintet": "M.BARNEDA / M.GOMEZ / S.BASAEZ / S.CASTRO / T.BROWN",
+    "minuts": 6.9,
+    "dif": -6
+   },
+   "pitjor": {
+    "quintet": "M.BARNEDA / M.GOMEZ / S.BASAEZ / S.CASTRO / T.BROWN",
+    "minuts": 6.9,
+    "dif": -6
+   }
+  },
+  {
+   "id": 2524525,
+   "equip": "SPARKING TRUTH MARISTAS",
+   "mes_usat": {
+    "quintet": "A.COULIBALY / A.JIMENEZ / B.FONTANA / J.ZEBALLOS / N.RIOS",
+    "minuts": 6.1,
+    "dif": 1
+   },
+   "millor": {
+    "quintet": "A.TUHINA / B.FONTANA / J.ZEBALLOS / M.NGNAWO / N.RIOS",
+    "minuts": 6.0,
+    "dif": 3
+   },
+   "pitjor": {
+    "quintet": "A.COULIBALY / A.JIMENEZ / B.FONTANA / J.ZEBALLOS / N.RIOS",
+    "minuts": 6.1,
+    "dif": 1
+   }
+  },
+  {
+   "id": 2524526,
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "mes_usat": {
+    "quintet": "A.SENOSIAIN / E.MORENO / I.ARAÚJO / J.EDWARDS / M.NESTOR",
+    "minuts": 8.1,
+    "dif": 0
+   },
+   "millor": {
+    "quintet": "A.ALCANTARA / J.EDWARDS / L.FONTELA / L.MOYA / R.LEHTORANTA",
+    "minuts": 4.4,
+    "dif": 9
+   },
+   "pitjor": {
+    "quintet": "A.SENOSIAIN / E.MORENO / I.ARAÚJO / J.EDWARDS / M.NESTOR",
+    "minuts": 8.1,
+    "dif": 0
+   }
+  },
+  {
+   "id": 2524526,
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "mes_usat": {
+    "quintet": "C.FERREIRA / C.GONZALEZ / C.PRATTER / C.SUÁREZ / M.BARATA",
+    "minuts": 5.7,
+    "dif": -7
+   },
+   "millor": {
+    "quintet": "C.FERREIRA / C.GONZALEZ / C.PRATTER / C.SUÁREZ / N.LISTE",
+    "minuts": 5.0,
+    "dif": 9
+   },
+   "pitjor": {
+    "quintet": "C.FERREIRA / C.GONZALEZ / C.PRATTER / C.SUÁREZ / M.BARATA",
+    "minuts": 5.7,
+    "dif": -7
+   }
+  }
+ ],
+ "classificacio": [
+  {
+   "equip": "OSES CONSTRUCCION",
+   "V": 8,
+   "D": 1
+  },
+  {
+   "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
+   "V": 8,
+   "D": 0
+  },
+  {
+   "equip": "CLUB JOVENTUT BADALONA",
+   "V": 6,
+   "D": 1
+  },
+  {
+   "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "V": 6,
+   "D": 3
+  },
+  {
+   "equip": "UNICAJA MIJAS",
+   "V": 6,
+   "D": 3
+  },
+  {
+   "equip": "C.B. AL-QAZERES EXTREMADURA",
+   "V": 5,
+   "D": 4
+  },
+  {
+   "equip": "RECOLETAS ZAMORA",
+   "V": 5,
+   "D": 4
+  },
+  {
+   "equip": "SPAR GRAN CANARIA",
+   "V": 5,
+   "D": 4
+  },
+  {
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "V": 4,
+   "D": 4
+  },
+  {
+   "equip": "SPARKING TRUTH MARISTAS",
+   "V": 4,
+   "D": 5
+  },
+  {
+   "equip": "BOSONIT UNIBASKET",
+   "V": 3,
+   "D": 6
+  },
+  {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 3,
+   "D": 5
+  },
+  {
+   "equip": "MIPELLETYMAS B.F. LEON",
+   "V": 3,
+   "D": 6
+  },
+  {
+   "equip": "LA LAGUNA TOYOTA ADAREVA",
+   "V": 2,
+   "D": 7
+  },
+  {
+   "equip": "FUSTECMA NBF CASTELLÓ",
+   "V": 1,
+   "D": 8
+  },
+  {
+   "equip": "VALENCIA BASKET",
+   "V": 0,
+   "D": 8
+  }
+ ],
+ "avis": [
+  "2524524: el play-by-play no quadra amb l'acta; ratxes i quintets no s'han calculat",
+  "2524526: el play-by-play no quadra amb l'acta; ratxes i quintets no s'han calculat"
+ ]
+}

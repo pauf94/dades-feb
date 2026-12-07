@@ -60,13 +60,24 @@
   2524520
  ],
  "ids_method": 3,
- "generated": "2026-12-04T06:02:00.805774+00:00",
+ "generated": "2026-12-07T16:44:41.016038+00:00",
  "games": [
   {
    "id": 2524519,
-   "error": "sense_acta",
+   "teams": [
+    "MCR LIMA-HORTA BARCELONA",
+    "UNICAJA MIJAS"
+   ],
+   "score": [
+    51,
+    76
+   ],
+   "error": null,
    "date": "06/12/2026",
-   "fila": "MCR LIMA-HORTA BARCELONA - UNICAJA MIJAS *-* 06/12/2026 12:45"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524520,
@@ -76,39 +87,107 @@
   },
   {
    "id": 2524521,
-   "error": "sense_acta",
+   "teams": [
+    "MIPELLETYMAS B.F. LEON",
+    "DOMUSA TEKNIK ISB"
+   ],
+   "score": [
+    59,
+    65
+   ],
+   "error": null,
    "date": "05/12/2026",
-   "fila": "MIPELLETYMAS B.F. LEON - DOMUSA TEKNIK ISB *-* 05/12/2026 20:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524522,
-   "error": "sense_acta",
+   "teams": [
+    "BOSONIT UNIBASKET",
+    "VALENCIA BASKET"
+   ],
+   "score": [
+    81,
+    70
+   ],
+   "error": null,
    "date": "05/12/2026",
-   "fila": "BOSONIT UNIBASKET - VALENCIA BASKET *-* 05/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524523,
-   "error": "sense_acta",
+   "teams": [
+    "OSES CONSTRUCCION",
+    "RECOLETAS ZAMORA"
+   ],
+   "score": [
+    95,
+    60
+   ],
+   "error": null,
    "date": "05/12/2026",
-   "fila": "OSES CONSTRUCCION - RECOLETAS ZAMORA *-* 05/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524524,
-   "error": "sense_acta",
+   "teams": [
+    "SPAR GRAN CANARIA",
+    "FUSTECMA NBF CASTELLÓ"
+   ],
+   "score": [
+    68,
+    43
+   ],
+   "error": null,
    "date": "06/12/2026",
-   "fila": "SPAR GRAN CANARIA - FUSTECMA NBF CASTELLÓ *-* 06/12/2026 13:00"
+   "pbp_ok": false,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524525,
-   "error": "sense_acta",
+   "teams": [
+    "LA LAGUNA TOYOTA ADAREVA",
+    "SPARKING TRUTH MARISTAS"
+   ],
+   "score": [
+    52,
+    60
+   ],
+   "error": null,
    "date": "06/12/2026",
-   "fila": "LA LAGUNA TOYOTA ADAREVA - SPARKING TRUTH MARISTAS *-* 06/12/2026 13:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524526,
-   "error": "sense_acta",
+   "teams": [
+    "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+    "C.B. AL-QAZERES EXTREMADURA"
+   ],
+   "score": [
+    92,
+    59
+   ],
+   "error": null,
    "date": "05/12/2026",
-   "fila": "MELILLA CIUDAD DEL DEPORTE LA SALLE - C.B. AL-QAZERES EXTREMADURA *-* 05/12/2026 17:00"
+   "pbp_ok": false,
+   "shots_ok": false,
+   "shot_mismatch": [
+    "J. EDWARDS 7/8"
+   ],
+   "shot_orphans": []
   },
   {
    "id": 2524527,
@@ -161,44 +240,9 @@
  ],
  "pendents": [
   {
-   "id": 2524519,
-   "date": "06/12/2026",
-   "fila": "MCR LIMA-HORTA BARCELONA - UNICAJA MIJAS *-* 06/12/2026 12:45"
-  },
-  {
    "id": 2524520,
    "date": "23/12/2026",
    "fila": "CLUB JOVENTUT BADALONA - SEVILLA CAJASOL GARDENSTORE BALONCESTO *-* 23/12/2026 17:00"
-  },
-  {
-   "id": 2524521,
-   "date": "05/12/2026",
-   "fila": "MIPELLETYMAS B.F. LEON - DOMUSA TEKNIK ISB *-* 05/12/2026 20:30"
-  },
-  {
-   "id": 2524522,
-   "date": "05/12/2026",
-   "fila": "BOSONIT UNIBASKET - VALENCIA BASKET *-* 05/12/2026 19:00"
-  },
-  {
-   "id": 2524523,
-   "date": "05/12/2026",
-   "fila": "OSES CONSTRUCCION - RECOLETAS ZAMORA *-* 05/12/2026 19:00"
-  },
-  {
-   "id": 2524524,
-   "date": "06/12/2026",
-   "fila": "SPAR GRAN CANARIA - FUSTECMA NBF CASTELLÓ *-* 06/12/2026 13:00"
-  },
-  {
-   "id": 2524525,
-   "date": "06/12/2026",
-   "fila": "LA LAGUNA TOYOTA ADAREVA - SPARKING TRUTH MARISTAS *-* 06/12/2026 13:00"
-  },
-  {
-   "id": 2524526,
-   "date": "05/12/2026",
-   "fila": "MELILLA CIUDAD DEL DEPORTE LA SALLE - C.B. AL-QAZERES EXTREMADURA *-* 05/12/2026 17:00"
   },
   {
    "id": 2524527,
