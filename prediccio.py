@@ -142,6 +142,7 @@ def shots_of(g, comp, PST=None):
                         jugadora=p["name"], rival=g["teams"][1 - p["team"]],
                         zona=A.zone_of(s["x"], s["y"], s["three"]), y=int(s["made"]),
                         dist=math.hypot(s["x"] - 1.575, s["y"] - 7.5), local=int(p["team"] == 0),
+                        x=round(s["x"], 2), yy=round(s["y"], 2), sid=(g["id"], p["team"], k[1], len(rows)),
                         ctx=ctx.get((p["team"], k[1], s["q"], s["made"]), {c: 0.0 for c in CTX}))
             q = s["q"]
             mq = "Q%d" % q if q <= 4 else "Prorroga"
@@ -203,7 +204,7 @@ class Model:
         j = (r["comp"], r["equip"], r["jugadora"]); riv = (r["comp"], r["rival"]); gz = grup(r["zona"])
         f = [(("base", r["comp"], r["zona"]), "base"),
              (("mom", r["moment"]), "mom"),
-             (("jug", j), "jug"), (("jugz", j, gz), "jugz"),
+             (("jug", j), "jug"), (("jugz", j, gz), "jugz"), (("jzz", j, r["zona"]), "jzz"),
              (("riv", riv), "riv"), (("rivz", riv, gz), "rivz")]
         if gz == "T": f.append((("momT", r["moment"]), "mom"))
         E = self.ext; c = r.get("ctx", {})
@@ -282,11 +283,14 @@ def yw(rows): return np.array([r["y"] for r in rows], float), np.array([r["w"] f
 # ---------------------------------------------------------------- validació
 NOM_EXT = dict(dist="distància exacta", seg="segona oportunitat", tl="% de tirs lliures",
                poss="temps de possessió", rob="contraatac després de robatori")
-GRID = dict(jug=[10, 30, 100], jugz=[10, 30, 100], riv=[30, 100, 300], rivz=[30, 100, 300], mom=[10, 100])
+# penalitzacions per defecte: jugadora, jugadora×grup i jugadora×zona poc encongides (mateixa precisió,
+# però els mapes de cada jugadora es diferencien més); rival i moment molt encongits
+LAM0 = dict(base=0.01, jug=30, jugz=30, jzz=30, riv=300, rivz=300, mom=100)
+GRID = dict(jzz=[30, 100],jug=[10, 30, 100], jugz=[10, 30, 100], riv=[30, 100, 300], rivz=[30, 100, 300], mom=[10, 100])
 
 def tune(train, val):
     """Cerca per coordenades sobre la graella (validació temporal)."""
-    lam = dict(base=0.01, jug=30, jugz=30, riv=100, rivz=100, mom=10)
+    lam = dict(LAM0)
     yv, wv = yw(val); best = metrics(yv, Model(lam).fit(train).predict(val), wv)[0]
     for _ in range(2):
         for g, vals in GRID.items():
@@ -294,7 +298,8 @@ def tune(train, val):
                 if v == lam[g]: continue
                 l2 = dict(lam, **{g: v})
                 s = metrics(yv, Model(l2).fit(train).predict(val), wv)[0]
-                if s < best - 1e-6: best, lam = s, l2
+                # només canvia si millora de veritat: en cas d'empat, es queda el model més detallat
+                if s < best - 2e-4: best, lam = s, l2
     return lam, best
 
 def validate(rows, cut=7, inner=5):
@@ -326,7 +331,7 @@ def validate(rows, cut=7, inner=5):
     off = 1e6
     res["ablacions"] = {nom: float(loss(Model(dict(lam, **kw)).fit(train).predict(test)).sum() / w.sum())
                         for nom, kw in [("sense rival", dict(riv=off, rivz=off)), ("sense moment", dict(mom=off)),
-                                        ("sense jugadora", dict(jug=off, jugz=off))]}
+                                        ("sense jugadora", dict(jug=off, jugz=off, jzz=off))]}
     for nom in EXT:
         res["ablacions"][f"sense {NOM_EXT[nom]}"] = float(loss(Model(lam, [e for e in EXT if e != nom]).fit(train).predict(test)).sum() / w.sum())
     res["model_original"] = float(loss(Model(lam, ()).fit(train).predict(test)).sum() / w.sum())
@@ -376,7 +381,10 @@ def export(m, rows, season, path):
                                         b=coef(("jug", j)), bz={gz: coef(("jugz", j, gz)) for gz in GRUPS},
                                         cov=block(keys)["cov"], keys=["*"] + GRUPS,
                                         tirs_zona={z: round(n_pz.get((c, eq, jn, z), 0)) for z in ZONES},
-                                        tl=m.pf.get(j, {}).get("tl", 0.0))
+                                        tl=m.pf.get(j, {}).get("tl", 0.0),
+                                        bzz={z: coef(("jzz", j, z)) for z in ZONES},
+                                        sdzz={z: float(sd[m.cols[("jzz", j, z)]]) if ("jzz", j, z) in m.cols else float(m.lam["jzz"] ** -.5)
+                                              for z in ZONES})
         rivals = {}
         for t in sorted({r["rival"] for r in rows if r["comp"] == c}):
             riv = (c, t); keys = [("riv", riv)] + [("rivz", riv, gz) for gz in GRUPS]
@@ -405,14 +413,14 @@ def predict_from_json(M, comp, equip, jugadora, rival, moment, zona=None, x=None
     C = M["comps"][comp]; gz = grup(zona); three = zona.startswith("T")
     P = C["jugadores"][f"{equip}|{jugadora}"]; R = C["rivals"][rival]; mo = M["moment"][moment]; X = M["context"]
     if contraatac: possessio = "trans"
-    z = C["base"][zona]["b"] + mo["b"] + (mo["bT"] if three else 0) + P["b"] + P["bz"][gz] + R["b"] + R["bz"][gz]
+    z = C["base"][zona]["b"] + mo["b"] + (mo["bT"] if three else 0) + P["b"] + P["bz"][gz] + P["bzz"][zona] + R["b"] + R["bz"][gz]
     z += M["dist"][gz] * (dist - M["dist_mitjana"][zona]) + X["tl"][gz]["b"] * P["tl"]
     var = 0.0
     for k, on in [("seg", segona), ("rob", contraatac)] + [(k, possessio == k) for k in POSS]:
         if on: z += X[k][gz]["b"]; var += X[k][gz]["sd"] ** 2
     gi = 1 + GRUPS.index(gz)
     def v(cov): return cov[0][0] + cov[gi][gi] + 2 * cov[0][gi]
-    var += (C["base"][zona]["sd"] or 0) ** 2 + (mo["sd"] or 0) ** 2 + v(P["cov"]) + v(R["cov"])
+    var += P["sdzz"][zona] ** 2 + (C["base"][zona]["sd"] or 0) ** 2 + (mo["sd"] or 0) ** 2 + v(P["cov"]) + v(R["cov"])
     s = math.sqrt(var); sig = lambda t: 1 / (1 + math.exp(-t))
     return dict(p=sig(z), baix=sig(z - 1.2816 * s), alt=sig(z + 1.2816 * s), zona=zona, dist=round(dist, 2),
                 tirs_jugadora_zona=P["tirs_zona"][zona], tirs_jugadora=P["tirs"])
@@ -494,9 +502,9 @@ def report(rows, val, M, m_full, path):
         return f"{100 * (sig(lo) - .5):+.1f} a {100 * (sig(hi) - .5):+.1f} pp"
     for c in COMPS:
         C = M["comps"][c]
-        pj = [P["b"] + P["bz"][g] for P in C["jugadores"].values() if P["tirs"] >= 40 for g in GRUPS]
+        pj = [P["b"] + P["bz"][grup(z)] + P["bzz"][z] for P in C["jugadores"].values() if P["tirs"] >= 40 for z in ZONES]
         rv = [R["b"] + R["bz"][g] for R in C["rivals"].values() for g in GRUPS]
-        L.append(f"- **{c}** · jugadora×grup de zona (≥40 tirs): {spread(pj)} · rival×grup de zona: {spread(rv)}")
+        L.append(f"- **{c}** · jugadora×zona (≥40 tirs): {spread(pj)} · rival×grup de zona: {spread(rv)}")
     L.append("")
     Path(path).write_text("\n".join(L), encoding="utf-8")
 
@@ -516,7 +524,7 @@ if __name__ == "__main__":
         for k in ("constant", "lliga_zona", "jugadora_crua", "model"): print(f"  {k:14s} logloss {val[k][0]:.4f} brier {val[k][1]:.4f}")
         lam = val["lam"]
     else:
-        lam = dict(base=0.01, jug=100, jugz=30, riv=300, rivz=300, mom=100)
+        lam = dict(LAM0)
     m = Model(lam).fit(rows)
     M = export(m, rows, a.season, Path(a.out) / f"model_{a.season}.json")
     report(rows, val, M, m, Path(a.out) / "informe.md")
@@ -529,6 +537,12 @@ if __name__ == "__main__":
         W = rnd(dict(M, generat=__import__("datetime").date.today().isoformat(),
                      jornades={c: max(r["jornada"] for r in rows if r["comp"] == c) for c in COMPS},
                      validacio=dict(model=val["model"][0], lliga=val["lliga_zona"][0]) if val else None))
+        tirs = defaultdict(lambda: defaultdict(list)); seen = set()
+        for r in rows:
+            if r["sid"] in seen: continue
+            seen.add(r["sid"])
+            tirs[r["comp"]][f"{r['equip']}|{r['jugadora']}"].append([round(r["x"], 1), round(r["yy"], 1), r["y"]])
+        (Path(a.web) / f"tirs_{a.season}.json").write_text(json.dumps(tirs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         wp = Path(a.web) / f"model_{a.season}.json"; wp.parent.mkdir(parents=True, exist_ok=True)
         wp.write_text(json.dumps(W, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"còpia web a {wp}")
