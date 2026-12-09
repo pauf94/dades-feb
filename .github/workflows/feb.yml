@@ -59,12 +59,16 @@ jobs:
             python analitza.py --comp all --season 2026 --jornada last
           fi
 
+      - name: Refer el model del predictor
+        if: github.event_name != 'workflow_dispatch' || inputs.mode != 'test'
+        run: python prediccio.py --season 2026
+
       - name: Desar resultats al repositori
         if: always()
         run: |
           git config user.name "feb-bot"
           git config user.email "feb-bot@users.noreply.github.com"
-          for d in data data-test fulls resums proves docs; do
+          for d in data data-test fulls resums proves docs prediccio; do
             if [ -d "$d" ]; then git add "$d"; fi
           done
           if git diff --cached --quiet; then
