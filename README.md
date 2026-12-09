@@ -77,3 +77,14 @@ Si les dades ja hi són i només vols refer els fulls:
 ```
 python analitza.py --comp lf2a --season 2026 --jornada last
 ```
+
+## Predictor d'encert
+
+`python prediccio.py` entrena el model de probabilitat d'encert amb tots els tirs de la
+temporada (jugadora, punt exacte del camp, rival, quart o clutch, segons de possessió,
+segona oportunitat i contraatac), el valida amb les jornades que no ha vist i desa:
+
+- `prediccio/informe.md` — com de bé endevina i quant pesa cada factor.
+- `docs/data/model_<temporada>.json` — el model que fa servir la pàgina `docs/predictor.html`.
+
+S'executa sol cada setmana després dels càlculs.

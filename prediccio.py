@@ -207,7 +207,8 @@ class Model:
              (("riv", riv), "riv"), (("rivz", riv, gz), "rivz")]
         if gz == "T": f.append((("momT", r["moment"]), "mom"))
         E = self.ext; c = r.get("ctx", {})
-        if "dist" in E: f.append((("dist", r["zona"]), "x", r["dist"] - self.zm.get(r["zona"], r["dist"])))
+        # un sol efecte de distància per tipus de zona (per zona era sorollós: p. ex. cantonades al revés)
+        if "dist" in E: f.append((("dist", gz), "x", r["dist"] - self.zm.get(r["zona"], r["dist"])))
         if "seg" in E: f.append((("seg", gz), "x", c.get("seg", 0.0)))
         if "tl" in E: f.append((("tl", gz), "x", self.pf.get(j, {}).get("tl", 0.0)))
         if "poss" in E:
@@ -360,7 +361,7 @@ def export(m, rows, season, path):
         n_rz[(r["comp"], r["rival"], grup(r["zona"]))] += r["w"]
         n_mom[(r["comp"], r["moment"])] += r["w"]
     out = dict(season=season, lam=m.lam, zones=ZONA_NOM, moments=MOMENTS, comps={},
-               dist_mitjana=m.zm, dist={z: coef(("dist", z)) for z in ZONES},
+               dist_mitjana=m.zm, dist={gz: coef(("dist", gz)) for gz in GRUPS},
                context={k: {gz: dict(b=coef((k, gz)), sd=float(sd[m.cols[(k, gz)]]) if (k, gz) in m.cols else 0.0)
                             for gz in GRUPS} for k in ("seg", "tl", "rob") + POSS})
     out["moment"] = {mo: dict(b=coef(("mom", mo)), bT=coef(("momT", mo)),
@@ -405,7 +406,7 @@ def predict_from_json(M, comp, equip, jugadora, rival, moment, zona=None, x=None
     P = C["jugadores"][f"{equip}|{jugadora}"]; R = C["rivals"][rival]; mo = M["moment"][moment]; X = M["context"]
     if contraatac: possessio = "trans"
     z = C["base"][zona]["b"] + mo["b"] + (mo["bT"] if three else 0) + P["b"] + P["bz"][gz] + R["b"] + R["bz"][gz]
-    z += M["dist"][zona] * (dist - M["dist_mitjana"][zona]) + X["tl"][gz]["b"] * P["tl"]
+    z += M["dist"][gz] * (dist - M["dist_mitjana"][zona]) + X["tl"][gz]["b"] * P["tl"]
     var = 0.0
     for k, on in [("seg", segona), ("rob", contraatac)] + [(k, possessio == k) for k in POSS]:
         if on: z += X[k][gz]["b"]; var += X[k][gz]["sd"] ** 2
@@ -504,6 +505,7 @@ if __name__ == "__main__":
     ap.add_argument("--season", type=int, default=2026)
     ap.add_argument("--data", default="data")
     ap.add_argument("--out", default="prediccio")
+    ap.add_argument("--web", default="docs/data", help="on desar la còpia lleugera per al predictor web")
     ap.add_argument("--no-validacio", action="store_true")
     a = ap.parse_args()
     rows = load_all(a.data, a.season)
@@ -514,8 +516,20 @@ if __name__ == "__main__":
         for k in ("constant", "lliga_zona", "jugadora_crua", "model"): print(f"  {k:14s} logloss {val[k][0]:.4f} brier {val[k][1]:.4f}")
         lam = val["lam"]
     else:
-        lam = dict(base=0.01, jug=30, jugz=30, riv=100, rivz=100, mom=10)
+        lam = dict(base=0.01, jug=100, jugz=30, riv=300, rivz=300, mom=100)
     m = Model(lam).fit(rows)
     M = export(m, rows, a.season, Path(a.out) / f"model_{a.season}.json")
     report(rows, val, M, m, Path(a.out) / "informe.md")
+    if a.web:
+        def rnd(o):
+            if isinstance(o, float): return round(o, 4)
+            if isinstance(o, dict): return {k: rnd(v) for k, v in o.items()}
+            if isinstance(o, list): return [rnd(v) for v in o]
+            return o
+        W = rnd(dict(M, generat=__import__("datetime").date.today().isoformat(),
+                     jornades={c: max(r["jornada"] for r in rows if r["comp"] == c) for c in COMPS},
+                     validacio=dict(model=val["model"][0], lliga=val["lliga_zona"][0]) if val else None))
+        wp = Path(a.web) / f"model_{a.season}.json"; wp.parent.mkdir(parents=True, exist_ok=True)
+        wp.write_text(json.dumps(W, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"còpia web a {wp}")
     print(f"model desat a {a.out}/model_{a.season}.json · informe a {a.out}/informe.md")
