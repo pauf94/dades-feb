@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TIR FINAL · el joc de la pissarra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140F33;--bg2:#1F1850;--ink:#F6F1FF;--muted:#B7ADE0;--yel:#FFD23F;--mag:#FF4F9A;--cya:#3EE8FF;--grn:#2EE59D;--red:#FF5A5A;
+ --wood:#E89A5C;--wood2:#DB8648;--paint:#C9653A;--edge:#0A0720}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.45 Rubik,system-ui,sans-serif;
+ background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:22px 22px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);z-index:50}
+.px{font-family:"Press Start 2P",monospace;letter-spacing:.02em}
+main{max-width:980px;margin:0 auto;padding:16px 14px 40px}
+a{color:var(--cya)}
+.box{background:var(--bg2);border:4px solid var(--edge);box-shadow:6px 6px 0 var(--edge);border-radius:6px;padding:16px}
+.btn{all:unset;cursor:pointer;display:inline-block;font:400 13px/1 "Press Start 2P",monospace;padding:14px 18px;background:var(--yel);color:#1a1240;
+ border:4px solid var(--edge);box-shadow:5px 5px 0 var(--edge);border-radius:6px;text-align:center;transition:transform .06s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--edge)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--edge)}
+.btn:focus-visible{outline:3px solid var(--cya);outline-offset:3px}
+.btn.mag{background:var(--mag);color:#fff}.btn.cya{background:var(--cya)}.btn.grn{background:var(--grn)}
+.title{text-align:center;padding:40px 10px 10px}
+.title h1{font:400 clamp(34px,8vw,64px)/1.1 "Press Start 2P",monospace;margin:0;color:var(--yel);text-shadow:4px 4px 0 var(--mag),8px 8px 0 var(--edge)}
+.title p{color:var(--muted);margin:18px auto 0;max-width:560px}
+.blink{animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:26px}
+.cart{all:unset;cursor:pointer;display:block;padding:18px 14px;border:4px solid var(--edge);box-shadow:6px 6px 0 var(--edge);border-radius:8px;text-align:center;transition:transform .08s}
+.cart:hover{transform:translateY(-3px) rotate(-1deg)}
+.cart:focus-visible{outline:3px solid var(--cya);outline-offset:3px}
+.cart .px{font-size:15px;display:block;margin:10px 0 6px}
+.cart small{display:block;opacity:.85;font-weight:600}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:16px}
+.team{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 8px;background:var(--bg2);border:3px solid var(--edge);box-shadow:4px 4px 0 var(--edge);border-radius:6px;text-align:center;font-weight:600;font-size:13.5px}
+.team:hover{background:#2a2168}.team:focus-visible{outline:3px solid var(--cya)}
+.badge{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:400 13px "Press Start 2P",monospace;border:3px solid var(--edge);color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.5)}
+.hud{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin-bottom:14px}
+.led{background:#05030f;border:3px solid var(--edge);border-radius:6px;padding:8px 12px;font:400 12px "Press Start 2P",monospace;color:var(--muted);display:flex;flex-direction:column;gap:6px;min-width:110px}
+.led b{font-weight:400;font-size:20px;color:var(--yel);text-shadow:0 0 8px rgba(255,210,63,.6)}
+.led.score b{color:var(--grn);text-shadow:0 0 8px rgba(46,229,157,.6)}
+.timer{flex:1;min-width:180px}
+.tbar{height:14px;background:#2a2168;border-radius:4px;overflow:hidden;border:2px solid var(--edge)}
+.tbar i{display:block;height:100%;background:var(--grn);width:100%;transition:width .25s linear}
+.mute{all:unset;cursor:pointer;font-size:22px;padding:0 6px;align-self:center}
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:start}
+@media (max-width:820px){.play{grid-template-columns:1fr}}
+.sb{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;background:#05030f;border:3px solid var(--edge);border-radius:6px;padding:10px;margin-bottom:12px;text-align:center}
+.sb .tn{font-size:12px;font-weight:600;color:var(--muted);line-height:1.2}
+.sb .sc{font:400 26px "Press Start 2P",monospace;color:var(--red);text-shadow:0 0 10px rgba(255,90,90,.6)}
+.sb .clk{font:400 11px "Press Start 2P",monospace;color:var(--yel);line-height:1.8}
+.tag{display:inline-block;font:400 10px "Press Start 2P",monospace;background:var(--mag);color:#fff;padding:6px 8px;border-radius:4px;border:2px solid var(--edge);margin-bottom:10px}
+.tag.def{background:var(--cya);color:#1a1240}
+.q{font-size:19px;font-weight:600;line-height:1.35;margin:0 0 10px}
+.hint{color:var(--muted);font-size:14px;margin:0}
+.who{display:flex;gap:10px;align-items:center;margin:12px 0 0;font-size:14px;color:var(--muted)}
+.court{position:relative;border:4px solid var(--edge);box-shadow:6px 6px 0 var(--edge);border-radius:6px;overflow:hidden;background:var(--wood)}
+svg{display:block;width:100%;height:auto;touch-action:manipulation}
+svg.live{cursor:crosshair}
+.ln{fill:none;stroke:#fff;stroke-width:.09}
+.res{margin-top:14px}
+.big{font:400 clamp(24px,5vw,34px)/1.2 "Press Start 2P",monospace;margin:6px 0 12px}
+.big.ok{color:var(--grn);text-shadow:3px 3px 0 var(--edge)}.big.ko{color:var(--red);text-shadow:3px 3px 0 var(--edge)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.stat{background:#05030f;border:2px solid var(--edge);border-radius:6px;padding:8px 10px;font-size:13px;color:var(--muted)}
+.stat b{display:block;font:400 15px "Press Start 2P",monospace;color:var(--ink);margin-top:5px}
+.pts{font:400 18px "Press Start 2P",monospace;color:var(--yel)}
+.lesson{font-size:14.5px;background:rgba(62,232,255,.08);border-left:4px solid var(--cya);padding:8px 10px;border-radius:4px;margin:10px 0 14px}
+.pop{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%) scale(.3);font:400 clamp(22px,6vw,40px) "Press Start 2P",monospace;color:#fff;text-shadow:4px 4px 0 var(--edge);opacity:0;pointer-events:none;white-space:nowrap}
+.pop.show{animation:pop .9s ease-out forwards}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}70%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-80%) scale(1)}}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:14px;border-radius:3px;border:2px solid var(--edge);display:inline-block}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:8px 6px;border-bottom:2px solid #2a2168;text-align:left;vertical-align:top}
+th{font:400 10px "Press Start 2P",monospace;color:var(--muted)}
+td.n{text-align:right;font:400 12px "Press Start 2P",monospace;color:var(--yel);white-space:nowrap}
+.stars{font-size:34px;letter-spacing:4px;color:var(--yel);text-shadow:3px 3px 0 var(--edge)}
+.center{text-align:center}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font-size:12.5px;text-align:center}
+@media (prefers-reduced-motion:reduce){.blink{animation:none}.pop.show{animation:none;opacity:1;transform:translate(-50%,-50%)}}
+</style>
+</head>
+<body>
+<main id="app"><p class="px center blink" style="margin-top:80px">CARREGANT…</p></main>
+<footer>Fet amb les dades de les actes de la FEB i el <a href="predictor.html">predictor d'encert</a>. El resultat de cada tir es decideix a l'atzar amb la probabilitat del model.</footer>
+<script>
+// ======================================================================= utilitats
+const $=s=>document.querySelector(s), app=$('#app');
+const LEAGUES=[
+ {k:'lf',n:'LIGA FEMENINA',s:'La màxima categoria',c:'#FF4F9A'},
+ {k:'challenge',n:'LF CHALLENGE',s:'La segona divisió',c:'#3EE8FF'},
+ {k:'lf2a',n:'LF-2 · GRUP A',s:'Tercera divisió, grup A',c:'#FFD23F'},
+ {k:'lf2b',n:'LF-2 · GRUP B',s:'Tercera divisió, grup B',c:'#2EE59D'}];
+const GRUPS=['R','Z','M','T'], sig=t=>1/(1+Math.exp(-t)), grup=z=>(z==='R'||z==='Z')?z:z[0];
+const P0=v=>Math.round(100*v)+'%', rnd=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const tc=s=>s.toLowerCase().replace(/(^|[\s.\-'(])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase());
+const pnom=n=>tc(n);
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const tnom=t=>tc(t.replace('CONTRA LA VIOLENCIA DE GÉNERO','').replace(/\s+/g,' ').trim());
+function hue(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h}
+function badge(t){const w=t.replace(/[^\p{L}\s]/gu,'').split(/\s+/).filter(x=>x.length>2);const ini=(w[0]?.[0]||'?')+(w[1]?.[0]||'');
+  return `<span class="badge" style="background:hsl(${hue(t)} 65% 45%)">${ini}</span>`}
+
+// ======================================================================= geometria i model
+const W=15,H=10.5;
+function zoneOf(x,y,three){
+  const dx=x-1.575,dy=y-7.5,d=Math.hypot(dx,dy),a=Math.abs(Math.atan2(dy,dx)*180/Math.PI),side=dy<0?'E':'D';
+  if(three){ if(x<=3.2&&a>=60) return 'T_C'+side; return a<=22.5?'T_F':'T_A'+side; }
+  if(d<=2.0) return 'R';
+  if(x<=5.8&&Math.abs(dy)<=2.45) return 'Z';
+  if(a>=67.5) return 'M_B'+side;
+  return a>=25?'M_A'+side:'M_F';
+}
+function pointInfo(x,y){const d=Math.hypot(x-1.575,y-7.5);const three=d>6.75||(x<=3.2&&Math.abs(y-7.5)>6.6);return {zona:zoneOf(x,y,three),dist:d,three}}
+const inPlay=(x,y)=>x>=0.15&&x<=H&&y>=0.15&&y<=W-0.15&&Math.hypot(x-1.575,y-7.5)<=9.2;
+let M,G;
+function predict(o){
+  const C=M.comps[o.comp],zona=o.zona,gz=grup(zona),three=zona[0]==='T';
+  const P=o.lliga?null:C.jugadores[o.key], R=o.rival?C.rivals[o.rival]:null, mo=M.moment[o.moment], X=M.context;
+  const poss=o.rob?'trans':o.poss;
+  let z=C.base[zona].b+mo.b+(three?mo.bT:0)+M.dist[gz]*(o.dist-M.dist_mitjana[zona]);
+  if(P) z+=P.b+P.bz[gz]+(P.bzz?P.bzz[zona]:0);
+  if(R&&!o.lliga) z+=R.b+R.bz[gz];
+  for(const [k,on] of [['seg',o.seg],['rob',o.rob],['trans',poss==='trans'],['t15',poss==='t15'],['t21',poss==='t21']]) if(on) z+=X[k][gz].b;
+  return {p:sig(z),three,pts:three?3:2,zona,dist:o.dist};
+}
+function evalAt(q,x,y,lliga){const pi=pointInfo(x,y);return predict({...q.ctx,comp:G.comp,key:q.key,rival:q.rival,zona:pi.zona,dist:pi.dist,lliga})}
+
+// ======================================================================= preguntes
+const OBJ={
+  pts:{f:r=>r.p*r.pts,lab:'punts per tir',show:v=>v.toFixed(2).replace('.',',')},
+  p:{f:r=>r.p,lab:'probabilitat d\'anotar',show:P0},
+  spec:{f:(r,l)=>r.p-l.p,lab:'diferència amb la lliga',show:v=>(v>=0?'+':'')+(100*v).toFixed(1).replace('.',',')+' pp'},
+  tie3:{f:r=>r.three?r.p:0,lab:'probabilitat d\'empatar',show:P0},
+  win2:{f:r=>r.three?r.p:r.p*0.5,lab:'probabilitat de guanyar',show:P0},
+  defpts:{f:r=>-r.p*r.pts,lab:'punts per tir que concedeixes',show:v=>(-v).toFixed(2).replace('.',','),def:true},
+  defp:{f:r=>-r.p,lab:'probabilitat que anoti',show:v=>P0(-v),def:true},
+};
+function clock(){const s=Math.floor(Math.random()*50)+5;return `0:${String(s).padStart(2,'0')}`}
+function makeQuestions(){
+  const C=M.comps[G.comp];
+  const mine=Object.entries(C.jugadores).filter(([k,p])=>p.equip===G.team&&p.tirs>=15).sort((a,b)=>b[1].tirs-a[1].tirs).slice(0,6);
+  const others=shuffle([...new Set(Object.values(C.jugadores).map(p=>p.equip))].filter(t=>t!==G.team));
+  const star=t=>Object.entries(C.jugadores).filter(([k,p])=>p.equip===t).sort((a,b)=>b[1].tirs-a[1].tirs)[0];
+  const triples=([k,p])=>Object.entries(p.tirs_zona).filter(([z])=>z[0]==='T').reduce((s,[,n])=>s+n,0);
+  const shooter=mine.slice().sort((a,b)=>triples(b)-triples(a))[0];
+  const order=shuffle(mine.slice(0,5)); let oi=0; const next=()=>order[(oi++)%order.length];
+  let ri=0; const opp=()=>others[(ri++)%others.length];
+  const sc=(d)=>{const a=40+Math.floor(Math.random()*30);return [a,a-d]}; // [nosaltres, ells] amb d = nosaltres - ells
+  const Q=[];
+  const att=(o)=>{const [k,p]=o.pl;const r=opp();Q.push({...o,key:k,name:pnom(p.jugadora),rival:r,vs:r,def:false})};
+  const def=(o)=>{const r=opp();const [k,p]=star(r);Q.push({...o,key:k,name:pnom(p.jugadora),rival:G.team,vs:r,def:true})};
+  att({pl:next(),obj:'pts',ctx:{moment:'Q1',poss:'t8'},clk:'Q1 · 9:41',score:[0,0],
+    q:n=>`Primer atac del partit. ${n} rep la pilota amb tot el rellotge per davant. Des d'on li surt més a compte tirar?`,
+    hint:'Compta que un triple val 3 punts i un tir de 2 en val 2.'});
+  att({pl:next(),obj:'spec',ctx:{moment:'Q2',poss:'t8'},clk:'Q2 · '+clock(),score:sc(Math.floor(Math.random()*9)-4),
+    q:n=>`Quin és el racó preferit de ${n}? Clica on tira millor comparat amb la mitjana de la lliga.`,
+    hint:'No es tracta del tir més fàcil, sinó d\'on ella destaca més.'});
+  att({pl:next(),obj:'pts',ctx:{moment:'Q2',poss:'trans',rob:true},clk:'Q2 · '+clock(),score:sc(Math.floor(Math.random()*7)-3),
+    q:n=>`Robatori! ${n} surt disparada al contraatac. On acaba la jugada?`,hint:'Amb la defensa a l\'altra banda, tot és possible.'});
+  def({obj:'defpts',ctx:{moment:'Q2',poss:'t8'},clk:'Q2 · '+clock(),score:sc(Math.floor(Math.random()*9)-4),
+    q:(n,t)=>`Defenses contra ${n}, l'estrella de ${tnom(t)}. Pots triar des d'on tira: on la portes?`,
+    hint:'Busca el tir que li doni menys punts, no només el que falli més.'});
+  att({pl:next(),obj:'pts',ctx:{moment:'Q3',poss:'t8',seg:true},clk:'Q3 · '+clock(),score:sc(Math.floor(Math.random()*11)-5),
+    q:n=>`Rebot ofensiu! La pilota cau a les mans de ${n}. On tira la segona oportunitat?`,hint:'La defensa encara està desordenada.'});
+  att({pl:next(),obj:'pts',ctx:{moment:'Q3',poss:'t21'},clk:'Q3 · '+clock(),score:sc(Math.floor(Math.random()*11)-5),
+    q:n=>`Queden 3 segons de possessió i la pilota la té ${n}. On busques el tir?`,hint:'Els tirs forçats al final de possessió entren menys.'});
+  def({obj:'defpts',ctx:{moment:'Q3',poss:'t15'},clk:'Q3 · '+clock(),score:sc(Math.floor(Math.random()*9)-4),
+    q:(n,t)=>`${tnom(t)} juga per a ${n}. Tu dius on rep la pilota per tirar. Quina zona li regales?`,hint:'Cada jugadora té zones on rendeix menys.'});
+  def({obj:'defp',ctx:{moment:'Clutch',poss:'t15'},clk:'Q4 · 0:08',score:sc(0),
+    q:(n,t)=>`Empat i últim atac de ${tnom(t)}. La pilota és per a ${n}. Si anota, perds. On la deixes tirar?`,
+    hint:'Ara no importa si és de 2 o de 3: qualsevol cistella et fa perdre.'});
+  att({pl:shooter,obj:'tie3',ctx:{moment:'Clutch',poss:'t8'},clk:'Q4 · 0:05',score:sc(-3),
+    q:n=>`Perds de 3 i queden 5 segons. ${n} té la pilota. Des d'on tira per empatar i forçar la pròrroga?`,
+    hint:'Un tir de 2 no serveix de res!'});
+  att({pl:shooter[0]===mine[0][0]?mine[1]||mine[0]:mine[0],obj:'win2',ctx:{moment:'Clutch',poss:'t8'},clk:'Q4 · 0:03',score:sc(-2),
+    q:n=>`Últim tir del partit i perds de 2. ${n} decideix: empatar de 2 i anar a la pròrroga (que guanyes la meitat de les vegades) o jugar-se-la de 3?`,
+    hint:'Compara la probabilitat de guanyar, no la d\'anotar.'});
+  return Q;
+}
+
+// ======================================================================= so
+let AC=null, SOUND=localStorage.getItem('tf_so')!=='0';
+function beep(f,d=0.09,t='square',v=0.06,when=0){ if(!SOUND) return; try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();
+  const o=AC.createOscillator(),g=AC.createGain();o.type=t;o.frequency.value=f;g.gain.value=v;o.connect(g);g.connect(AC.destination);
+  const t0=AC.currentTime+when;o.start(t0);g.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.stop(t0+d+.02);}catch(e){} }
+const sfx={click:()=>beep(660,.05),ok:()=>{beep(523,.1);beep(659,.1,'square',.06,.1);beep(784,.18,'square',.06,.2)},
+  ko:()=>{beep(220,.25,'sawtooth',.05);beep(160,.35,'sawtooth',.05,.2)},tick:()=>beep(990,.03,'square',.03),
+  end:()=>[523,587,659,784,880,1047].forEach((f,i)=>beep(f,.12,'square',.05,i*.11))};
+
+// ======================================================================= pantalles
+function screenTitle(){
+  app.innerHTML=`<div class="title"><h1>TIR<br>FINAL</h1>
+   <p>Ets a la banqueta. 10 jugades, 10 decisions. Tria des d'on es tira i les dades de la temporada decideixen si entra.</p>
+   <p class="px blink" style="color:var(--yel);font-size:12px;margin-top:26px">TRIA LLIGA</p></div>
+   <div class="grid4">${LEAGUES.filter(l=>M.comps[l.k]).map(l=>`<button class="cart" data-k="${l.k}" style="background:${l.c};color:#1a1240">
+     <span style="font-size:34px">🏀</span><span class="px">${l.n}</span><small>${l.s}</small><small>fins a la J${M.jornades[l.k]}</small></button>`).join('')}</div>`;
+  app.querySelectorAll('.cart').forEach(b=>b.onclick=()=>{sfx.click();screenTeam(b.dataset.k)});
+}
+function screenTeam(comp){
+  const C=M.comps[comp]; const T=[...new Set(Object.values(C.jugadores).map(p=>p.equip))].sort();
+  const L=LEAGUES.find(l=>l.k===comp);
+  app.innerHTML=`<div class="box"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+     <h2 class="px" style="font-size:16px;margin:0;color:${L.c}">${L.n}</h2><button class="btn cya" id="back">◀ LLIGUES</button></div>
+     <p class="hint" style="margin-top:10px">Tria el teu equip. Jugaràs amb les seves jugadores i contra les estrelles de la resta.</p>
+     <div class="teams">${T.map(t=>{const rec=+localStorage.getItem('tf_rec_'+comp+'|'+t)||0;
+       return `<button class="team" data-t="${t}">${badge(t)}<span>${tnom(t)}</span>${rec?`<small class="px" style="font-size:9px;color:var(--yel)">RÈCORD ${rec}</small>`:''}</button>`}).join('')}</div></div>`;
+  $('#back').onclick=()=>{sfx.click();screenTitle()};
+  app.querySelectorAll('.team').forEach(b=>b.onclick=()=>{sfx.click();startGame(comp,b.dataset.t)});
+}
+function startGame(comp,team){
+  G={comp,team,i:0,total:0,log:[]};
+  G.Q=makeQuestions();
+  screenQ();
+}
+const courtLines=()=>{const c3=1.575+Math.sqrt(6.75**2-6.6**2);return `
+  <rect x="0" y="0" width="15" height="${H}" fill="var(--wood)"/>
+  ${[...Array(15)].map((_,i)=>`<rect x="${i}" y="0" width=".5" height="${H}" fill="var(--wood2)" opacity=".35"/>`).join('')}
+  <rect x="5.05" y="0" width="4.9" height="5.8" fill="var(--paint)"/>
+  <g class="ln"><rect x="0" y="0" width="15" height="${H}"/><rect x="5.05" y="0" width="4.9" height="5.8"/><circle cx="7.5" cy="5.8" r="1.8"/>
+  <path d="M0.9 0 V${c3.toFixed(3)} A6.75 6.75 0 0 0 14.1 ${c3.toFixed(3)} V0"/><path d="M6.25 1.575 A1.25 1.25 0 0 0 8.75 1.575"/></g>
+  <line x1="6.6" y1="1.2" x2="8.4" y2="1.2" stroke="#fff" stroke-width=".14"/>
+  <circle cx="7.5" cy="1.575" r="0.23" fill="none" stroke="#FF5A1F" stroke-width=".09"/>`};
+let TIMER=null;
+function screenQ(){
+  const q=G.Q[G.i], O=OBJ[q.obj];
+  const [a,b]=q.score;
+  app.innerHTML=`
+  <div class="hud">
+   <div class="led">JUGADA<b>${G.i+1}/10</b></div>
+   <div class="led score">PUNTS<b>${G.total}</b></div>
+   <div class="led timer">TEMPS<div class="tbar"><i id="tb"></i></div><span id="ts" style="color:var(--ink)">20</span></div>
+   <button class="mute" id="mute" aria-label="So">${SOUND?'🔊':'🔇'}</button>
+  </div>
+  <div class="play">
+   <div>
+    <div class="sb"><div class="tn">${tnom(G.team)}</div><div><div class="sc">${a}-${b}</div><div class="clk">${q.clk}</div></div><div class="tn">${tnom(q.vs)}</div></div>
+    <div class="box">
+     <span class="tag ${q.def?'def':''}">${q.def?'🛡 DEFENSA':'🏀 ATAC'}</span>
+     <p class="q">${q.q(q.name,q.vs)}</p>
+     <p class="hint">💡 ${q.hint}</p>
+     <div class="who">${badge(q.def?q.vs:G.team)}<span><b style="color:var(--ink)">${q.name}</b><br>${q.def?tnom(q.vs):tnom(G.team)}</span></div>
+    </div>
+    <div id="res"></div>
+   </div>
+   <div><div class="court"><svg id="cv" class="live" viewBox="0 0 ${W} ${H}" role="img" aria-label="Mitja pista: clica d'on es tira">
+     ${courtLines()}<g id="heat"></g><g id="marks"></g><circle id="ball" r=".32" fill="#FF7A1A" stroke="#7a2e00" stroke-width=".06" style="display:none"/></svg>
+     <div class="pop" id="pop"></div></div>
+     <p class="hint center" id="clickhint" style="margin-top:10px">👆 Clica a la pista d'on es tira</p></div>
+  </div>`;
+  $('#mute').onclick=()=>{SOUND=!SOUND;localStorage.setItem('tf_so',SOUND?'1':'0');$('#mute').textContent=SOUND?'🔊':'🔇'};
+  const svg=$('#cv');
+  svg.onclick=ev=>{const b=svg.getBoundingClientRect();const y=(ev.clientX-b.left)/b.width*W, x=(ev.clientY-b.top)/b.height*H;
+    if(!inPlay(x,y)) return; answer(x,y)};
+  let t=20; $('#tb').style.width='100%';
+  clearInterval(TIMER); TIMER=setInterval(()=>{t-=1; $('#ts').textContent=t; $('#tb').style.width=(t/20*100)+'%';
+    if(t<=5){ $('#tb').style.background='var(--red)'; sfx.tick(); }
+    if(t<=0){ clearInterval(TIMER); answer(null,null); }},1000);
+}
+function answer(x,y){
+  clearInterval(TIMER);
+  const q=G.Q[G.i], O=OBJ[q.obj], svg=$('#cv'); svg.onclick=null; svg.classList.remove('live'); $('#clickhint').textContent='';
+  // millor i pitjor punt de la pista
+  let best=-1e9,worst=1e9,bp=null; const cells=[];
+  for(let xx=0.25;xx<=H;xx+=0.35) for(let yy=0.25;yy<=W;yy+=0.35){ if(!inPlay(xx,yy)) continue;
+    const r=evalAt(q,xx,yy,false), l=evalAt(q,xx,yy,true), v=O.f(r,l); cells.push([xx,yy,v]);
+    if(v>best){best=v;bp=[xx,yy,r]} if(v<worst) worst=v; }
+  let r=null,v=worst,qual=0,made=null,line='';
+  if(x!==null){ r=evalAt(q,x,y,false); const l=evalAt(q,x,y,true); v=O.f(r,l); qual=Math.max(0,Math.min(1,(v-worst)/((best-worst)||1)));
+    made=Math.random()<r.p; }
+  // puntuació: qualitat de la decisió (0-100) + 25 si la jugada surt bé
+  let good=false,title='',lesson='';
+  if(x===null){ title='TEMPS!'; }
+  else if(q.obj==='tie3'&&!r.three){ good=false; title=made?'ANOTA… I PERDS DE 1':'FALLA!'; lesson='Perdent de 3, un tir de 2 no empata mai.'; }
+  else if(q.def){ good=!made; title=made?'T\'ANOTA!':'ATURADA!'; }
+  else if(q.obj==='win2'){ good=made; title=made?(r.three?'GUANYES!':'PRÒRROGA!'):'FALLA!'; }
+  else { good=made; title=made?'CISTELLA!':'FORA!'; }
+  const base=Math.round(100*qual), bonus=good?25:0, pts=base+bonus;
+  G.total+=pts; G.log.push({q:q.q(q.name,q.vs),pts,base,bonus,title});
+  // pinta el mapa de solucions
+  const heat=$('#heat'), cs=0.36;
+  heat.innerHTML=cells.map(([xx,yy,vv])=>{const t=(vv-worst)/((best-worst)||1);
+    return `<rect x="${yy-cs/2}" y="${xx-cs/2}" width="${cs}" height="${cs}" fill="${t>.5?'#2EE59D':'#140F33'}" opacity="${t>.5?(t-.5)*1.3:(0.5-t)*0.9}"/>`}).join('');
+  heat.style.opacity=0; heat.style.transition='opacity .6s';
+  const marks=$('#marks');
+  marks.innerHTML=`<text x="${bp[1]}" y="${bp[0]+0.32}" text-anchor="middle" font-size="1" fill="#FFD23F" stroke="#0A0720" stroke-width=".08">★</text>`+
+    (x!==null?`<circle cx="${y}" cy="${x}" r=".33" fill="none" stroke="#FF4F9A" stroke-width=".14"/><circle cx="${y}" cy="${x}" r=".1" fill="#FF4F9A"/>`:'');
+  const show=()=>{ heat.style.opacity=1; const pop=$('#pop'); pop.textContent=title; pop.style.color=good?'var(--grn)':'var(--red)'; pop.classList.add('show');
+    (good?sfx.ok:sfx.ko)(); renderResult(q,O,{r,v,best,bp,qual,base,bonus,pts,title,good,lesson,timeout:x===null}); };
+  if(x===null) return show();
+  shootAnim(x,y,made&&!(q.obj==='tie3'&&!r.three)?true:made,show);
+}
+function shootAnim(x,y,made,done){
+  const ball=$('#ball'); ball.style.display='block';
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const x0=y,y0=x,x1=7.5,y1=1.575, dur=reduce?10:900, h=Math.min(4,1.2+Math.hypot(x1-x0,y1-y0)*0.4); const t0=performance.now();
+  const miss=made?0:(Math.random()<.5?-1:1);
+  function f(now){const t=Math.min(1,(now-t0)/dur);
+    const cx=x0+(x1-x0)*t, cy=y0+(y1-y0)*t-h*Math.sin(Math.PI*t);
+    ball.setAttribute('cx',cx); ball.setAttribute('cy',cy); ball.setAttribute('r',.32+.18*Math.sin(Math.PI*t));
+    if(t<1) requestAnimationFrame(f);
+    else if(!made){ const t1=performance.now(); (function g(n){const u=Math.min(1,(n-t1)/(reduce?10:400));
+        ball.setAttribute('cx',x1+miss*1.6*u); ball.setAttribute('cy',y1+1.2*u-0.8*Math.sin(Math.PI*u)); if(u<1) requestAnimationFrame(g); else done();})(t1); }
+    else done();}
+  requestAnimationFrame(f);
+}
+function renderResult(q,O,o){
+  const lesson=o.lesson||(o.timeout?'S\'ha acabat el temps i la jugada s\'ha perdut.':
+    o.qual>=.9?'Decisió de pissarra: just el que diuen les dades.':o.qual>=.6?'Bona decisió, però hi havia un lloc millor (★).':'Les dades apunten a un altre lloc: mira l\'estrella groga.');
+  const r=o.r, bpz=M.zones[o.bp[2].zona];
+  $('#res').innerHTML=`<div class="box res">
+    <div class="big ${o.good?'ok':'ko'}">${o.title}</div>
+    <div class="stats">
+     <div class="stat">El teu tir${r?` · ${M.zones[r.zona]}`:''}<b>${r?P0(r.p):'—'}</b></div>
+     <div class="stat">Millor opció ★ · ${bpz}<b>${P0(o.bp[2].p)}</b></div>
+     <div class="stat">${cap(O.lab)}: tu<b>${r?O.show(o.v):'—'}</b></div>
+     <div class="stat">${cap(O.lab)}: millor<b>${O.show(o.best)}</b></div>
+    </div>
+    <div class="lesson">${lesson}</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+     <span class="pts">+${o.pts} <small style="font-size:10px;color:var(--muted)">(${o.base} decisió${o.bonus?' + 25 resultat':''})</small></span>
+     <button class="btn ${G.i<9?'':'mag'}" id="next">${G.i<9?'SEGÜENT ▶':'RESULTAT FINAL ▶'}</button></div>
+    <div class="legend"><span><span class="sw" style="background:#2EE59D"></span>millors zones</span><span><span class="sw" style="background:#140F33"></span>pitjors zones</span><span>★ millor punt</span><span style="color:var(--mag)">◎ el teu tir</span></div>
+   </div>`;
+  $('#next').focus({preventScroll:true});
+  if(matchMedia('(max-width:820px)').matches) $('#res').scrollIntoView({behavior:'smooth',block:'start'});
+  $('#next').onclick=()=>{sfx.click(); G.i++; if(G.i<10) screenQ(); else screenEnd();};
+}
+function screenEnd(){
+  const max=1250, t=G.total, f=t/max;
+  const ranks=[[.85,'LLEGENDA DE LA PISSARRA',5],[.7,'PRIMERA ENTRENADORA',4],[.55,'ASSISTENT DE PRIMERA',3],[.4,'ENTRENADORA D\'ESCOLA',2],[0,'BECÀRIA DE BANQUETA',1]];
+  const [ ,rank,st]=ranks.find(([m])=>f>=m);
+  const key='tf_rec_'+G.comp+'|'+G.team, rec=+localStorage.getItem(key)||0, nou=t>rec; if(nou) localStorage.setItem(key,t);
+  sfx.end();
+  app.innerHTML=`<div class="box center">
+    <p class="px" style="font-size:12px;color:var(--muted);margin:6px 0 14px">FINAL DEL PARTIT · ${tnom(G.team)}</p>
+    <div class="stars">${'★'.repeat(st)}${'☆'.repeat(5-st)}</div>
+    <p class="px" style="font-size:clamp(14px,3.5vw,20px);color:var(--yel);margin:16px 0 6px">${rank}</p>
+    <p class="px" style="font-size:clamp(28px,7vw,44px);margin:12px 0;color:var(--grn);text-shadow:4px 4px 0 var(--edge)">${t}<span style="font-size:14px;color:var(--muted)"> / ${max}</span></p>
+    ${nou?'<p class="px blink" style="font-size:12px;color:var(--mag)">NOU RÈCORD!</p>':`<p class="hint">Rècord amb aquest equip: ${rec}</p>`}
+    <div class="row"><button class="btn" id="again">↻ TORNA A JUGAR</button><button class="btn cya" id="other">ALTRE EQUIP</button><button class="btn mag" id="home">LLIGUES</button></div>
+   </div>
+   <div class="box" style="margin-top:18px"><table><thead><tr><th>#</th><th>JUGADA</th><th>RESULTAT</th><th style="text-align:right">PUNTS</th></tr></thead><tbody>
+    ${G.log.map((l,i)=>`<tr><td class="px" style="font-size:11px">${i+1}</td><td>${l.q}</td><td style="white-space:nowrap">${l.title}</td><td class="n">${l.pts}</td></tr>`).join('')}
+   </tbody></table></div>`;
+  $('#again').onclick=()=>{sfx.click();startGame(G.comp,G.team)};
+  $('#other').onclick=()=>{sfx.click();screenTeam(G.comp)};
+  $('#home').onclick=()=>{sfx.click();screenTitle()};
+}
+fetch('data/model_2026.json?v='+Date.now()).then(r=>r.json()).then(j=>{M=j;screenTitle()})
+ .catch(e=>{app.innerHTML='<p class="px center" style="margin-top:80px;color:var(--red)">NO S\'HA POGUT CARREGAR EL JOC</p>';console.error(e)});
+</script>
+</body>
+</html>
