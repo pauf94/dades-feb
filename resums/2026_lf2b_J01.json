@@ -2,6 +2,76 @@
  "jornada": 1,
  "partits": [
   {
+   "id": 2524882,
+   "equips": [
+    "DISHELEC 65 VILADECANS",
+    "TGN BASQUET A"
+   ],
+   "marcador": [
+    56,
+    55
+   ],
+   "data": "08/12/2026",
+   "parcials": [
+    "15/21",
+    "17/18",
+    "15/6",
+    "9/10"
+   ],
+   "metriques": [
+    {
+     "PF": 56,
+     "PR": 55,
+     "poss": 74.04,
+     "ritme": 70.06,
+     "OER": 0.7563,
+     "DER": 0.8323,
+     "eFG": 0.3672,
+     "eFG_riv": 0.4194,
+     "pRO": 0.4054,
+     "pRD": 0.697,
+     "pBP": 0.2431,
+     "pBP_riv": 0.1665,
+     "FTr": 0.25,
+     "t3r": 0.4375,
+     "pT2": 0.3611,
+     "pT3": 0.25,
+     "pTL": 0.5625,
+     "pAS": 0.7,
+     "RO": 15,
+     "BP": 18,
+     "BR": 7,
+     "AS": 14,
+     "net": -0.076
+    },
+    {
+     "PF": 55,
+     "PR": 56,
+     "poss": 66.08,
+     "ritme": 70.06,
+     "OER": 0.8323,
+     "DER": 0.7563,
+     "eFG": 0.4194,
+     "eFG_riv": 0.3672,
+     "pRO": 0.303,
+     "pRD": 0.5946,
+     "pBP": 0.1665,
+     "pBP_riv": 0.2431,
+     "FTr": 0.1129,
+     "t3r": 0.2903,
+     "pT2": 0.4545,
+     "pT3": 0.2222,
+     "pTL": 0.4286,
+     "pAS": 0.5,
+     "RO": 10,
+     "BP": 11,
+     "BR": 16,
+     "AS": 12,
+     "net": 0.076
+    }
+   ]
+  },
+  {
    "id": 2524883,
    "equips": [
     "LUCENTUM ALICANTE",
@@ -68,6 +138,76 @@
      "BR": 14,
      "AS": 14,
      "net": 0.1568
+    }
+   ]
+  },
+  {
+   "id": 2524884,
+   "equips": [
+    "BASKET ALMEDA",
+    "STADIUM CASABLANCA-PATATAS GÓMEZ"
+   ],
+   "marcador": [
+    62,
+    82
+   ],
+   "data": "08/12/2026",
+   "parcials": [
+    "15/22",
+    "13/24",
+    "14/16",
+    "20/20"
+   ],
+   "metriques": [
+    {
+     "PF": 62,
+     "PR": 82,
+     "poss": 76.04,
+     "ritme": 77.8,
+     "OER": 0.8154,
+     "DER": 1.0307,
+     "eFG": 0.4426,
+     "eFG_riv": 0.5339,
+     "pRO": 0.2143,
+     "pRD": 0.7083,
+     "pBP": 0.1841,
+     "pBP_riv": 0.2137,
+     "FTr": 0.2623,
+     "t3r": 0.4098,
+     "pT2": 0.4167,
+     "pT3": 0.32,
+     "pTL": 0.5,
+     "pAS": 0.6522,
+     "RO": 6,
+     "BP": 14,
+     "BR": 11,
+     "AS": 15,
+     "net": -0.2153
+    },
+    {
+     "PF": 82,
+     "PR": 62,
+     "poss": 79.56,
+     "ritme": 77.8,
+     "OER": 1.0307,
+     "DER": 0.8154,
+     "eFG": 0.5339,
+     "eFG_riv": 0.4426,
+     "pRO": 0.2917,
+     "pRD": 0.7857,
+     "pBP": 0.2137,
+     "pBP_riv": 0.1841,
+     "FTr": 0.4068,
+     "t3r": 0.322,
+     "pT2": 0.675,
+     "pT3": 0.1579,
+     "pTL": 0.7917,
+     "pAS": 0.4667,
+     "RO": 7,
+     "BP": 17,
+     "BR": 10,
+     "AS": 14,
+     "net": 0.2153
     }
    ]
   },
@@ -143,7 +283,17 @@
   }
  ],
  "desviacions": [],
- "sorpreses": [],
+ "sorpreses": [
+  {
+   "id": 2524882,
+   "guanyador": "DISHELEC 65 VILADECANS",
+   "tipus": "guanya amb menys punts per possessió",
+   "OER": [
+    0.756,
+    0.832
+   ]
+  }
+ ],
  "ratxes": [
   {
    "id": 2524883,
@@ -170,6 +320,17 @@
    "temps_mort": [
     "Q3 01:36"
    ]
+  },
+  {
+   "id": 2524884,
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "punts": 10,
+   "de": "Q2 08:54",
+   "a": "Q2 05:28",
+   "marcador": "18-25 → 18-35",
+   "quintet": "C.PUEYO / I.RUBIO / M.CENIS / N.FERNANDEZ / S.VILLA",
+   "quintet_rival": "C.GARCIA / C.ORTAS / I.TRIBO / L.PEREZ / P.DITS",
+   "temps_mort": []
   }
  ],
  "individuals": [
@@ -214,6 +375,26 @@
    "partits_previs": 0
   },
   {
+   "id": 2524884,
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "jugadora": "I. RUBIO ALEJANDRE",
+   "min": 30.95,
+   "PT": 16,
+   "REB": 3,
+   "AS": 5,
+   "BP": 2,
+   "T2": "6/8",
+   "T3": "0/3",
+   "TL": "4/4",
+   "VAL": 23,
+   "pm": 19,
+   "doble_doble": false,
+   "TS": 0.627,
+   "VAL_mitjana": null,
+   "z": null,
+   "partits_previs": 0
+  },
+  {
    "id": 2524885,
    "equip": "XEREZ CLUB DEPORTIVO",
    "jugadora": "A. GONZÁLEZ RAMÍREZ",
@@ -234,8 +415,65 @@
    "partits_previs": 0
   }
  ],
- "finals_ajustats": [],
+ "finals_ajustats": [
+  {
+   "id": 2524882,
+   "equips": [
+    "DISHELEC 65 VILADECANS",
+    "TGN BASQUET A"
+   ],
+   "marcador": [
+    56,
+    55
+   ],
+   "marge_a_5_min": -3,
+   "marge_minim": 1,
+   "clutch": {
+    "minuts": 5.0,
+    "parcial": "DISHELEC 65 VILADECANS 6-2 TGN BASQUET A",
+    "destacada": "C. FERNANDEZ TORNE"
+   }
+  }
+ ],
  "quintets": [
+  {
+   "id": 2524882,
+   "equip": "DISHELEC 65 VILADECANS",
+   "mes_usat": {
+    "quintet": "C.FERNANDEZ / M.MUÑOZ / M.VILA / N.SOLER / Q.UBIA",
+    "minuts": 9.0,
+    "dif": 8
+   },
+   "millor": {
+    "quintet": "C.FERNANDEZ / M.MUÑOZ / M.VILA / N.SOLER / Q.UBIA",
+    "minuts": 9.0,
+    "dif": 8
+   },
+   "pitjor": {
+    "quintet": "C.FERNANDEZ / M.MUÑOZ / M.VILA / N.SOLER / Q.UBIA",
+    "minuts": 9.0,
+    "dif": 8
+   }
+  },
+  {
+   "id": 2524882,
+   "equip": "TGN BASQUET A",
+   "mes_usat": {
+    "quintet": "A.CURIESES / A.MAGRIÑA / A.SISNIEGA / M.PICO / N.LEMONGANG",
+    "minuts": 8.3,
+    "dif": 6
+   },
+   "millor": {
+    "quintet": "A.CURIESES / A.MAGRIÑA / A.SISNIEGA / M.PICO / N.LEMONGANG",
+    "minuts": 8.3,
+    "dif": 6
+   },
+   "pitjor": {
+    "quintet": "A.MAGRIÑA / A.TERRÓN / E.GUILERA / L.LORENZO / M.DIAZ",
+    "minuts": 4.8,
+    "dif": -1
+   }
+  },
   {
    "id": 2524883,
    "equip": "LUCENTUM ALICANTE",
@@ -272,6 +510,44 @@
     "quintet": "A.PANAGIOTOPOULOU / L.BERNARDO / N.SOW / R.KALAYDJIEV / S.CARLI",
     "minuts": 4.1,
     "dif": -4
+   }
+  },
+  {
+   "id": 2524884,
+   "equip": "BASKET ALMEDA",
+   "mes_usat": {
+    "quintet": "C.ORTAS / J.AVIÑOA / L.PEREZ / L.TIERNO / N.BERNAL",
+    "minuts": 4.0,
+    "dif": 3
+   },
+   "millor": {
+    "quintet": "C.ORTAS / J.AVIÑOA / L.PEREZ / L.TIERNO / N.BERNAL",
+    "minuts": 4.0,
+    "dif": 3
+   },
+   "pitjor": {
+    "quintet": "C.ORTAS / J.AVIÑOA / L.PEREZ / L.TIERNO / N.BERNAL",
+    "minuts": 4.0,
+    "dif": 3
+   }
+  },
+  {
+   "id": 2524884,
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "mes_usat": {
+    "quintet": "A.NDABUKIYE / I.RAMOS / I.RUBIO / M.CENIS / S.CILLEROS",
+    "minuts": 6.1,
+    "dif": 6
+   },
+   "millor": {
+    "quintet": "A.NDABUKIYE / I.RAMOS / I.RUBIO / M.CENIS / S.CILLEROS",
+    "minuts": 6.1,
+    "dif": 6
+   },
+   "pitjor": {
+    "quintet": "A.NDABUKIYE / I.RAMOS / I.RUBIO / I.RUIZ / S.CILLEROS",
+    "minuts": 4.9,
+    "dif": 4
    }
   },
   {
@@ -315,6 +591,11 @@
  ],
  "classificacio": [
   {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 1,
+   "D": 0
+  },
+  {
    "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
    "V": 1,
    "D": 0
@@ -325,7 +606,22 @@
    "D": 0
   },
   {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 1,
+   "D": 0
+  },
+  {
+   "equip": "BASKET ALMEDA",
+   "V": 0,
+   "D": 1
+  },
+  {
    "equip": "LUCENTUM ALICANTE",
+   "V": 0,
+   "D": 1
+  },
+  {
+   "equip": "TGN BASQUET A",
    "V": 0,
    "D": 1
   },

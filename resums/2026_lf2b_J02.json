@@ -822,9 +822,9 @@
    "pm": 2,
    "doble_doble": true,
    "TS": 0.558,
-   "VAL_mitjana": null,
+   "VAL_mitjana": 16,
    "z": null,
-   "partits_previs": 0
+   "partits_previs": 1
   },
   {
    "id": 2524890,
@@ -862,9 +862,9 @@
    "pm": -12,
    "doble_doble": false,
    "TS": 0.602,
-   "VAL_mitjana": null,
+   "VAL_mitjana": 8,
    "z": null,
-   "partits_previs": 0
+   "partits_previs": 1
   },
   {
    "id": 2524892,
@@ -1348,6 +1348,11 @@
    "D": 0
   },
   {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 1,
+   "D": 1
+  },
+  {
    "equip": "GEIEG PACISA",
    "V": 1,
    "D": 0
@@ -1368,6 +1373,11 @@
    "D": 0
   },
   {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 1,
+   "D": 1
+  },
+  {
    "equip": "XEREZ CLUB DEPORTIVO",
    "V": 1,
    "D": 1
@@ -1380,12 +1390,7 @@
   {
    "equip": "BASKET ALMEDA",
    "V": 0,
-   "D": 1
-  },
-  {
-   "equip": "DISHELEC 65 VILADECANS",
-   "V": 0,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "KINES IBAIZABAL GDKO",
@@ -1398,14 +1403,9 @@
    "D": 1
   },
   {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
-   "V": 0,
-   "D": 1
-  },
-  {
    "equip": "TGN BASQUET A",
    "V": 0,
-   "D": 1
+   "D": 2
   }
  ],
  "avis": [

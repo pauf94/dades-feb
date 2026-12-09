@@ -494,12 +494,60 @@
  ],
  "desviacions": [
   {
+   "equip": "DISHELEC 65 VILADECANS",
+   "rival": "BALONCESTO CLARET BENIMACLET",
+   "metrica": "punts per possessió",
+   "valor": 0.6452,
+   "mitjana": 0.7232,
+   "z": -3.45
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "rival": "BALONCESTO CLARET BENIMACLET",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.7988,
+   "mitjana": 0.9382,
+   "z": -1.58
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "rival": "BALONCESTO CLARET BENIMACLET",
+   "metrica": "%eFG",
+   "valor": 0.2588,
+   "mitjana": 0.3539,
+   "z": -5.37
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "rival": "BALONCESTO CLARET BENIMACLET",
+   "metrica": "% pèrdues",
+   "valor": 0.0806,
+   "mitjana": 0.2547,
+   "z": -2.72
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "rival": "BALONCESTO CLARET BENIMACLET",
+   "metrica": "ritme",
+   "valor": 83.46,
+   "mitjana": 73.315,
+   "z": 2.06
+  },
+  {
    "equip": "LUCENTUM ALICANTE",
    "rival": "SEGLE XXI",
    "metrica": "punts rebuts per possessió",
    "valor": 0.6225,
    "mitjana": 0.7566,
    "z": -1.64
+  },
+  {
+   "equip": "BASKET ALMEDA",
+   "rival": "ROMAKURUMA U.E.MATARÓ",
+   "metrica": "ritme",
+   "valor": 70.72,
+   "mitjana": 79.33,
+   "z": -3.38
   },
   {
    "equip": "XEREZ CLUB DEPORTIVO",
@@ -548,6 +596,46 @@
    "valor": 0.1502,
    "mitjana": 0.2648,
    "z": -1.73
+  },
+  {
+   "equip": "TGN BASQUET A",
+   "rival": "SMARTLOG OINTXE",
+   "metrica": "punts per possessió",
+   "valor": 0.8777,
+   "mitjana": 0.7335,
+   "z": 1.57
+  },
+  {
+   "equip": "TGN BASQUET A",
+   "rival": "SMARTLOG OINTXE",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.1142,
+   "mitjana": 0.8611,
+   "z": 2.06
+  },
+  {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "rival": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.0359,
+   "mitjana": 0.8013,
+   "z": 9.44
+  },
+  {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "rival": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.1538,
+   "mitjana": 0.308,
+   "z": -4.41
+  },
+  {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "rival": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "metrica": "% pèrdues",
+   "valor": 0.1777,
+   "mitjana": 0.2547,
+   "z": -1.75
   },
   {
    "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
@@ -1290,9 +1378,19 @@
    "D": 2
   },
   {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 2,
+   "D": 3
+  },
+  {
    "equip": "BASKET ALMEDA",
    "V": 1,
-   "D": 3
+   "D": 4
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 1,
+   "D": 4
   },
   {
    "equip": "KINES IBAIZABAL GDKO",
@@ -1300,19 +1398,9 @@
    "D": 3
   },
   {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
-   "V": 1,
-   "D": 3
-  },
-  {
-   "equip": "DISHELEC 65 VILADECANS",
-   "V": 0,
-   "D": 4
-  },
-  {
    "equip": "TGN BASQUET A",
    "V": 0,
-   "D": 4
+   "D": 5
   }
  ],
  "avis": []

@@ -737,9 +737,9 @@
    "pm": 19,
    "doble_doble": true,
    "TS": 0.568,
-   "VAL_mitjana": 15.5,
-   "z": 0.42,
-   "partits_previs": 2
+   "VAL_mitjana": 15.67,
+   "z": 0.58,
+   "partits_previs": 3
   },
   {
    "id": 2524904,
@@ -1253,6 +1253,11 @@
    "D": 1
   },
   {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 2,
+   "D": 2
+  },
+  {
    "equip": "BALONCESTO CLARET BENIMACLET",
    "V": 1,
    "D": 2
@@ -1260,16 +1265,11 @@
   {
    "equip": "BASKET ALMEDA",
    "V": 1,
-   "D": 2
-  },
-  {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
-   "V": 1,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "DISHELEC 65 VILADECANS",
-   "V": 0,
+   "V": 1,
    "D": 3
   },
   {
@@ -1280,7 +1280,7 @@
   {
    "equip": "TGN BASQUET A",
    "V": 0,
-   "D": 3
+   "D": 4
   }
  ],
  "avis": []

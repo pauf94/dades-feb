@@ -59,7 +59,7 @@
   2524884
  ],
  "ids_method": 3,
- "generated": "2026-12-07T22:28:38.418780+00:00",
+ "generated": "2026-12-09T18:41:30.802790+00:00",
  "games": [
   {
    "id": 2524879,
@@ -81,9 +81,20 @@
   },
   {
    "id": 2524882,
-   "error": "sense_acta",
+   "teams": [
+    "DISHELEC 65 VILADECANS",
+    "TGN BASQUET A"
+   ],
+   "score": [
+    56,
+    55
+   ],
+   "error": null,
    "date": "08/12/2026",
-   "fila": "DISHELEC 65 VILADECANS - TGN BASQUET A *-* 08/12/2026 12:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524883,
@@ -101,9 +112,22 @@
   },
   {
    "id": 2524884,
-   "error": "sense_acta",
+   "teams": [
+    "BASKET ALMEDA",
+    "STADIUM CASABLANCA-PATATAS GÓMEZ"
+   ],
+   "score": [
+    62,
+    82
+   ],
+   "error": null,
    "date": "08/12/2026",
-   "fila": "BASKET ALMEDA - STADIUM CASABLANCA-PATATAS GÓMEZ *-* 08/12/2026 13:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [
+    "N. FERNANDEZ AZNAR 12/2"
+   ],
+   "shot_orphans": []
   },
   {
    "id": 2524885,
@@ -135,16 +159,6 @@
    "id": 2524881,
    "date": "16/12/2026",
    "fila": "MANRESA CBF A - GEIEG PACISA *-* 16/12/2026 21:00"
-  },
-  {
-   "id": 2524882,
-   "date": "08/12/2026",
-   "fila": "DISHELEC 65 VILADECANS - TGN BASQUET A *-* 08/12/2026 12:30"
-  },
-  {
-   "id": 2524884,
-   "date": "08/12/2026",
-   "fila": "BASKET ALMEDA - STADIUM CASABLANCA-PATATAS GÓMEZ *-* 08/12/2026 13:00"
   }
  ],
  "completa": false

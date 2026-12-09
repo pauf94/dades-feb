@@ -515,16 +515,16 @@
    "rival": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "metrica": "% rebot ofensiu",
    "valor": 0.4242,
-   "mitjana": 0.2156,
-   "z": 2.89
+   "mitjana": 0.2331,
+   "z": 2.59
   },
   {
    "equip": "TGN BASQUET A",
    "rival": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "metrica": "% pèrdues",
    "valor": 0.3603,
-   "mitjana": 0.2634,
-   "z": 1.89
+   "mitjana": 0.244,
+   "z": 1.88
   },
   {
    "equip": "GEIEG PACISA",
@@ -583,14 +583,6 @@
    "z": 3.19
   },
   {
-   "equip": "BASKET ALMEDA",
-   "rival": "SEGLE XXI",
-   "metrica": "% pèrdues",
-   "valor": 0.2253,
-   "mitjana": 0.2827,
-   "z": -2.19
-  },
-  {
    "equip": "LUCENTUM ALICANTE",
    "rival": "BALONCESTO CLARET BENIMACLET",
    "metrica": "punts rebuts per possessió",
@@ -627,24 +619,24 @@
    "rival": "MANRESA CBF A",
    "metrica": "punts per possessió",
    "valor": 1.0304,
-   "mitjana": 0.6954,
-   "z": 9.9
+   "mitjana": 0.7076,
+   "z": 8.07
   },
   {
    "equip": "DISHELEC 65 VILADECANS",
    "rival": "MANRESA CBF A",
    "metrica": "%eFG",
    "valor": 0.4453,
-   "mitjana": 0.3268,
-   "z": 2.48
+   "mitjana": 0.3349,
+   "z": 2.44
   },
   {
    "equip": "DISHELEC 65 VILADECANS",
    "rival": "MANRESA CBF A",
    "metrica": "ràtio de TL",
    "valor": 0.4531,
-   "mitjana": 0.238,
-   "z": 3.34
+   "mitjana": 0.2404,
+   "z": 3.8
   }
  ],
  "sorpreses": [
@@ -855,9 +847,9 @@
    "pm": 21,
    "doble_doble": true,
    "TS": 0.741,
-   "VAL_mitjana": 4,
-   "z": 3.05,
-   "partits_previs": 4
+   "VAL_mitjana": 4.8,
+   "z": 3.39,
+   "partits_previs": 5
   },
   {
    "id": 2524919,
@@ -895,9 +887,9 @@
    "pm": 10,
    "doble_doble": false,
    "TS": 0.612,
-   "VAL_mitjana": 15.75,
-   "z": 2.85,
-   "partits_previs": 4
+   "VAL_mitjana": 17.2,
+   "z": 1.96,
+   "partits_previs": 5
   },
   {
    "id": 2524920,
@@ -915,9 +907,9 @@
    "pm": 10,
    "doble_doble": true,
    "TS": 0.574,
-   "VAL_mitjana": 7.75,
-   "z": 2.59,
-   "partits_previs": 4
+   "VAL_mitjana": 7.8,
+   "z": 2.98,
+   "partits_previs": 5
   },
   {
    "id": 2524915,
@@ -935,9 +927,9 @@
    "pm": -2,
    "doble_doble": false,
    "TS": 1.062,
-   "VAL_mitjana": 5.25,
-   "z": 3.69,
-   "partits_previs": 4
+   "VAL_mitjana": 5.2,
+   "z": 4.27,
+   "partits_previs": 5
   },
   {
    "id": 2524918,
@@ -1178,6 +1170,86 @@
    "VAL_mitjana": 7.5,
    "z": 0.98,
    "partits_previs": 4
+  },
+  {
+   "id": 2524915,
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "jugadora": "S. VILLA PEREZ",
+   "min": 18.9,
+   "PT": 8,
+   "REB": 5,
+   "AS": 2,
+   "BP": 1,
+   "T2": "1/6",
+   "T3": "1/2",
+   "TL": "3/6",
+   "VAL": 12,
+   "pm": -4,
+   "doble_doble": false,
+   "TS": 0.376,
+   "VAL_mitjana": 0.4,
+   "z": 2.35,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524918,
+   "equip": "BASKET ALMEDA",
+   "jugadora": "I. TRIBO TERMENS",
+   "min": 17.25,
+   "PT": 13,
+   "REB": 2,
+   "AS": 0,
+   "BP": 1,
+   "T2": "2/4",
+   "T3": "3/4",
+   "TL": "0/0",
+   "VAL": 9,
+   "pm": -14,
+   "doble_doble": false,
+   "TS": 0.812,
+   "VAL_mitjana": -1.4,
+   "z": 2.58,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524915,
+   "equip": "TGN BASQUET A",
+   "jugadora": "A. MAGRIÑA GARCIA",
+   "min": 27.52,
+   "PT": 5,
+   "REB": 3,
+   "AS": 6,
+   "BP": 2,
+   "T2": "1/7",
+   "T3": "0/2",
+   "TL": "3/4",
+   "VAL": 5,
+   "pm": -3,
+   "doble_doble": false,
+   "TS": 0.232,
+   "VAL_mitjana": 13,
+   "z": -3.77,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524920,
+   "equip": "DISHELEC 65 VILADECANS",
+   "jugadora": "M. MUÑOZ MOYANO",
+   "min": 23.13,
+   "PT": 6,
+   "REB": 4,
+   "AS": 2,
+   "BP": 2,
+   "T2": "0/6",
+   "T3": "0/2",
+   "TL": "6/10",
+   "VAL": 4,
+   "pm": 13,
+   "doble_doble": false,
+   "TS": 0.242,
+   "VAL_mitjana": 11,
+   "z": -2.75,
+   "partits_previs": 5
   },
   {
    "id": 2524916,
@@ -1619,6 +1691,16 @@
    "D": 2
   },
   {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 3,
+   "D": 3
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 2,
+   "D": 4
+  },
+  {
    "equip": "GEIEG PACISA",
    "V": 2,
    "D": 3
@@ -1629,19 +1711,9 @@
    "D": 3
   },
   {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
-   "V": 2,
-   "D": 3
-  },
-  {
    "equip": "BASKET ALMEDA",
    "V": 1,
-   "D": 4
-  },
-  {
-   "equip": "DISHELEC 65 VILADECANS",
-   "V": 1,
-   "D": 4
+   "D": 5
   },
   {
    "equip": "KINES IBAIZABAL GDKO",
@@ -1651,7 +1723,7 @@
   {
    "equip": "TGN BASQUET A",
    "V": 0,
-   "D": 5
+   "D": 6
   }
  ],
  "avis": [

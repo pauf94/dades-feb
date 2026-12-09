@@ -571,8 +571,8 @@
    "rival": "XEREZ CLUB DEPORTIVO",
    "metrica": "ritme",
    "valor": 86.02,
-   "mitjana": 74.53,
-   "z": 2.36
+   "mitjana": 74.0333,
+   "z": 2.51
   },
   {
    "equip": "XEREZ CLUB DEPORTIVO",
@@ -801,9 +801,9 @@
    "pm": -15,
    "doble_doble": false,
    "TS": 0.5,
-   "VAL_mitjana": 14.14,
-   "z": 1.64,
-   "partits_previs": 7
+   "VAL_mitjana": 13.75,
+   "z": 1.81,
+   "partits_previs": 8
   },
   {
    "id": 2524943,
@@ -941,9 +941,9 @@
    "pm": -10,
    "doble_doble": false,
    "TS": 0.604,
-   "VAL_mitjana": 12.5,
-   "z": 0.79,
-   "partits_previs": 8
+   "VAL_mitjana": 12.89,
+   "z": 0.77,
+   "partits_previs": 9
   },
   {
    "id": 2524944,
@@ -1041,9 +1041,9 @@
    "pm": 2,
    "doble_doble": false,
    "TS": 0.75,
-   "VAL_mitjana": 2.88,
-   "z": 3.12,
-   "partits_previs": 8
+   "VAL_mitjana": 1.89,
+   "z": 2.72,
+   "partits_previs": 9
   },
   {
    "id": 2524947,
@@ -1061,9 +1061,9 @@
    "pm": 5,
    "doble_doble": false,
    "TS": 0.654,
-   "VAL_mitjana": 4.25,
-   "z": 2.32,
-   "partits_previs": 8
+   "VAL_mitjana": 3.44,
+   "z": 2.24,
+   "partits_previs": 9
   },
   {
    "id": 2524946,
@@ -1101,9 +1101,9 @@
    "pm": -5,
    "doble_doble": false,
    "TS": 0.466,
-   "VAL_mitjana": 2.88,
+   "VAL_mitjana": 2.44,
    "z": 2.17,
-   "partits_previs": 8
+   "partits_previs": 9
   },
   {
    "id": 2524945,
@@ -1121,9 +1121,9 @@
    "pm": -5,
    "doble_doble": false,
    "TS": 0.358,
-   "VAL_mitjana": 19.12,
-   "z": -2.5,
-   "partits_previs": 8
+   "VAL_mitjana": 19.56,
+   "z": -2.66,
+   "partits_previs": 9
   },
   {
    "id": 2524948,
@@ -1301,9 +1301,9 @@
    "pm": -8,
    "doble_doble": false,
    "TS": 0.0,
-   "VAL_mitjana": 3.38,
-   "z": -1.83,
-   "partits_previs": 8
+   "VAL_mitjana": 3.89,
+   "z": -1.97,
+   "partits_previs": 9
   }
  ],
  "finals_ajustats": [
@@ -1659,29 +1659,29 @@
    "D": 4
   },
   {
-   "equip": "ROMAKURUMA U.E.MATARÓ",
-   "V": 4,
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 5,
    "D": 5
   },
   {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "equip": "ROMAKURUMA U.E.MATARÓ",
    "V": 4,
    "D": 5
   },
   {
    "equip": "BASKET ALMEDA",
    "V": 3,
-   "D": 6
+   "D": 7
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 3,
+   "D": 7
   },
   {
    "equip": "MANRESA CBF A",
    "V": 3,
    "D": 6
-  },
-  {
-   "equip": "DISHELEC 65 VILADECANS",
-   "V": 2,
-   "D": 7
   },
   {
    "equip": "GEIEG PACISA",
@@ -1691,7 +1691,7 @@
   {
    "equip": "TGN BASQUET A",
    "V": 1,
-   "D": 7
+   "D": 8
   }
  ],
  "avis": [

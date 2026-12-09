@@ -498,8 +498,8 @@
    "rival": "KINES IBAIZABAL GDKO",
    "metrica": "ritme",
    "valor": 68.94,
-   "mitjana": 76.336,
-   "z": -2.33
+   "mitjana": 75.29,
+   "z": -1.66
   },
   {
    "equip": "KINES IBAIZABAL GDKO",
@@ -602,16 +602,16 @@
    "rival": "MANRESA CBF A",
    "metrica": "punts per possessió",
    "valor": 0.912,
-   "mitjana": 0.6462,
-   "z": 2.65
+   "mitjana": 0.6703,
+   "z": 2.16
   },
   {
    "equip": "BASKET ALMEDA",
    "rival": "MANRESA CBF A",
    "metrica": "%eFG",
    "valor": 0.4732,
-   "mitjana": 0.3254,
-   "z": 4.13
+   "mitjana": 0.3422,
+   "z": 2.38
   },
   {
    "equip": "LUCENTUM ALICANTE",
@@ -852,9 +852,9 @@
    "pm": 8,
    "doble_doble": false,
    "TS": 0.678,
-   "VAL_mitjana": 18.83,
-   "z": 0.57,
-   "partits_previs": 6
+   "VAL_mitjana": 19.43,
+   "z": 0.48,
+   "partits_previs": 7
   },
   {
    "id": 2524931,
@@ -912,9 +912,9 @@
    "pm": -13,
    "doble_doble": false,
    "TS": 0.957,
-   "VAL_mitjana": 11.8,
-   "z": 1.47,
-   "partits_previs": 5
+   "VAL_mitjana": 11.67,
+   "z": 1.68,
+   "partits_previs": 6
   },
   {
    "id": 2524930,
@@ -1097,6 +1097,26 @@
    "partits_previs": 6
   },
   {
+   "id": 2524934,
+   "equip": "DISHELEC 65 VILADECANS",
+   "jugadora": "B. COLLADO MORENO",
+   "min": 10.88,
+   "PT": 0,
+   "REB": 2,
+   "AS": 2,
+   "BP": 0,
+   "T2": "0/1",
+   "T3": "0/0",
+   "TL": "0/0",
+   "VAL": 4,
+   "pm": 2,
+   "doble_doble": false,
+   "TS": 0.0,
+   "VAL_mitjana": 0.2,
+   "z": 4.54,
+   "partits_previs": 5
+  },
+  {
    "id": 2524931,
    "equip": "SMARTLOG OINTXE",
    "jugadora": "J. ANTÓNIO",
@@ -1132,9 +1152,9 @@
    "pm": -8,
    "doble_doble": false,
    "TS": 0.394,
-   "VAL_mitjana": 9.17,
-   "z": -2.16,
-   "partits_previs": 6
+   "VAL_mitjana": 9.71,
+   "z": -2.3,
+   "partits_previs": 7
   },
   {
    "id": 2524934,
@@ -1232,9 +1252,9 @@
    "pm": -11,
    "doble_doble": false,
    "TS": 0.0,
-   "VAL_mitjana": -1.2,
-   "z": -2.5,
-   "partits_previs": 5
+   "VAL_mitjana": -0.17,
+   "z": -1.91,
+   "partits_previs": 6
   }
  ],
  "finals_ajustats": [
@@ -1565,17 +1585,17 @@
    "D": 3
   },
   {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 5,
+   "D": 3
+  },
+  {
    "equip": "XEREZ CLUB DEPORTIVO",
    "V": 5,
    "D": 3
   },
   {
    "equip": "SEGLE XXI",
-   "V": 4,
-   "D": 3
-  },
-  {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "V": 4,
    "D": 3
   },
@@ -1597,7 +1617,12 @@
   {
    "equip": "BASKET ALMEDA",
    "V": 2,
-   "D": 5
+   "D": 6
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 2,
+   "D": 6
   },
   {
    "equip": "GEIEG PACISA",
@@ -1605,14 +1630,9 @@
    "D": 5
   },
   {
-   "equip": "DISHELEC 65 VILADECANS",
-   "V": 1,
-   "D": 6
-  },
-  {
    "equip": "TGN BASQUET A",
    "V": 0,
-   "D": 6
+   "D": 7
   }
  ],
  "avis": [

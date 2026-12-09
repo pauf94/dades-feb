@@ -691,9 +691,9 @@
    "pm": 3,
    "doble_doble": false,
    "TS": 0.769,
-   "VAL_mitjana": 7,
-   "z": null,
-   "partits_previs": 1
+   "VAL_mitjana": 7.5,
+   "z": 27.58,
+   "partits_previs": 2
   },
   {
    "id": 2524894,
@@ -751,9 +751,9 @@
    "pm": 4,
    "doble_doble": false,
    "TS": 0.615,
-   "VAL_mitjana": 15,
-   "z": null,
-   "partits_previs": 1
+   "VAL_mitjana": 19,
+   "z": 0.35,
+   "partits_previs": 2
   },
   {
    "id": 2524899,
@@ -831,9 +831,9 @@
    "pm": 3,
    "doble_doble": false,
    "TS": 0.554,
-   "VAL_mitjana": 5,
-   "z": null,
-   "partits_previs": 1
+   "VAL_mitjana": 7.5,
+   "z": 2.97,
+   "partits_previs": 2
   },
   {
    "id": 2524894,
@@ -871,9 +871,9 @@
    "pm": 4,
    "doble_doble": false,
    "TS": 0.703,
-   "VAL_mitjana": 0,
-   "z": null,
-   "partits_previs": 1
+   "VAL_mitjana": 5,
+   "z": 1.7,
+   "partits_previs": 2
   },
   {
    "id": 2524898,
@@ -1284,7 +1284,12 @@
   {
    "equip": "BASKET ALMEDA",
    "V": 1,
-   "D": 1
+   "D": 2
+  },
+  {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 1,
+   "D": 2
   },
   {
    "equip": "GEIEG PACISA",
@@ -1302,8 +1307,8 @@
    "D": 1
   },
   {
-   "equip": "DISHELEC 65 VILADECANS",
-   "V": 0,
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 1,
    "D": 2
   },
   {
@@ -1312,14 +1317,9 @@
    "D": 2
   },
   {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
-   "V": 0,
-   "D": 2
-  },
-  {
    "equip": "TGN BASQUET A",
    "V": 0,
-   "D": 2
+   "D": 3
   }
  ],
  "avis": []

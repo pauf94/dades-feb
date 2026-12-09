@@ -544,34 +544,18 @@
   {
    "equip": "BASKET ALMEDA",
    "rival": "DISHELEC 65 VILADECANS",
-   "metrica": "punts per possessió",
-   "valor": 0.8908,
-   "mitjana": 0.6841,
-   "z": 1.52
-  },
-  {
-   "equip": "BASKET ALMEDA",
-   "rival": "DISHELEC 65 VILADECANS",
-   "metrica": "%eFG",
-   "valor": 0.4569,
-   "mitjana": 0.3465,
-   "z": 1.71
-  },
-  {
-   "equip": "BASKET ALMEDA",
-   "rival": "DISHELEC 65 VILADECANS",
    "metrica": "% rebot ofensiu",
    "valor": 0.4138,
-   "mitjana": 0.3013,
-   "z": 2.37
+   "mitjana": 0.2904,
+   "z": 2.3
   },
   {
    "equip": "DISHELEC 65 VILADECANS",
    "rival": "BASKET ALMEDA",
    "metrica": "ràtio de TL",
    "valor": 0.1429,
-   "mitjana": 0.2932,
-   "z": -1.61
+   "mitjana": 0.2878,
+   "z": -1.65
   },
   {
    "equip": "SMARTLOG OINTXE",
@@ -602,24 +586,24 @@
    "rival": "SEGLE XXI",
    "metrica": "punts per possessió",
    "valor": 0.6534,
-   "mitjana": 0.8336,
-   "z": -2.29
+   "mitjana": 0.8583,
+   "z": -2.03
   },
   {
    "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "rival": "SEGLE XXI",
    "metrica": "%eFG",
    "valor": 0.2807,
-   "mitjana": 0.4225,
-   "z": -2.49
+   "mitjana": 0.4364,
+   "z": -2.36
   },
   {
    "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "rival": "SEGLE XXI",
    "metrica": "ràtio de TL",
    "valor": 0.5439,
-   "mitjana": 0.2597,
-   "z": 2.62
+   "mitjana": 0.2781,
+   "z": 2.35
   },
   {
    "equip": "SEGLE XXI",
@@ -642,8 +626,8 @@
    "rival": "GEIEG PACISA",
    "metrica": "punts rebuts per possessió",
    "valor": 0.5777,
-   "mitjana": 0.9362,
-   "z": -2.91
+   "mitjana": 0.9105,
+   "z": -2.53
   },
   {
    "equip": "GEIEG PACISA",
@@ -868,9 +852,9 @@
    "pm": 15,
    "doble_doble": true,
    "TS": 0.665,
-   "VAL_mitjana": 5.17,
-   "z": 3.32,
-   "partits_previs": 6
+   "VAL_mitjana": 4.29,
+   "z": 3.49,
+   "partits_previs": 7
   },
   {
    "id": 2524941,
@@ -888,9 +872,9 @@
    "pm": 20,
    "doble_doble": false,
    "TS": 0.533,
-   "VAL_mitjana": 12.83,
-   "z": 2.02,
-   "partits_previs": 6
+   "VAL_mitjana": 12.57,
+   "z": 2.25,
+   "partits_previs": 7
   },
   {
    "id": 2524937,
@@ -1008,9 +992,9 @@
    "pm": -17,
    "doble_doble": false,
    "TS": 0.417,
-   "VAL_mitjana": 19.29,
-   "z": -0.25,
-   "partits_previs": 7
+   "VAL_mitjana": 19.75,
+   "z": -0.35,
+   "partits_previs": 8
   },
   {
    "id": 2524940,
@@ -1148,9 +1132,9 @@
    "pm": 5,
    "doble_doble": false,
    "TS": 0.51,
-   "VAL_mitjana": -2,
-   "z": 2.44,
-   "partits_previs": 6
+   "VAL_mitjana": -1.14,
+   "z": 2.09,
+   "partits_previs": 7
   },
   {
    "id": 2524939,
@@ -1168,9 +1152,9 @@
    "pm": -10,
    "doble_doble": false,
    "TS": 0.515,
-   "VAL_mitjana": 14.14,
-   "z": -2.34,
-   "partits_previs": 7
+   "VAL_mitjana": 14.38,
+   "z": -2.55,
+   "partits_previs": 8
   },
   {
    "id": 2524940,
@@ -1248,9 +1232,9 @@
    "pm": 1,
    "doble_doble": false,
    "TS": 0.2,
-   "VAL_mitjana": 5.14,
-   "z": -2.55,
-   "partits_previs": 7
+   "VAL_mitjana": 5.62,
+   "z": -2.53,
+   "partits_previs": 8
   },
   {
    "id": 2524940,
@@ -1327,7 +1311,7 @@
    "clutch": {
     "minuts": 5.2,
     "parcial": "BASKET ALMEDA 10-7 DISHELEC 65 VILADECANS",
-    "destacada": "L. PEREZ TARIFA"
+    "destacada": "C. ORTAS NET"
    }
   },
   {
@@ -1641,19 +1625,19 @@
    "D": 3
   },
   {
-   "equip": "KINES IBAIZABAL GDKO",
-   "V": 4,
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 5,
    "D": 4
   },
   {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "equip": "KINES IBAIZABAL GDKO",
    "V": 4,
    "D": 4
   },
   {
    "equip": "BASKET ALMEDA",
    "V": 3,
-   "D": 5
+   "D": 6
   },
   {
    "equip": "MANRESA CBF A",
@@ -1666,19 +1650,19 @@
    "D": 5
   },
   {
+   "equip": "DISHELEC 65 VILADECANS",
+   "V": 2,
+   "D": 7
+  },
+  {
    "equip": "GEIEG PACISA",
    "V": 2,
    "D": 6
   },
   {
-   "equip": "DISHELEC 65 VILADECANS",
-   "V": 1,
-   "D": 7
-  },
-  {
    "equip": "TGN BASQUET A",
    "V": 1,
-   "D": 6
+   "D": 7
   }
  ],
  "avis": []
