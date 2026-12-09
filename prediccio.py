@@ -60,9 +60,30 @@ def clutch_counts(g):
         sc[e["team"]] += A.pts_of(act)
     return out
 
+def second_chance(g):
+    """(equip, dorsal, quart, encert) -> fracció de tirs fets <=3 s després d'un rebot ofensiu propi."""
+    teams = g["teams"]
+    name2d = {(g["teams"][p["team"]], p["name"]): ndors(p["dorsal"]) for p in g["players"]}
+    acc = defaultdict(lambda: [0, 0]); miss = None; orb = None  # orb: (equip, quart, rem) de l'últim rebot ofensiu
+    for e in A.parse_pbp(g):
+        if e["team"] not in teams: continue
+        act = e["act"]
+        if act.startswith("TIRO DE 2") or act.startswith("TIRO DE 3"):
+            d = name2d.get((e["team"], e["pl"]))
+            if d is not None:
+                k = (teams.index(e["team"]), d, e["q"], "ANOTADO" in act)
+                acc[k][0] += bool(orb and orb[0] == e["team"] and orb[1] == e["q"] and orb[2] - e["rem"] <= 3); acc[k][1] += 1
+            orb = None
+        if "FALLADO" in act: miss = e["team"]
+        elif "ANOTADO" in act: miss = None
+        if act.startswith("REBOTE"):
+            orb = (e["team"], e["q"], e["rem"]) if miss == e["team"] else None
+            miss = None
+    return {k: a / b for k, (a, b) in acc.items() if b}
+
 def shots_of(g, comp):
     """Tirs del gràfic amb zona (mateix criteri que analitza.shot_zones), rival i moment amb pes."""
-    cc = clutch_counts(g)
+    cc = clutch_counts(g); sc_ = second_chance(g)
     by = defaultdict(list)
     for s in g["shots"]: by[(s["team"], ndors(s["dorsal"]))].append(s)
     rows = []
@@ -80,7 +101,9 @@ def shots_of(g, comp):
         for s in sh:
             base = dict(comp=comp, game=g["id"], jornada=g["jornada"], equip=g["teams"][p["team"]],
                         jugadora=p["name"], rival=g["teams"][1 - p["team"]],
-                        zona=A.zone_of(s["x"], s["y"], s["three"]), y=int(s["made"]))
+                        zona=A.zone_of(s["x"], s["y"], s["three"]), y=int(s["made"]),
+                        dist=math.hypot(s["x"] - 1.575, s["y"] - 7.5), local=int(p["team"] == 0),
+                        segona=sc_.get((p["team"], k[1], s["q"], s["made"]), 0.0))
             q = s["q"]
             mq = "Q%d" % q if q <= 4 else "Prorroga"
             ncl, ntot = cc.get((p["team"], k[1], q, s["made"]), (0, 0))
@@ -106,7 +129,7 @@ class Model:
         def add(key, grp):
             if key not in cols: cols[key] = len(cols); groups.append(grp)
         for r in rows:
-            for key, grp in self._feats(r): add(key, grp)
+            for key, grp, *_ in self._feats(r): add(key, grp)
         self.cols, self.groups = cols, groups
 
     @staticmethod
@@ -120,12 +143,12 @@ class Model:
         return f
 
     def _X(self, rows):
-        I, J = [], []
+        I, J, V = [], [], []
         for i, r in enumerate(rows):
-            for key, _ in self._feats(r):
+            for key, _, *v in self._feats(r):
                 c = self.cols.get(key)
-                if c is not None: I.append(i); J.append(c)
-        return sparse.csr_matrix((np.ones(len(I)), (I, J)), shape=(len(rows), len(self.cols)))
+                if c is not None: I.append(i); J.append(c); V.append(v[0] if v else 1.0)
+        return sparse.csr_matrix((V, (I, J)), shape=(len(rows), len(self.cols)))
 
     def fit(self, rows):
         self._index(rows)
