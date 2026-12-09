@@ -1,0 +1,380 @@
+"""Model de probabilitat d'encert d'un tir.
+
+P(encert | jugadora, zona, rival, moment) amb una regressió logística amb
+penalització per grups (equivalent a un model jeràrquic amb priors normals):
+
+  logit p = base[competició, zona]
+          + moment[m] + moment_triple[m]·(és triple)
+          + jugadora[j] + jugadora_grup[j, grup de zona]
+          + rival[r] + rival_grup[r, grup de zona]
+
+Els efectes de jugadora i rival s'encongeixen cap a 0 (= mitjana de lliga) en
+proporció inversa als tirs que tenen. Moments: Q1, Q2, Q3, Q4, Pròrroga i Clutch
+(últims 5 minuts del Q4 o pròrroga amb marge <= 5 abans del tir, com a analitza.py).
+
+El gràfic de tirs només diu el quart; el clutch es treu del play-by-play. Quan dins
+d'un quart una jugadora té tirs clutch i no clutch amb el mateix resultat, el tir
+del gràfic es reparteix amb pesos entre els dos moments.
+
+Ús:
+  python prediccio.py                 # valida (J1-7 -> J8+), ajusta amb tot i desa el model
+  python prediccio.py --no-validacio  # només ajusta i desa
+"""
+import argparse, json, math, re
+from collections import defaultdict, Counter
+from pathlib import Path
+
+import numpy as np
+from scipy import sparse
+from scipy.optimize import minimize
+
+import analitza as A
+
+COMPS = ["lf", "challenge", "lf2a", "lf2b"]
+ZONES = ["R", "Z", "M_F", "M_AE", "M_AD", "M_BE", "M_BD", "T_F", "T_AE", "T_AD", "T_CE", "T_CD"]
+ZONA_NOM = {"R": "Sota cistella", "Z": "Pintura", "M_F": "Mitja frontal", "M_AE": "Mitja 45° esq.",
+            "M_AD": "Mitja 45° dta.", "M_BE": "Mitja lateral esq.", "M_BD": "Mitja lateral dta.",
+            "T_F": "Triple frontal", "T_AE": "Triple 45° esq.", "T_AD": "Triple 45° dta.",
+            "T_CE": "Triple cantonada esq.", "T_CD": "Triple cantonada dta."}
+GRUPS = ["R", "Z", "M", "T"]
+def grup(z): return z if z in ("R", "Z") else z[0]
+MOMENTS = ["Q1", "Q2", "Q3", "Q4", "Prorroga", "Clutch"]
+
+def ndors(d): return str(int(d)) if str(d).isdigit() else str(d)
+
+# ---------------------------------------------------------------- dades
+def clutch_counts(g):
+    """(equip, dorsal, quart, encert) -> [tirs clutch, tirs totals] segons el play-by-play."""
+    teams = g["teams"]; sc = {t: 0 for t in teams}
+    name2d = {(g["teams"][p["team"]], p["name"]): ndors(p["dorsal"]) for p in g["players"]}
+    out = defaultdict(lambda: [0, 0])
+    for e in A.parse_pbp(g):
+        if e["team"] not in sc: continue
+        act = e["act"]
+        if act.startswith("TIRO DE 2") or act.startswith("TIRO DE 3"):
+            d = name2d.get((e["team"], e["pl"]))
+            if d is not None:
+                cl = A.clutch_qual(e["q"], e["rem"]) and abs(sc[teams[0]] - sc[teams[1]]) <= 5
+                k = (teams.index(e["team"]), d, e["q"], "ANOTADO" in act)
+                out[k][0] += cl; out[k][1] += 1
+        sc[e["team"]] += A.pts_of(act)
+    return out
+
+def shots_of(g, comp):
+    """Tirs del gràfic amb zona (mateix criteri que analitza.shot_zones), rival i moment amb pes."""
+    cc = clutch_counts(g)
+    by = defaultdict(list)
+    for s in g["shots"]: by[(s["team"], ndors(s["dorsal"]))].append(s)
+    rows = []
+    for p in g["players"]:
+        k = (p["team"], ndors(p["dorsal"])); arr = by.get(k, [])
+        if not arr: continue
+        sh = []
+        for s in arr:
+            x, y = A.to_m(s["left"], s["top"])
+            d = math.hypot(x - 1.575, y - 7.5)
+            metric = max(d / 6.75, (abs(y - 7.5) / 6.6) if x <= 3.2 else 0)
+            sh.append(dict(x=x, y=y, made=bool(s["made"]), q=s["q"], m=metric))
+        sh.sort(key=lambda s: -s["m"])
+        for i, s in enumerate(sh): s["three"] = i < p.get("T3I", 0)
+        for s in sh:
+            base = dict(comp=comp, game=g["id"], jornada=g["jornada"], equip=g["teams"][p["team"]],
+                        jugadora=p["name"], rival=g["teams"][1 - p["team"]],
+                        zona=A.zone_of(s["x"], s["y"], s["three"]), y=int(s["made"]))
+            q = s["q"]
+            mq = "Q%d" % q if q <= 4 else "Prorroga"
+            ncl, ntot = cc.get((p["team"], k[1], q, s["made"]), (0, 0))
+            wcl = ncl / ntot if ntot else 0.0
+            if wcl > 0: rows.append(dict(base, moment="Clutch", w=wcl))
+            if wcl < 1: rows.append(dict(base, moment=mq, w=1 - wcl))
+    return rows
+
+def load_all(data_dir, season):
+    rows = []
+    for c in COMPS:
+        for g in A.load(data_dir, season, c):
+            if g.get("shots") and g.get("pbp"): rows += shots_of(g, c)
+    return rows
+
+# ---------------------------------------------------------------- model
+class Model:
+    def __init__(self, lam):
+        self.lam = lam  # dict grup -> penalització (1/variància a priori, escala logit)
+
+    def _index(self, rows):
+        cols = {}; groups = []
+        def add(key, grp):
+            if key not in cols: cols[key] = len(cols); groups.append(grp)
+        for r in rows:
+            for key, grp in self._feats(r): add(key, grp)
+        self.cols, self.groups = cols, groups
+
+    @staticmethod
+    def _feats(r):
+        j = (r["comp"], r["equip"], r["jugadora"]); riv = (r["comp"], r["rival"]); gz = grup(r["zona"])
+        f = [(("base", r["comp"], r["zona"]), "base"),
+             (("mom", r["moment"]), "mom"),
+             (("jug", j), "jug"), (("jugz", j, gz), "jugz"),
+             (("riv", riv), "riv"), (("rivz", riv, gz), "rivz")]
+        if gz == "T": f.append((("momT", r["moment"]), "mom"))
+        return f
+
+    def _X(self, rows):
+        I, J = [], []
+        for i, r in enumerate(rows):
+            for key, _ in self._feats(r):
+                c = self.cols.get(key)
+                if c is not None: I.append(i); J.append(c)
+        return sparse.csr_matrix((np.ones(len(I)), (I, J)), shape=(len(rows), len(self.cols)))
+
+    def fit(self, rows):
+        self._index(rows)
+        X = self._X(rows); y = np.array([r["y"] for r in rows], float); w = np.array([r["w"] for r in rows])
+        L = np.array([self.lam[g] for g in self.groups])
+        def f(b):
+            z = X @ b; p = 1 / (1 + np.exp(-z))
+            ll = np.sum(w * (np.logaddexp(0, z) - y * z)) + 0.5 * np.sum(L * b * b)
+            g = X.T @ (w * (p - y)) + L * b
+            return ll, g
+        res = minimize(f, np.zeros(X.shape[1]), jac=True, method="L-BFGS-B", options=dict(maxiter=2000))
+        self.b = res.x; self._X_train, self._w, self._L = X, w, L
+        return self
+
+    def predict_logit(self, rows):
+        return self._X(rows) @ self.b
+
+    def predict(self, rows):
+        return 1 / (1 + np.exp(-self.predict_logit(rows)))
+
+    def covariance(self):
+        """Aproximació de Laplace: inversa de l'hessiana a l'òptim."""
+        X = self._X_train; p = 1 / (1 + np.exp(-(X @ self.b)))
+        H = (X.T @ sparse.diags(self._w * p * (1 - p)) @ X).toarray() + np.diag(self._L)
+        return np.linalg.inv(H)
+
+# ---------------------------------------------------------------- mètriques
+def metrics(y, p, w):
+    p = np.clip(p, 1e-4, 1 - 1e-4)
+    ll = -np.sum(w * (y * np.log(p) + (1 - y) * np.log(1 - p))) / w.sum()
+    br = np.sum(w * (p - y) ** 2) / w.sum()
+    return ll, br
+
+def baseline_lliga(train, test):
+    acc = defaultdict(lambda: [0.0, 0.0])
+    for r in train: acc[(r["comp"], r["zona"])][0] += r["w"] * r["y"]; acc[(r["comp"], r["zona"])][1] += r["w"]
+    return np.array([acc[(r["comp"], r["zona"])][0] / acc[(r["comp"], r["zona"])][1] for r in test])
+
+def baseline_jugadora(train, test, nmin=10):
+    lg = baseline_lliga(train, test)
+    acc = defaultdict(lambda: [0.0, 0.0])
+    for r in train:
+        k = (r["comp"], r["equip"], r["jugadora"], r["zona"]); acc[k][0] += r["w"] * r["y"]; acc[k][1] += r["w"]
+    out = []
+    for r, b in zip(test, lg):
+        a = acc.get((r["comp"], r["equip"], r["jugadora"], r["zona"]))
+        out.append(a[0] / a[1] if a and a[1] >= nmin else b)
+    return np.array(out)
+
+def yw(rows): return np.array([r["y"] for r in rows], float), np.array([r["w"] for r in rows])
+
+# ---------------------------------------------------------------- validació
+GRID = dict(jug=[10, 30, 100], jugz=[10, 30, 100], riv=[30, 100, 300], rivz=[30, 100, 300], mom=[10, 100])
+
+def tune(train, val):
+    """Cerca per coordenades sobre la graella (validació temporal)."""
+    lam = dict(base=0.01, jug=30, jugz=30, riv=100, rivz=100, mom=10)
+    yv, wv = yw(val); best = metrics(yv, Model(lam).fit(train).predict(val), wv)[0]
+    for _ in range(2):
+        for g, vals in GRID.items():
+            for v in vals:
+                if v == lam[g]: continue
+                l2 = dict(lam, **{g: v})
+                s = metrics(yv, Model(l2).fit(train).predict(val), wv)[0]
+                if s < best - 1e-6: best, lam = s, l2
+    return lam, best
+
+def validate(rows, cut=7, inner=5):
+    train = [r for r in rows if r["jornada"] <= cut]; test = [r for r in rows if r["jornada"] > cut]
+    lam, _ = tune([r for r in train if r["jornada"] <= inner], [r for r in train if inner < r["jornada"] <= cut])
+    m = Model(lam).fit(train)
+    y, w = yw(test)
+    pm = m.predict(test); p0 = baseline_lliga(train, test); p1 = baseline_jugadora(train, test)
+    rate = np.sum(w * y) / w.sum()
+    res = dict(n_train=float(sum(r["w"] for r in train)), n_test=float(w.sum()), lam=lam,
+               constant=metrics(y, np.full(len(y), rate), w),
+               lliga_zona=metrics(y, p0, w), jugadora_crua=metrics(y, p1, w), model=metrics(y, pm, w))
+    # calibratge per desils de probabilitat del model
+    order = np.argsort(pm); cal = []
+    for chunk in np.array_split(order, 10):
+        cal.append((float(np.sum(w[chunk] * pm[chunk]) / w[chunk].sum()),
+                    float(np.sum(w[chunk] * y[chunk]) / w[chunk].sum()), float(w[chunk].sum())))
+    res["calibratge"] = cal
+    # interval de la millora respecte del % de lliga per zona (bootstrap per partits)
+    pc = lambda p: np.clip(p, 1e-4, 1 - 1e-4)
+    loss = lambda p: -(y * np.log(pc(p)) + (1 - y) * np.log(1 - pc(p))) * w
+    d = loss(p0) - loss(pm); games = np.array([r["game"] for r in test]); ug = np.unique(games)
+    idx = {g: np.where(games == g)[0] for g in ug}; rng = np.random.default_rng(1); bs = []
+    for _ in range(2000):
+        ii = np.concatenate([idx[g] for g in rng.choice(ug, len(ug))]); bs.append(d[ii].sum() / w[ii].sum())
+    res["bootstrap"] = dict(millora=float(d.sum() / w.sum()), ic95=[float(x) for x in np.percentile(bs, [2.5, 97.5])],
+                            p_millora=float(np.mean(np.array(bs) > 0)))
+    # què aporta cada factor (traient-lo del model)
+    off = 1e6
+    res["ablacions"] = {nom: float(loss(Model(dict(lam, **kw)).fit(train).predict(test)).sum() / w.sum())
+                        for nom, kw in [("sense rival", dict(riv=off, rivz=off)), ("sense moment", dict(mom=off)),
+                                        ("sense jugadora", dict(jug=off, jugz=off)),
+                                        ("només jugadora", dict(riv=off, rivz=off, mom=off))]}
+    # per competició
+    res["per_comp"] = {}
+    for c in COMPS:
+        ix = np.array([r["comp"] == c for r in test])
+        if ix.any():
+            res["per_comp"][c] = dict(lliga_zona=metrics(y[ix], p0[ix], w[ix])[0],
+                                      jugadora_crua=metrics(y[ix], p1[ix], w[ix])[0],
+                                      model=metrics(y[ix], pm[ix], w[ix])[0], n=float(w[ix].sum()))
+    # tirs de jugadores amb molt volum (on el model hauria de diferenciar més)
+    vol = Counter((r["comp"], r["equip"], r["jugadora"]) for r in train)
+    ix = np.array([vol[(r["comp"], r["equip"], r["jugadora"])] >= 60 for r in test])
+    res["volum_alt"] = dict(n=float(w[ix].sum()), lliga_zona=metrics(y[ix], p0[ix], w[ix])[0],
+                            jugadora_crua=metrics(y[ix], p1[ix], w[ix])[0], model=metrics(y[ix], pm[ix], w[ix])[0])
+    return res
+
+# ---------------------------------------------------------------- export
+def export(m, rows, season, path):
+    cov = m.covariance()
+    inv = {v: k for k, v in m.cols.items()}
+    coef = lambda key: float(m.b[m.cols[key]]) if key in m.cols else 0.0
+    sd = np.sqrt(np.diag(cov))
+    def block(keys):
+        ix = [m.cols[k] for k in keys if k in m.cols]
+        return dict(keys=[list(map(str, inv[i][1:])) for i in ix], cov=cov[np.ix_(ix, ix)].round(6).tolist())
+    n_pz = defaultdict(float); n_p = defaultdict(float); n_rz = defaultdict(float); n_mom = defaultdict(float)
+    for r in rows:
+        n_pz[(r["comp"], r["equip"], r["jugadora"], r["zona"])] += r["w"]
+        n_p[(r["comp"], r["equip"], r["jugadora"])] += r["w"]
+        n_rz[(r["comp"], r["rival"], grup(r["zona"]))] += r["w"]
+        n_mom[(r["comp"], r["moment"])] += r["w"]
+    out = dict(season=season, lam=m.lam, zones=ZONA_NOM, moments=MOMENTS, comps={})
+    out["moment"] = {mo: dict(b=coef(("mom", mo)), bT=coef(("momT", mo)),
+                              sd=float(sd[m.cols[("mom", mo)]]) if ("mom", mo) in m.cols else None) for mo in MOMENTS}
+    for c in COMPS:
+        players = {}
+        for (cc, eq, jn), n in n_p.items():
+            if cc != c: continue
+            j = (c, eq, jn)
+            keys = [("jug", j)] + [("jugz", j, gz) for gz in GRUPS]
+            players[f"{eq}|{jn}"] = dict(equip=eq, jugadora=jn, tirs=round(n),
+                                        b=coef(("jug", j)), bz={gz: coef(("jugz", j, gz)) for gz in GRUPS},
+                                        cov=block(keys)["cov"], keys=["*"] + GRUPS,
+                                        tirs_zona={z: round(n_pz.get((c, eq, jn, z), 0)) for z in ZONES})
+        rivals = {}
+        for t in sorted({r["rival"] for r in rows if r["comp"] == c}):
+            riv = (c, t); keys = [("riv", riv)] + [("rivz", riv, gz) for gz in GRUPS]
+            rivals[t] = dict(b=coef(("riv", riv)), bz={gz: coef(("rivz", riv, gz)) for gz in GRUPS},
+                             cov=block(keys)["cov"], tirs_contra={gz: round(n_rz.get((c, t, gz), 0)) for gz in GRUPS})
+        base = {z: dict(b=coef(("base", c, z)), sd=float(sd[m.cols[("base", c, z)]]) if ("base", c, z) in m.cols else None)
+                for z in ZONES}
+        out["comps"][c] = dict(base=base, jugadores=players, rivals=rivals)
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    Path(path).write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    return out
+
+def predict_from_json(M, comp, equip, jugadora, rival, zona, moment):
+    """Predicció amb interval del 80% a partir del model desat (sense covariàncies entre blocs)."""
+    C = M["comps"][comp]; gz = grup(zona); three = zona.startswith("T")
+    P = C["jugadores"][f"{equip}|{jugadora}"]; R = C["rivals"][rival]; mo = M["moment"][moment]
+    z = C["base"][zona]["b"] + mo["b"] + (mo["bT"] if three else 0) + P["b"] + P["bz"][gz] + R["b"] + R["bz"][gz]
+    gi = 1 + GRUPS.index(gz)
+    def v(cov): return cov[0][0] + cov[gi][gi] + 2 * cov[0][gi]
+    var = (C["base"][zona]["sd"] or 0) ** 2 + (mo["sd"] or 0) ** 2 + v(P["cov"]) + v(R["cov"])
+    s = math.sqrt(var); sig = lambda t: 1 / (1 + math.exp(-t))
+    return dict(p=sig(z), baix=sig(z - 1.2816 * s), alt=sig(z + 1.2816 * s),
+                tirs_jugadora_zona=P["tirs_zona"][zona], tirs_jugadora=P["tirs"])
+
+# ---------------------------------------------------------------- informe
+def pct(x): return f"{100 * x:.1f}%"
+
+def report(rows, val, M, m_full, path):
+    L = []
+    L.append("# Model de probabilitat d'encert · temporada %s\n" % M["season"])
+    tot = sum(r["w"] for r in rows); cl = sum(r["w"] for r in rows if r["moment"] == "Clutch")
+    L.append(f"Tirs de camp al model: **{round(tot)}** (de {len({r['game'] for r in rows})} partits). "
+             f"Tirs clutch: **{round(cl)}**.\n")
+    if val:
+        L.append("## Validació temporal: entrenat amb J1–7, avaluat amb J8 i posteriors\n")
+        L.append(f"Tirs d'entrenament: {round(val['n_train'])} · tirs d'avaluació: {round(val['n_test'])}\n")
+        L.append("Log-loss: més baix és millor. Brier: error quadràtic mitjà de la probabilitat.\n")
+        L.append("| Predictor | Log-loss | Brier | Millora log-loss vs % lliga per zona |")
+        L.append("|---|---|---|---|")
+        ref = val["lliga_zona"][0]
+        for k, nom in [("constant", "% global de tirs (sense res)"), ("lliga_zona", "% de la lliga per zona"),
+                       ("jugadora_crua", "% de la jugadora per zona (≥10 tirs; si no, lliga)"), ("model", "**Model**")]:
+            ll, br = val[k]
+            L.append(f"| {nom} | {ll:.4f} | {br:.4f} | {100 * (ref - ll) / ref:+.2f}% |")
+        L.append("")
+        b = val["bootstrap"]
+        L.append(f"Millora del model sobre el % de lliga per zona: {b['millora']:.4f} de log-loss per tir "
+                 f"(IC95% per bootstrap de partits: {b['ic95'][0]:.4f} a {b['ic95'][1]:.4f}; "
+                 f"P(millora > 0) = {b['p_millora']:.3f}).\n")
+        L.append("Què aporta cada factor (log-loss traient-lo; si puja, el factor ajuda):\n")
+        L.append(f"- Model complet: {val['model'][0]:.4f}")
+        for k, v_ in val["ablacions"].items(): L.append(f"- {k.capitalize()}: {v_:.4f}")
+        L.append("")
+        v = val["volum_alt"]
+        L.append(f"Només jugadores amb ≥60 tirs a l'entrenament ({round(v['n'])} tirs d'avaluació): "
+                 f"lliga {v['lliga_zona']:.4f} · jugadora crua {v['jugadora_crua']:.4f} · model {v['model']:.4f}\n")
+        L.append("Per competició (log-loss):\n")
+        L.append("| Competició | Tirs | Lliga per zona | Jugadora crua | Model |"); L.append("|---|---|---|---|---|")
+        for c, d in val["per_comp"].items():
+            L.append(f"| {c} | {round(d['n'])} | {d['lliga_zona']:.4f} | {d['jugadora_crua']:.4f} | {d['model']:.4f} |")
+        L.append("\nCalibratge (desils de probabilitat predita):\n")
+        L.append("| Predit | Real | Tirs |"); L.append("|---|---|---|")
+        for p_, r_, n_ in val["calibratge"]: L.append(f"| {pct(p_)} | {pct(r_)} | {round(n_)} |")
+        L.append(f"\nPenalitzacions triades (validació J1–5 → J6–7): `{val['lam']}`\n")
+    # efectes del moment
+    L.append("## Efecte del moment del partit (model amb totes les jornades)\n")
+    L.append("Canvi en punts percentuals sobre un tir que de base entra el 50% (2) o el 33% (triple). Interval ±1,28 sd (80%).\n")
+    L.append("| Moment | Tirs | Tir de 2 (base 50%) | Triple (base 33%) |"); L.append("|---|---|---|---|")
+    sig = lambda t: 1 / (1 + math.exp(-t)); lg = lambda p: math.log(p / (1 - p))
+    nm = Counter()
+    for r in rows: nm[r["moment"]] += r["w"]
+    for mo in MOMENTS:
+        e = M["moment"][mo]; sd = e["sd"] or 0
+        d2 = 100 * (sig(lg(.5) + e["b"]) - .5); d3 = 100 * (sig(lg(1 / 3) + e["b"] + e["bT"]) - 1 / 3)
+        lo2 = 100 * (sig(lg(.5) + e["b"] - 1.28 * sd) - .5); hi2 = 100 * (sig(lg(.5) + e["b"] + 1.28 * sd) - .5)
+        L.append(f"| {mo} | {round(nm[mo])} | {d2:+.1f} pp ({lo2:+.1f} a {hi2:+.1f}) | {d3:+.1f} pp |")
+    L.append("\nEls efectes de moment estan centrats: s'interpreten els uns respecte dels altres.\n")
+    # dispersió de jugadores i rivals
+    L.append("## Quant diferencia cada factor\n")
+    L.append("Rang (percentil 10–90) de l'efecte estimat, en pp sobre un tir del 50%:\n")
+    def spread(vals):
+        a = np.array(vals); lo, hi = np.percentile(a, [10, 90])
+        return f"{100 * (sig(lo) - .5):+.1f} a {100 * (sig(hi) - .5):+.1f} pp"
+    for c in COMPS:
+        C = M["comps"][c]
+        pj = [P["b"] + P["bz"][g] for P in C["jugadores"].values() if P["tirs"] >= 40 for g in GRUPS]
+        rv = [R["b"] + R["bz"][g] for R in C["rivals"].values() for g in GRUPS]
+        L.append(f"- **{c}** · jugadora×grup de zona (≥40 tirs): {spread(pj)} · rival×grup de zona: {spread(rv)}")
+    L.append("")
+    Path(path).write_text("\n".join(L), encoding="utf-8")
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--season", type=int, default=2026)
+    ap.add_argument("--data", default="data")
+    ap.add_argument("--out", default="prediccio")
+    ap.add_argument("--no-validacio", action="store_true")
+    a = ap.parse_args()
+    rows = load_all(a.data, a.season)
+    print(f"tirs: {round(sum(r['w'] for r in rows))} · files (amb repartiment clutch): {len(rows)}")
+    val = None
+    if not a.no_validacio:
+        val = validate(rows)
+        for k in ("constant", "lliga_zona", "jugadora_crua", "model"): print(f"  {k:14s} logloss {val[k][0]:.4f} brier {val[k][1]:.4f}")
+        lam = val["lam"]
+    else:
+        lam = dict(base=0.01, jug=30, jugz=30, riv=100, rivz=100, mom=10)
+    m = Model(lam).fit(rows)
+    M = export(m, rows, a.season, Path(a.out) / f"model_{a.season}.json")
+    report(rows, val, M, m, Path(a.out) / "informe.md")
+    print(f"model desat a {a.out}/model_{a.season}.json · informe a {a.out}/informe.md")
