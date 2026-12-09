@@ -357,7 +357,12 @@ def extract_game(page, gid, tries=3):
             mdate = re.search(r"(\d{1,2})[-/](\d{1,2})[-/](\d{4})", fecha_raw)
             mtime = re.search(r"(\d{1,2}:\d{2})", fecha_raw)
             date_txt = f"{int(mdate.group(1)):02d}/{int(mdate.group(2)):02d}/{mdate.group(3)}" if mdate else ""
-            game = {"id": gid, "teams": teams, "teams_raw": box["teams"],
+            try:   # escuts dels dos equips (local, visitant), per al joc i la web
+                logos = page.evaluate("""()=>['equipoLocalLogo','equipoVisitanteLogo'].map(k=>{
+                  const i=document.querySelector('img[id$="'+k+'"]'); return i?i.src:null;})""")
+            except Exception:
+                logos = [None, None]
+            game = {"id": gid, "teams": teams, "teams_raw": box["teams"], "logos": logos,
                     "date": date_txt, "time": mtime.group(1) if mtime else "", "date_raw": fecha_raw,
                     "quarters": box["quarters"], "score": box_pts, "players": players,
                     "pbp": raw, "shots": shots,

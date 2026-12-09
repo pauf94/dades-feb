@@ -152,6 +152,22 @@ def shots_of(g, comp, PST=None):
             if wcl < 1: rows.append(dict(base, moment=mq, w=1 - wcl))
     return rows
 
+def escuts(data_dir, season):
+    """comp -> equip -> URL de l'escut a imagenes.feb.es. Surt del camp `logos` de cada partit i,
+    per als partits baixats abans que existís, de les pàgines desades a proves/diag."""
+    diag = {}
+    for f in Path("proves/diag").glob("*.html"):
+        h = f.read_text(encoding="utf-8", errors="ignore")
+        ids = [re.search(r'%s" src="[^"]*?i=(\d+)' % k, h) for k in ("equipoLocalLogo", "equipoVisitanteLogo")]
+        diag[f.stem] = [f"https://imagenes.feb.es/Imagen.aspx?i={m.group(1)}&ti=1" if m else None for m in ids]
+    out = defaultdict(dict)
+    for c in COMPS:
+        for g in A.load(data_dir, season, c):
+            logos = g.get("logos") or diag.get(str(g["id"])) or [None, None]
+            for t, u in zip(g["teams"], logos):
+                if u: out[c][t] = u.replace("&amp;", "&")
+    return out
+
 # perfil de cada jugadora per jornada: (comp, equip, nom, jornada) -> tirs lliures, anotats i assistits
 PSTATS = defaultdict(lambda: defaultdict(float))
 
@@ -285,7 +301,7 @@ NOM_EXT = dict(dist="distància exacta", seg="segona oportunitat", tl="% de tirs
                poss="temps de possessió", rob="contraatac després de robatori")
 # penalitzacions per defecte: jugadora, jugadora×grup i jugadora×zona poc encongides (mateixa precisió,
 # però els mapes de cada jugadora es diferencien més); rival i moment molt encongits
-LAM0 = dict(base=0.01, jug=30, jugz=30, jzz=30, riv=300, rivz=300, mom=100)
+LAM0 = dict(base=0.01, jug=30, jugz=30, jzz=30, riv=300, rivz=300, mom=100, x=5)  # x: context de jugada, moderat (mateixa precisió que x=1)
 GRID = dict(jzz=[30, 100],jug=[10, 30, 100], jugz=[10, 30, 100], riv=[30, 100, 300], rivz=[30, 100, 300], mom=[10, 100])
 
 def tune(train, val):
@@ -534,7 +550,7 @@ if __name__ == "__main__":
             if isinstance(o, dict): return {k: rnd(v) for k, v in o.items()}
             if isinstance(o, list): return [rnd(v) for v in o]
             return o
-        W = rnd(dict(M, generat=__import__("datetime").date.today().isoformat(),
+        W = rnd(dict(M, escuts=escuts(a.data, a.season), generat=__import__("datetime").date.today().isoformat(),
                      jornades={c: max(r["jornada"] for r in rows if r["comp"] == c) for c in COMPS},
                      validacio=dict(model=val["model"][0], lliga=val["lliga_zona"][0]) if val else None))
         tirs = defaultdict(lambda: defaultdict(list)); seen = set()
