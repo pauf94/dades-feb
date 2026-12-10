@@ -60,7 +60,7 @@
   2524520
  ],
  "ids_method": 3,
- "generated": "2026-12-09T18:39:07.538862+00:00",
+ "generated": "2026-12-10T20:39:24.645505+00:00",
  "games": [
   {
    "id": 2524519,
@@ -176,12 +176,9 @@
     68,
     57
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524528,
@@ -193,14 +190,9 @@
     74,
     53
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": false,
-   "shot_mismatch": [
-    "L. TOURE 10/11"
-   ],
-   "shot_orphans": []
+   "shots_ok": false
   },
   {
    "id": 2524529,
@@ -212,12 +204,9 @@
     59,
     62
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524530,
@@ -229,12 +218,9 @@
     62,
     60
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524531,
@@ -246,12 +232,9 @@
     75,
     81
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524532,
@@ -263,12 +246,9 @@
     60,
     74
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524533,
@@ -280,12 +260,9 @@
     67,
     62
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": false,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524534,
@@ -297,12 +274,9 @@
     56,
     58
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   }
  ],
  "pendents": [

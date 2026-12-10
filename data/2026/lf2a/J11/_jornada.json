@@ -1,0 +1,181 @@
+{
+ "comp": "lf2a",
+ "season": 2026,
+ "fase": "Liga Regular \"A\"",
+ "jornada": 11,
+ "jornada_text": "Jornada 11(12/12/2026)",
+ "dates": {
+  "1": "2026-10-03",
+  "2": "2026-10-10",
+  "3": "2026-10-17",
+  "4": "2026-10-24",
+  "5": "2026-10-31",
+  "6": "2026-11-07",
+  "7": "2026-11-14",
+  "8": "2026-11-21",
+  "9": "2026-11-28",
+  "10": "2026-12-05",
+  "11": "2026-12-12",
+  "12": "2026-12-19",
+  "13": "2027-01-09",
+  "14": "2027-01-16",
+  "15": "2027-01-23",
+  "16": "2027-01-30",
+  "17": "2027-02-06",
+  "18": "2027-02-13",
+  "19": "2027-02-20",
+  "20": "2027-02-27",
+  "21": "2027-03-06",
+  "22": "2027-03-13",
+  "23": "2027-03-20",
+  "24": "2027-04-03",
+  "25": "2027-04-10",
+  "26": "2027-04-17"
+ },
+ "altres_jornades": [
+  2524774,
+  2524775,
+  2524776,
+  2524777,
+  2524778,
+  2524779,
+  2524780
+ ],
+ "data": "12/12/2026",
+ "ids": [
+  2524767,
+  2524768,
+  2524769,
+  2524770,
+  2524771,
+  2524772,
+  2524773
+ ],
+ "desplacats": [],
+ "ids_method": 3,
+ "generated": "2026-12-10T20:40:58.609568+00:00",
+ "games": [
+  {
+   "id": 2524767,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "13/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "CB ISLA BONITA SANO SANO CATERING - MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO *-* 13/12/2026 14:00"
+  },
+  {
+   "id": 2524768,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "12/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "CB POZUELO - C.B. LAS ROZAS *-* 12/12/2026 18:30"
+  },
+  {
+   "id": 2524769,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "12/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "ACEITES ABRIL ADBA SANFER - MARISCOS ANTÓN CORTEGADA *-* 12/12/2026 20:00"
+  },
+  {
+   "id": 2524770,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "12/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "SPAR GRAN CANARIA - SIROKO GIJON BASKETBALL *-* 12/12/2026 20:00"
+  },
+  {
+   "id": 2524771,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "12/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES - SERNOVA RENOVABLES REAL CANOE *-* 12/12/2026 18:30"
+  },
+  {
+   "id": 2524772,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "12/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "CESUR DISTRITO OLIMPICO - GRUPO INTERBUS ALCOBENDAS *-* 12/12/2026 18:45"
+  },
+  {
+   "id": 2524773,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "13/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "HIERROS DÍAZ EXTREMADURA MIRALVALLE - EL COCHINILLO SEGOVIANO SL *-* 13/12/2026 12:30"
+  }
+ ],
+ "pendents": [
+  {
+   "id": 2524767,
+   "date": "13/12/2026",
+   "fila": "CB ISLA BONITA SANO SANO CATERING - MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO *-* 13/12/2026 14:00"
+  },
+  {
+   "id": 2524768,
+   "date": "12/12/2026",
+   "fila": "CB POZUELO - C.B. LAS ROZAS *-* 12/12/2026 18:30"
+  },
+  {
+   "id": 2524769,
+   "date": "12/12/2026",
+   "fila": "ACEITES ABRIL ADBA SANFER - MARISCOS ANTÓN CORTEGADA *-* 12/12/2026 20:00"
+  },
+  {
+   "id": 2524770,
+   "date": "12/12/2026",
+   "fila": "SPAR GRAN CANARIA - SIROKO GIJON BASKETBALL *-* 12/12/2026 20:00"
+  },
+  {
+   "id": 2524771,
+   "date": "12/12/2026",
+   "fila": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES - SERNOVA RENOVABLES REAL CANOE *-* 12/12/2026 18:30"
+  },
+  {
+   "id": 2524772,
+   "date": "12/12/2026",
+   "fila": "CESUR DISTRITO OLIMPICO - GRUPO INTERBUS ALCOBENDAS *-* 12/12/2026 18:45"
+  },
+  {
+   "id": 2524773,
+   "date": "13/12/2026",
+   "fila": "HIERROS DÍAZ EXTREMADURA MIRALVALLE - EL COCHINILLO SEGOVIANO SL *-* 13/12/2026 12:30"
+  }
+ ],
+ "completa": false
+}

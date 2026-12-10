@@ -59,98 +59,145 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-12-09T18:39:03.728650+00:00",
+ "generated": "2026-12-10T20:37:43.565924+00:00",
  "games": [
   {
    "id": 2522855,
-   "error": "sense_acta",
+   "teams": [
+    "KUTXABANK ARASKI",
+    "INVERSUS GERNIKA BIZKAIA"
+   ],
+   "score": [
+    83,
+    65
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "KUTXABANK ARASKI - INVERSUS GERNIKA BIZKAIA *-* 09/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522856,
-   "error": "sense_acta",
+   "teams": [
+    "AZULMARINO MALLORCA PALMA",
+    "CASADEMONT ZARAGOZA"
+   ],
+   "score": [
+    97,
+    91
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "AZULMARINO MALLORCA PALMA - CASADEMONT ZARAGOZA *-* 09/12/2026 19:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522857,
-   "error": "sense_acta",
+   "teams": [
+    "SPAR GIRONA",
+    "MEINS AVENIDA"
+   ],
+   "score": [
+    95,
+    75
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "SPAR GIRONA - MEINS AVENIDA *-* 09/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522858,
-   "error": "sense_acta",
+   "teams": [
+    "CADI LA SEU",
+    "BAXI FERROL"
+   ],
+   "score": [
+    78,
+    65
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "CADI LA SEU - BAXI FERROL *-* 09/12/2026 21:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522859,
-   "error": "sense_acta",
+   "teams": [
+    "DURÁN MAQUINARIA ENSINO",
+    "INNOVA-TSN LEGANÉS"
+   ],
+   "score": [
+    64,
+    67
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "DURÁN MAQUINARIA ENSINO - INNOVA-TSN LEGANÉS *-* 09/12/2026 21:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522860,
-   "error": "sense_acta",
+   "teams": [
+    "MOVISTAR ESTUDIANTES",
+    "CELTA FEMXA ZORKA"
+   ],
+   "score": [
+    81,
+    66
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "MOVISTAR ESTUDIANTES - CELTA FEMXA ZORKA *-* 09/12/2026 21:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522861,
-   "error": "sense_acta",
+   "teams": [
+    "HOZONO GLOBAL JAIRIS",
+    "IMPULSO 360 ESTEPONA"
+   ],
+   "score": [
+    83,
+    62
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "HOZONO GLOBAL JAIRIS - IMPULSO 360 ESTEPONA *-* 09/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522862,
-   "error": "sense_acta",
+   "teams": [
+    "VALENCIA B.C.",
+    "MIRAI EUSKOTREN"
+   ],
+   "score": [
+    79,
+    63
+   ],
+   "error": null,
    "date": "09/12/2026",
-   "fila": "VALENCIA B.C. - MIRAI EUSKOTREN *-* 09/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   }
  ],
- "pendents": [
-  {
-   "id": 2522855,
-   "date": "09/12/2026",
-   "fila": "KUTXABANK ARASKI - INVERSUS GERNIKA BIZKAIA *-* 09/12/2026 19:00"
-  },
-  {
-   "id": 2522856,
-   "date": "09/12/2026",
-   "fila": "AZULMARINO MALLORCA PALMA - CASADEMONT ZARAGOZA *-* 09/12/2026 19:30"
-  },
-  {
-   "id": 2522857,
-   "date": "09/12/2026",
-   "fila": "SPAR GIRONA - MEINS AVENIDA *-* 09/12/2026 19:00"
-  },
-  {
-   "id": 2522858,
-   "date": "09/12/2026",
-   "fila": "CADI LA SEU - BAXI FERROL *-* 09/12/2026 21:00"
-  },
-  {
-   "id": 2522859,
-   "date": "09/12/2026",
-   "fila": "DURÁN MAQUINARIA ENSINO - INNOVA-TSN LEGANÉS *-* 09/12/2026 21:00"
-  },
-  {
-   "id": 2522860,
-   "date": "09/12/2026",
-   "fila": "MOVISTAR ESTUDIANTES - CELTA FEMXA ZORKA *-* 09/12/2026 21:00"
-  },
-  {
-   "id": 2522861,
-   "date": "09/12/2026",
-   "fila": "HOZONO GLOBAL JAIRIS - IMPULSO 360 ESTEPONA *-* 09/12/2026 20:00"
-  },
-  {
-   "id": 2522862,
-   "date": "09/12/2026",
-   "fila": "VALENCIA B.C. - MIRAI EUSKOTREN *-* 09/12/2026 19:00"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }

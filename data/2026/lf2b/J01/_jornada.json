@@ -59,7 +59,7 @@
   2524884
  ],
  "ids_method": 3,
- "generated": "2026-12-09T18:41:30.802790+00:00",
+ "generated": "2026-12-10T20:42:20.439965+00:00",
  "games": [
   {
    "id": 2524879,
@@ -89,12 +89,9 @@
     56,
     55
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524883,
@@ -120,14 +117,9 @@
     62,
     82
    ],
-   "error": null,
    "date": "08/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [
-    "N. FERNANDEZ AZNAR 12/2"
-   ],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2524885,
