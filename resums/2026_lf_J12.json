@@ -1,0 +1,2030 @@
+{
+ "jornada": 12,
+ "partits": [
+  {
+   "id": 2522863,
+   "equips": [
+    "KUTXABANK ARASKI",
+    "VALENCIA B.C."
+   ],
+   "marcador": [
+    58,
+    98
+   ],
+   "data": "13/12/2026",
+   "parcials": [
+    "14/23",
+    "21/26",
+    "11/30",
+    "12/19"
+   ],
+   "metriques": [
+    {
+     "PF": 58,
+     "PR": 98,
+     "poss": 70.28,
+     "ritme": 71.48,
+     "OER": 0.8253,
+     "DER": 1.3484,
+     "eFG": 0.3889,
+     "eFG_riv": 0.5486,
+     "pRO": 0.3421,
+     "pRD": 0.3529,
+     "pBP": 0.2134,
+     "pBP_riv": 0.1789,
+     "FTr": 0.1905,
+     "t3r": 0.4762,
+     "pT2": 0.3333,
+     "pT3": 0.3,
+     "pTL": 0.75,
+     "pAS": 0.65,
+     "RO": 13,
+     "BP": 15,
+     "BR": 4,
+     "AS": 13,
+     "net": -0.5231
+    },
+    {
+     "PF": 98,
+     "PR": 58,
+     "poss": 72.68,
+     "ritme": 71.48,
+     "OER": 1.3484,
+     "DER": 0.8253,
+     "eFG": 0.5486,
+     "eFG_riv": 0.3889,
+     "pRO": 0.6471,
+     "pRD": 0.6579,
+     "pBP": 0.1789,
+     "pBP_riv": 0.2134,
+     "FTr": 0.3056,
+     "t3r": 0.3889,
+     "pT2": 0.4545,
+     "pT3": 0.4643,
+     "pTL": 0.8636,
+     "pAS": 0.6667,
+     "RO": 22,
+     "BP": 13,
+     "BR": 12,
+     "AS": 22,
+     "net": 0.5231
+    }
+   ]
+  },
+  {
+   "id": 2522864,
+   "equips": [
+    "BAXI FERROL",
+    "DURÁN MAQUINARIA ENSINO"
+   ],
+   "marcador": [
+    72,
+    59
+   ],
+   "data": "13/12/2026",
+   "parcials": [
+    "22/16",
+    "25/9",
+    "9/17",
+    "16/17"
+   ],
+   "metriques": [
+    {
+     "PF": 72,
+     "PR": 59,
+     "poss": 70.72,
+     "ritme": 71.44,
+     "OER": 1.0181,
+     "DER": 0.8176,
+     "eFG": 0.5424,
+     "eFG_riv": 0.375,
+     "pRO": 0.3667,
+     "pRD": 0.6579,
+     "pBP": 0.2404,
+     "pBP_riv": 0.2079,
+     "FTr": 0.2203,
+     "t3r": 0.4407,
+     "pT2": 0.6061,
+     "pT3": 0.3077,
+     "pTL": 0.6154,
+     "pAS": 0.5,
+     "RO": 11,
+     "BP": 17,
+     "BR": 11,
+     "AS": 14,
+     "net": 0.2005
+    },
+    {
+     "PF": 59,
+     "PR": 72,
+     "poss": 72.16,
+     "ritme": 71.44,
+     "OER": 0.8176,
+     "DER": 1.0181,
+     "eFG": 0.375,
+     "eFG_riv": 0.5424,
+     "pRO": 0.3421,
+     "pRD": 0.6333,
+     "pBP": 0.2079,
+     "pBP_riv": 0.2404,
+     "FTr": 0.2188,
+     "t3r": 0.4219,
+     "pT2": 0.4865,
+     "pT3": 0.1481,
+     "pTL": 0.7857,
+     "pAS": 0.3636,
+     "RO": 13,
+     "BP": 15,
+     "BR": 11,
+     "AS": 8,
+     "net": -0.2005
+    }
+   ]
+  },
+  {
+   "id": 2522865,
+   "equips": [
+    "MIRAI EUSKOTREN",
+    "HOZONO GLOBAL JAIRIS"
+   ],
+   "marcador": [
+    62,
+    71
+   ],
+   "data": "13/12/2026",
+   "parcials": [
+    "16/16",
+    "9/20",
+    "19/20",
+    "18/15"
+   ],
+   "metriques": [
+    {
+     "PF": 62,
+     "PR": 71,
+     "poss": 71.48,
+     "ritme": 71.8,
+     "OER": 0.8674,
+     "DER": 0.9845,
+     "eFG": 0.381,
+     "eFG_riv": 0.4224,
+     "pRO": 0.4571,
+     "pRD": 0.75,
+     "pBP": 0.2378,
+     "pBP_riv": 0.1664,
+     "FTr": 0.2698,
+     "t3r": 0.2222,
+     "pT2": 0.4286,
+     "pT3": 0.1429,
+     "pTL": 0.8235,
+     "pAS": 0.6087,
+     "RO": 16,
+     "BP": 17,
+     "BR": 7,
+     "AS": 14,
+     "net": -0.1171
+    },
+    {
+     "PF": 71,
+     "PR": 62,
+     "poss": 72.12,
+     "ritme": 71.8,
+     "OER": 0.9845,
+     "DER": 0.8674,
+     "eFG": 0.4224,
+     "eFG_riv": 0.381,
+     "pRO": 0.25,
+     "pRD": 0.5429,
+     "pBP": 0.1664,
+     "pBP_riv": 0.2378,
+     "FTr": 0.3966,
+     "t3r": 0.2759,
+     "pT2": 0.4762,
+     "pT3": 0.1875,
+     "pTL": 0.9565,
+     "pAS": 0.5652,
+     "RO": 8,
+     "BP": 12,
+     "BR": 10,
+     "AS": 13,
+     "net": 0.1171
+    }
+   ]
+  },
+  {
+   "id": 2522866,
+   "equips": [
+    "CADI LA SEU",
+    "CASADEMONT ZARAGOZA"
+   ],
+   "marcador": [
+    51,
+    63
+   ],
+   "data": "13/12/2026",
+   "parcials": [
+    "16/25",
+    "14/7",
+    "10/15",
+    "11/16"
+   ],
+   "metriques": [
+    {
+     "PF": 51,
+     "PR": 63,
+     "poss": 75.28,
+     "ritme": 75.28,
+     "OER": 0.6775,
+     "DER": 0.8369,
+     "eFG": 0.3462,
+     "eFG_riv": 0.4141,
+     "pRO": 0.2195,
+     "pRD": 0.7429,
+     "pBP": 0.186,
+     "pBP_riv": 0.1993,
+     "FTr": 0.1846,
+     "t3r": 0.4154,
+     "pT2": 0.3947,
+     "pT3": 0.1852,
+     "pTL": 0.5,
+     "pAS": 0.6,
+     "RO": 9,
+     "BP": 14,
+     "BR": 8,
+     "AS": 12,
+     "net": -0.1594
+    },
+    {
+     "PF": 63,
+     "PR": 51,
+     "poss": 75.28,
+     "ritme": 75.28,
+     "OER": 0.8369,
+     "DER": 0.6775,
+     "eFG": 0.4141,
+     "eFG_riv": 0.3462,
+     "pRO": 0.2571,
+     "pRD": 0.7805,
+     "pBP": 0.1993,
+     "pBP_riv": 0.186,
+     "FTr": 0.1875,
+     "t3r": 0.3906,
+     "pT2": 0.4103,
+     "pT3": 0.28,
+     "pTL": 0.8333,
+     "pAS": 0.6522,
+     "RO": 9,
+     "BP": 15,
+     "BR": 9,
+     "AS": 15,
+     "net": 0.1594
+    }
+   ]
+  },
+  {
+   "id": 2522867,
+   "equips": [
+    "INNOVA-TSN LEGANÉS",
+    "MOVISTAR ESTUDIANTES"
+   ],
+   "marcador": [
+    86,
+    70
+   ],
+   "data": "12/12/2026",
+   "parcials": [
+    "18/20",
+    "25/15",
+    "23/18",
+    "20/17"
+   ],
+   "metriques": [
+    {
+     "PF": 86,
+     "PR": 70,
+     "poss": 73.24,
+     "ritme": 71.48,
+     "OER": 1.1742,
+     "DER": 1.004,
+     "eFG": 0.5143,
+     "eFG_riv": 0.5,
+     "pRO": 0.4324,
+     "pRD": 0.7941,
+     "pBP": 0.1365,
+     "pBP_riv": 0.1578,
+     "FTr": 0.3,
+     "t3r": 0.3571,
+     "pT2": 0.4667,
+     "pT3": 0.4,
+     "pTL": 0.6667,
+     "pAS": 0.5161,
+     "RO": 16,
+     "BP": 10,
+     "BR": 7,
+     "AS": 16,
+     "net": 0.1702
+    },
+    {
+     "PF": 70,
+     "PR": 86,
+     "poss": 69.72,
+     "ritme": 71.48,
+     "OER": 1.004,
+     "DER": 1.1742,
+     "eFG": 0.5,
+     "eFG_riv": 0.5143,
+     "pRO": 0.2059,
+     "pRD": 0.5676,
+     "pBP": 0.1578,
+     "pBP_riv": 0.1365,
+     "FTr": 0.2167,
+     "t3r": 0.3667,
+     "pT2": 0.3947,
+     "pT3": 0.4545,
+     "pTL": 0.7692,
+     "pAS": 0.68,
+     "RO": 7,
+     "BP": 11,
+     "BR": 5,
+     "AS": 17,
+     "net": -0.1702
+    }
+   ]
+  },
+  {
+   "id": 2522868,
+   "equips": [
+    "CELTA FEMXA ZORKA",
+    "SPAR GIRONA"
+   ],
+   "marcador": [
+    71,
+    101
+   ],
+   "data": "13/12/2026",
+   "parcials": [
+    "17/32",
+    "25/26",
+    "14/21",
+    "15/22"
+   ],
+   "metriques": [
+    {
+     "PF": 71,
+     "PR": 101,
+     "poss": 81.36,
+     "ritme": 81.84,
+     "OER": 0.8727,
+     "DER": 1.2269,
+     "eFG": 0.4918,
+     "eFG_riv": 0.6639,
+     "pRO": 0.3125,
+     "pRD": 0.84,
+     "pBP": 0.2704,
+     "pBP_riv": 0.1579,
+     "FTr": 0.3115,
+     "t3r": 0.4262,
+     "pT2": 0.6,
+     "pT3": 0.2308,
+     "pTL": 0.5789,
+     "pAS": 0.4444,
+     "RO": 10,
+     "BP": 22,
+     "BR": 10,
+     "AS": 12,
+     "net": -0.3543
+    },
+    {
+     "PF": 101,
+     "PR": 71,
+     "poss": 82.32,
+     "ritme": 81.84,
+     "OER": 1.2269,
+     "DER": 0.8727,
+     "eFG": 0.6639,
+     "eFG_riv": 0.4918,
+     "pRO": 0.16,
+     "pRD": 0.6875,
+     "pBP": 0.1579,
+     "pBP_riv": 0.2704,
+     "FTr": 0.459,
+     "t3r": 0.4262,
+     "pT2": 0.6,
+     "pT3": 0.5,
+     "pTL": 0.7143,
+     "pAS": 0.5882,
+     "RO": 4,
+     "BP": 13,
+     "BR": 12,
+     "AS": 20,
+     "net": 0.3543
+    }
+   ]
+  },
+  {
+   "id": 2522869,
+   "equips": [
+    "MEINS AVENIDA",
+    "AZULMARINO MALLORCA PALMA"
+   ],
+   "marcador": [
+    62,
+    91
+   ],
+   "data": "13/12/2026",
+   "parcials": [
+    "14/33",
+    "6/17",
+    "18/27",
+    "24/14"
+   ],
+   "metriques": [
+    {
+     "PF": 62,
+     "PR": 91,
+     "poss": 72.8,
+     "ritme": 72.58,
+     "OER": 0.8516,
+     "DER": 1.2576,
+     "eFG": 0.3672,
+     "eFG_riv": 0.5923,
+     "pRO": 0.2927,
+     "pRD": 0.6207,
+     "pBP": 0.1648,
+     "pBP_riv": 0.1382,
+     "FTr": 0.3125,
+     "t3r": 0.2969,
+     "pT2": 0.4222,
+     "pT3": 0.1579,
+     "pTL": 0.75,
+     "pAS": 0.5909,
+     "RO": 12,
+     "BP": 12,
+     "BR": 9,
+     "AS": 13,
+     "net": -0.406
+    },
+    {
+     "PF": 91,
+     "PR": 62,
+     "poss": 72.36,
+     "ritme": 72.58,
+     "OER": 1.2576,
+     "DER": 0.8516,
+     "eFG": 0.5923,
+     "eFG_riv": 0.3672,
+     "pRO": 0.3793,
+     "pRD": 0.7073,
+     "pBP": 0.1382,
+     "pBP_riv": 0.1648,
+     "FTr": 0.2923,
+     "t3r": 0.4154,
+     "pT2": 0.6579,
+     "pT3": 0.3333,
+     "pTL": 0.7368,
+     "pAS": 0.5882,
+     "RO": 11,
+     "BP": 10,
+     "BR": 9,
+     "AS": 20,
+     "net": 0.406
+    }
+   ]
+  },
+  {
+   "id": 2522870,
+   "equips": [
+    "INVERSUS GERNIKA BIZKAIA",
+    "IMPULSO 360 ESTEPONA"
+   ],
+   "marcador": [
+    85,
+    68
+   ],
+   "data": "13/12/2026",
+   "parcials": [
+    "19/14",
+    "18/10",
+    "24/20",
+    "24/24"
+   ],
+   "metriques": [
+    {
+     "PF": 85,
+     "PR": 68,
+     "poss": 75.72,
+     "ritme": 77.82,
+     "OER": 1.1226,
+     "DER": 0.8509,
+     "eFG": 0.6379,
+     "eFG_riv": 0.4154,
+     "pRO": 0.1923,
+     "pRD": 0.7692,
+     "pBP": 0.2245,
+     "pBP_riv": 0.2002,
+     "FTr": 0.2241,
+     "t3r": 0.5,
+     "pT2": 0.6552,
+     "pT3": 0.4138,
+     "pTL": 0.8462,
+     "pAS": 0.6452,
+     "RO": 5,
+     "BP": 17,
+     "BR": 7,
+     "AS": 20,
+     "net": 0.2717
+    },
+    {
+     "PF": 68,
+     "PR": 85,
+     "poss": 79.92,
+     "ritme": 77.82,
+     "OER": 0.8509,
+     "DER": 1.1226,
+     "eFG": 0.4154,
+     "eFG_riv": 0.6379,
+     "pRO": 0.2308,
+     "pRD": 0.8077,
+     "pBP": 0.2002,
+     "pBP_riv": 0.2245,
+     "FTr": 0.2769,
+     "t3r": 0.4462,
+     "pT2": 0.5,
+     "pT3": 0.2069,
+     "pTL": 0.7778,
+     "pAS": 0.6667,
+     "RO": 9,
+     "BP": 16,
+     "BR": 11,
+     "AS": 16,
+     "net": -0.2717
+    }
+   ]
+  }
+ ],
+ "desviacions": [
+  {
+   "equip": "KUTXABANK ARASKI",
+   "rival": "VALENCIA B.C.",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.3484,
+   "mitjana": 1.0033,
+   "z": 4.78
+  },
+  {
+   "equip": "VALENCIA B.C.",
+   "rival": "KUTXABANK ARASKI",
+   "metrica": "punts per possessió",
+   "valor": 1.3484,
+   "mitjana": 1.0808,
+   "z": 2.83
+  },
+  {
+   "equip": "VALENCIA B.C.",
+   "rival": "KUTXABANK ARASKI",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.6471,
+   "mitjana": 0.3023,
+   "z": 5.47
+  },
+  {
+   "equip": "BAXI FERROL",
+   "rival": "DURÁN MAQUINARIA ENSINO",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.8176,
+   "mitjana": 0.9994,
+   "z": -2.74
+  },
+  {
+   "equip": "DURÁN MAQUINARIA ENSINO",
+   "rival": "BAXI FERROL",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.3421,
+   "mitjana": 0.2147,
+   "z": 2.12
+  },
+  {
+   "equip": "INNOVA-TSN LEGANÉS",
+   "rival": "MOVISTAR ESTUDIANTES",
+   "metrica": "punts per possessió",
+   "valor": 1.1742,
+   "mitjana": 0.8547,
+   "z": 3.27
+  },
+  {
+   "equip": "INNOVA-TSN LEGANÉS",
+   "rival": "MOVISTAR ESTUDIANTES",
+   "metrica": "%eFG",
+   "valor": 0.5143,
+   "mitjana": 0.4115,
+   "z": 1.72
+  },
+  {
+   "equip": "MOVISTAR ESTUDIANTES",
+   "rival": "INNOVA-TSN LEGANÉS",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.2059,
+   "mitjana": 0.3429,
+   "z": -1.53
+  },
+  {
+   "equip": "CELTA FEMXA ZORKA",
+   "rival": "SPAR GIRONA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.2269,
+   "mitjana": 1.0255,
+   "z": 1.62
+  },
+  {
+   "equip": "SPAR GIRONA",
+   "rival": "CELTA FEMXA ZORKA",
+   "metrica": "%eFG",
+   "valor": 0.6639,
+   "mitjana": 0.4936,
+   "z": 1.87
+  },
+  {
+   "equip": "SPAR GIRONA",
+   "rival": "CELTA FEMXA ZORKA",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.16,
+   "mitjana": 0.3204,
+   "z": -2.38
+  },
+  {
+   "equip": "SPAR GIRONA",
+   "rival": "CELTA FEMXA ZORKA",
+   "metrica": "ràtio de TL",
+   "valor": 0.459,
+   "mitjana": 0.2088,
+   "z": 3.59
+  },
+  {
+   "equip": "MEINS AVENIDA",
+   "rival": "AZULMARINO MALLORCA PALMA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.2576,
+   "mitjana": 0.9987,
+   "z": 1.58
+  },
+  {
+   "equip": "MEINS AVENIDA",
+   "rival": "AZULMARINO MALLORCA PALMA",
+   "metrica": "%eFG",
+   "valor": 0.3672,
+   "mitjana": 0.4994,
+   "z": -2.01
+  },
+  {
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "rival": "IMPULSO 360 ESTEPONA",
+   "metrica": "%eFG",
+   "valor": 0.6379,
+   "mitjana": 0.4865,
+   "z": 1.72
+  },
+  {
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "rival": "IMPULSO 360 ESTEPONA",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.1923,
+   "mitjana": 0.2826,
+   "z": -1.56
+  },
+  {
+   "equip": "IMPULSO 360 ESTEPONA",
+   "rival": "INVERSUS GERNIKA BIZKAIA",
+   "metrica": "ràtio de TL",
+   "valor": 0.2769,
+   "mitjana": 0.1883,
+   "z": 1.61
+  },
+  {
+   "equip": "IMPULSO 360 ESTEPONA",
+   "rival": "INVERSUS GERNIKA BIZKAIA",
+   "metrica": "ritme",
+   "valor": 77.82,
+   "mitjana": 71.28,
+   "z": 1.75
+  }
+ ],
+ "sorpreses": [],
+ "ratxes": [
+  {
+   "id": 2522864,
+   "equip": "BAXI FERROL",
+   "punts": 17,
+   "de": "Q2 04:55",
+   "a": "Q3 09:14",
+   "marcador": "32-25 → 49-25",
+   "quintet": "C.MELIA / E.CASTEDO / G.MESTRES / K.GALICKOVA / M.DOOGAN",
+   "quintet_rival": "A.VILARO / H.VAN / K.WILLIAMS / M.DEMBELE / M.HAIDARA",
+   "temps_mort": [
+    "Q2 03:57"
+   ]
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "punts": 17,
+   "de": "Q1 08:23",
+   "a": "Q1 04:21",
+   "marcador": "6-5 → 6-22",
+   "quintet": "C.GUERRERO / I.MARTIN / M.CONNER / Q.CASAS / U.ONYIAH",
+   "quintet_rival": "E.RONSIEK / L.VORPAHL / M.GAKDENG / M.GEA / T.SABEL",
+   "temps_mort": []
+  },
+  {
+   "id": 2522864,
+   "equip": "DURÁN MAQUINARIA ENSINO",
+   "punts": 15,
+   "de": "Q3 09:00",
+   "a": "Q3 03:54",
+   "marcador": "49-25 → 49-40",
+   "quintet": "A.VILARO / K.WILLIAMS / L.SAKEVICIUTE / M.DEMBELE / M.HAIDARA",
+   "quintet_rival": "C.MELIA / G.MESTRES / K.SOTOLOVÁ / M.DOOGAN / N.PRIEDE",
+   "temps_mort": [
+    "Q3 06:32"
+   ]
+  },
+  {
+   "id": 2522869,
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "punts": 15,
+   "de": "Q1 03:16",
+   "a": "Q2 09:19",
+   "marcador": "14-20 → 14-35",
+   "quintet": "A.TORRENS / G.DEMBELE / I.JUNIO / K.HOLM / S.KONE",
+   "quintet_rival": "C.SORIANO / D.ANGEL / E.JOHANSSON / M.FASSINA / S.OUSFAR",
+   "temps_mort": []
+  },
+  {
+   "id": 2522863,
+   "equip": "VALENCIA B.C.",
+   "punts": 14,
+   "de": "Q2 00:10",
+   "a": "Q3 06:59",
+   "marcador": "35-46 → 35-60",
+   "quintet": "A.FLOREZ / I.HERNANDEZ / K.BORKOWSKA / M.SUAREZ / R.CARRERA",
+   "quintet_rival": "A.STANACEV / L.PIERA / M.BROTONS / M.ROTERS / N.DUDASOVA",
+   "temps_mort": [
+    "Q3 07:31"
+   ]
+  },
+  {
+   "id": 2522866,
+   "equip": "CADI LA SEU",
+   "punts": 13,
+   "de": "Q2 06:25",
+   "a": "Q2 01:06",
+   "marcador": "17-28 → 30-28",
+   "quintet": "A.DONARSKI / A.ORSILI / L.SONTAG / M.MATA / M.MORALES",
+   "quintet_rival": "A.SHEPPARD / H.OMA / M.HEMPE / M.ORTIZ / N.HERMOSA",
+   "temps_mort": [
+    "Q2 02:58"
+   ]
+  },
+  {
+   "id": 2522867,
+   "equip": "INNOVA-TSN LEGANÉS",
+   "punts": 13,
+   "de": "Q1 04:06",
+   "a": "Q1 01:12",
+   "marcador": "4-17 → 17-17",
+   "quintet": "E.RODRIGUEZ / M.JOINER / N.DRIESSEN / R.AGUILAR / R.IGBOWKE",
+   "quintet_rival": "G.BERGER / I.ETXARRI / J.FEQUIERE / K.COOPER / L.LAMANA",
+   "temps_mort": [
+    "Q1 03:04"
+   ]
+  },
+  {
+   "id": 2522863,
+   "equip": "VALENCIA B.C.",
+   "punts": 12,
+   "de": "Q1 07:20",
+   "a": "Q1 05:21",
+   "marcador": "5-6 → 5-18",
+   "quintet": "A.PETERSON / C.BIBBY / E.BUENAVIDA / R.CARRERA / V.TAKACS-KISS",
+   "quintet_rival": "A.LOPEZ / A.STANACEV / K.HIGGINS / K.RAKOVIC / L.LAHTINEN",
+   "temps_mort": [
+    "Q1 06:33"
+   ]
+  },
+  {
+   "id": 2522864,
+   "equip": "BAXI FERROL",
+   "punts": 12,
+   "de": "Q1 03:59",
+   "a": "Q1 01:50",
+   "marcador": "5-12 → 17-12",
+   "quintet": "E.CASTEDO / G.MESTRES / K.SOTOLOVÁ / M.DOOGAN / T.EKE",
+   "quintet_rival": "A.VILARO / H.VAN / M.DEMBELE / M.HAIDARA / Z.HERNANDEZ",
+   "temps_mort": [
+    "Q1 02:18"
+   ]
+  },
+  {
+   "id": 2522867,
+   "equip": "INNOVA-TSN LEGANÉS",
+   "punts": 12,
+   "de": "Q3 09:13",
+   "a": "Q3 06:36",
+   "marcador": "43-37 → 55-37",
+   "quintet": "E.RODRIGUEZ / M.JOINER / N.DRIESSEN / R.AGUILAR / R.IGBOWKE",
+   "quintet_rival": "G.BERGER / I.ETXARRI / I.LATORRE / J.FEQUIERE / M.GARCIA",
+   "temps_mort": [
+    "Q3 07:20"
+   ]
+  },
+  {
+   "id": 2522870,
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "punts": 12,
+   "de": "Q4 08:58",
+   "a": "Q4 06:47",
+   "marcador": "64-49 → 76-49",
+   "quintet": "A.SALVADORES / E.MATARRANZ / E.PUIGGROS / J.BROWN / L.MCSPADDEN",
+   "quintet_rival": "A.GERVASINI / L.RODRIGUEZ / L.WESTERIK / M.ORTEGA / U.DIALLO",
+   "temps_mort": []
+  },
+  {
+   "id": 2522869,
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "punts": 11,
+   "de": "Q2 04:34",
+   "a": "Q3 09:01",
+   "marcador": "20-41 → 20-52",
+   "quintet": "B.MILLAN / K.ALEXANDER / K.HOLM / M.ARROJO / Y.EJIM",
+   "quintet_rival": "D.ANGEL / M.CANELLA / M.FASSINA / R.MIKULASIKOVA / S.OUSFAR",
+   "temps_mort": [
+    "Q2 03:16"
+   ]
+  },
+  {
+   "id": 2522867,
+   "equip": "MOVISTAR ESTUDIANTES",
+   "punts": 10,
+   "de": "Q1 06:53",
+   "a": "Q1 05:07",
+   "marcador": "4-7 → 4-17",
+   "quintet": "G.BERGER / I.ETXARRI / I.LATORRE / J.FEQUIERE / M.GARCIA",
+   "quintet_rival": "E.RODRIGUEZ / K.ERJAVEC / N.DRIESSEN / R.AGUILAR / R.IGBOWKE",
+   "temps_mort": [
+    "Q1 06:03"
+   ]
+  },
+  {
+   "id": 2522870,
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "punts": 10,
+   "de": "Q2 06:34",
+   "a": "Q2 04:40",
+   "marcador": "21-17 → 31-17",
+   "quintet": "A.OLAETA / A.SALVADORES / A.VONLEH / E.MATARRANZ / E.PUIGGROS",
+   "quintet_rival": "L.HOWARD / L.RODRIGUEZ / M.GRETTER / M.ORTEGA / T.MOORE",
+   "temps_mort": [
+    "Q2 05:21"
+   ]
+  },
+  {
+   "id": 2522865,
+   "equip": "MIRAI EUSKOTREN",
+   "punts": 9,
+   "de": "Q4 05:47",
+   "a": "Q4 04:17",
+   "marcador": "47-63 → 56-63",
+   "quintet": "I.MURUA / K.FAYE / L.GONZALEZ / P.ROBINSON / V.REMENÁROVÁ",
+   "quintet_rival": "A.AYUSO / A.PRIETO / B.MASSEY / E.BESSOIR / M.MANE",
+   "temps_mort": [
+    "Q4 05:11"
+   ]
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "punts": 8,
+   "de": "Q4 04:43",
+   "a": "Q4 03:19",
+   "marcador": "65-90 → 65-98",
+   "quintet": "C.GUERRERO / I.MARTIN / K.BELL / M.CONNER / U.ONYIAH",
+   "quintet_rival": "C.SAMSON / D.BERMEJO / E.RONSIEK / M.GAKDENG / T.SABEL",
+   "temps_mort": [
+    "Q4 04:04"
+   ]
+  }
+ ],
+ "individuals": [
+  {
+   "id": 2522869,
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "jugadora": "S. KONE",
+   "min": 21.98,
+   "PT": 21,
+   "REB": 13,
+   "AS": 1,
+   "BP": 0,
+   "T2": "6/6",
+   "T3": "1/1",
+   "TL": "6/6",
+   "VAL": 40,
+   "pm": 32,
+   "doble_doble": true,
+   "TS": 1.089,
+   "VAL_mitjana": 12.4,
+   "z": 2.47,
+   "partits_previs": 5
+  },
+  {
+   "id": 2522870,
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "jugadora": "A. VONLEH",
+   "min": 27.9,
+   "PT": 16,
+   "REB": 7,
+   "AS": 3,
+   "BP": 1,
+   "T2": "6/7",
+   "T3": "0/1",
+   "TL": "4/4",
+   "VAL": 27,
+   "pm": 5,
+   "doble_doble": false,
+   "TS": 0.82,
+   "VAL_mitjana": 16.18,
+   "z": 1.21,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522870,
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "jugadora": "J. BROWN",
+   "min": 22.98,
+   "PT": 16,
+   "REB": 7,
+   "AS": 3,
+   "BP": 4,
+   "T2": "3/3",
+   "T3": "2/2",
+   "TL": "4/4",
+   "VAL": 27,
+   "pm": 19,
+   "doble_doble": false,
+   "TS": 1.183,
+   "VAL_mitjana": 13.55,
+   "z": 1.74,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522864,
+   "equip": "DURÁN MAQUINARIA ENSINO",
+   "jugadora": "M. HAIDARA",
+   "min": 31.8,
+   "PT": 20,
+   "REB": 8,
+   "AS": 3,
+   "BP": 3,
+   "T2": "8/13",
+   "T3": "0/1",
+   "TL": "4/5",
+   "VAL": 26,
+   "pm": 5,
+   "doble_doble": false,
+   "TS": 0.617,
+   "VAL_mitjana": 14,
+   "z": 1.19,
+   "partits_previs": 6
+  },
+  {
+   "id": 2522869,
+   "equip": "MEINS AVENIDA",
+   "jugadora": "C. SORIANO PEREZ",
+   "min": 30.33,
+   "PT": 19,
+   "REB": 7,
+   "AS": 6,
+   "BP": 2,
+   "T2": "6/12",
+   "T3": "0/2",
+   "TL": "7/8",
+   "VAL": 26,
+   "pm": -5,
+   "doble_doble": false,
+   "TS": 0.542,
+   "VAL_mitjana": 12.73,
+   "z": 1.97,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522867,
+   "equip": "MOVISTAR ESTUDIANTES",
+   "jugadora": "G. BERGER",
+   "min": 31.53,
+   "PT": 25,
+   "REB": 4,
+   "AS": 4,
+   "BP": 2,
+   "T2": "4/7",
+   "T3": "5/8",
+   "TL": "2/3",
+   "VAL": 25,
+   "pm": -10,
+   "doble_doble": false,
+   "TS": 0.766,
+   "VAL_mitjana": 22.5,
+   "z": 0.32,
+   "partits_previs": 2
+  },
+  {
+   "id": 2522863,
+   "equip": "VALENCIA B.C.",
+   "jugadora": "C. BIBBY",
+   "min": 20.92,
+   "PT": 13,
+   "REB": 6,
+   "AS": 4,
+   "BP": 0,
+   "T2": "4/7",
+   "T3": "1/3",
+   "TL": "2/2",
+   "VAL": 24,
+   "pm": 36,
+   "doble_doble": false,
+   "TS": 0.597,
+   "VAL_mitjana": 10.57,
+   "z": 1.81,
+   "partits_previs": 7
+  },
+  {
+   "id": 2522864,
+   "equip": "BAXI FERROL",
+   "jugadora": "T. EKE BENITEZ",
+   "min": 20.23,
+   "PT": 17,
+   "REB": 7,
+   "AS": 0,
+   "BP": 1,
+   "T2": "8/11",
+   "T3": "0/1",
+   "TL": "1/3",
+   "VAL": 24,
+   "pm": 13,
+   "doble_doble": false,
+   "TS": 0.638,
+   "VAL_mitjana": 6.45,
+   "z": 2.73,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "jugadora": "Q. CASAS CARRERAS",
+   "min": 25.32,
+   "PT": 16,
+   "REB": 2,
+   "AS": 3,
+   "BP": 1,
+   "T2": "5/6",
+   "T3": "1/2",
+   "TL": "3/3",
+   "VAL": 24,
+   "pm": 22,
+   "doble_doble": false,
+   "TS": 0.858,
+   "VAL_mitjana": 10.27,
+   "z": 3.72,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522863,
+   "equip": "VALENCIA B.C.",
+   "jugadora": "R. CARRERA QUINTANA",
+   "min": 21.97,
+   "PT": 20,
+   "REB": 4,
+   "AS": 3,
+   "BP": 2,
+   "T2": "6/9",
+   "T3": "2/3",
+   "TL": "2/4",
+   "VAL": 23,
+   "pm": 29,
+   "doble_doble": false,
+   "TS": 0.727,
+   "VAL_mitjana": 12.43,
+   "z": 2.65,
+   "partits_previs": 7
+  },
+  {
+   "id": 2522864,
+   "equip": "BAXI FERROL",
+   "jugadora": "C. MELIA",
+   "min": 31.28,
+   "PT": 14,
+   "REB": 8,
+   "AS": 5,
+   "BP": 4,
+   "T2": "3/8",
+   "T3": "1/4",
+   "TL": "5/6",
+   "VAL": 22,
+   "pm": 7,
+   "doble_doble": false,
+   "TS": 0.478,
+   "VAL_mitjana": 16,
+   "z": 0.75,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522865,
+   "equip": "MIRAI EUSKOTREN",
+   "jugadora": "K. FAYE",
+   "min": 19.1,
+   "PT": 15,
+   "REB": 6,
+   "AS": 0,
+   "BP": 1,
+   "T2": "7/7",
+   "T3": "0/0",
+   "TL": "1/1",
+   "VAL": 22,
+   "pm": 0,
+   "doble_doble": false,
+   "TS": 1.008,
+   "VAL_mitjana": 13.18,
+   "z": 1.37,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522867,
+   "equip": "INNOVA-TSN LEGANÉS",
+   "jugadora": "M. JOINER",
+   "min": 30.78,
+   "PT": 21,
+   "REB": 5,
+   "AS": 0,
+   "BP": 1,
+   "T2": "3/5",
+   "T3": "4/5",
+   "TL": "3/3",
+   "VAL": 22,
+   "pm": 31,
+   "doble_doble": false,
+   "TS": 0.928,
+   "VAL_mitjana": 4.27,
+   "z": 4.84,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "jugadora": "I. MARTIN CARRION",
+   "min": 21.88,
+   "PT": 17,
+   "REB": 0,
+   "AS": 8,
+   "BP": 2,
+   "T2": "5/6",
+   "T3": "1/1",
+   "TL": "4/5",
+   "VAL": 22,
+   "pm": 26,
+   "doble_doble": false,
+   "TS": 0.924,
+   "VAL_mitjana": 18.88,
+   "z": 0.31,
+   "partits_previs": 8
+  },
+  {
+   "id": 2522864,
+   "equip": "BAXI FERROL",
+   "jugadora": "G. MESTRES RICART",
+   "min": 30.15,
+   "PT": 15,
+   "REB": 8,
+   "AS": 0,
+   "BP": 3,
+   "T2": "3/4",
+   "T3": "3/6",
+   "TL": "0/0",
+   "VAL": 21,
+   "pm": 13,
+   "doble_doble": false,
+   "TS": 0.75,
+   "VAL_mitjana": 8.6,
+   "z": 1.65,
+   "partits_previs": 5
+  },
+  {
+   "id": 2522865,
+   "equip": "HOZONO GLOBAL JAIRIS",
+   "jugadora": "L. GIL COLLADO",
+   "min": 25.1,
+   "PT": 14,
+   "REB": 10,
+   "AS": 1,
+   "BP": 3,
+   "T2": "5/7",
+   "T3": "0/0",
+   "TL": "4/4",
+   "VAL": 21,
+   "pm": 11,
+   "doble_doble": true,
+   "TS": 0.799,
+   "VAL_mitjana": 14.64,
+   "z": 0.74,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522867,
+   "equip": "INNOVA-TSN LEGANÉS",
+   "jugadora": "R. IGBOWKE",
+   "min": 29.78,
+   "PT": 14,
+   "REB": 14,
+   "AS": 0,
+   "BP": 4,
+   "T2": "6/9",
+   "T3": "0/0",
+   "TL": "2/6",
+   "VAL": 21,
+   "pm": 10,
+   "doble_doble": true,
+   "TS": 0.601,
+   "VAL_mitjana": 16.36,
+   "z": 0.89,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522867,
+   "equip": "INNOVA-TSN LEGANÉS",
+   "jugadora": "E. RODRIGUEZ DOMINGUEZ",
+   "min": 27.63,
+   "PT": 13,
+   "REB": 7,
+   "AS": 4,
+   "BP": 2,
+   "T2": "5/8",
+   "T3": "0/2",
+   "TL": "3/4",
+   "VAL": 20,
+   "pm": 17,
+   "doble_doble": false,
+   "TS": 0.553,
+   "VAL_mitjana": 13,
+   "z": 0.84,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522868,
+   "equip": "CELTA FEMXA ZORKA",
+   "jugadora": "M. GAKDENG",
+   "min": 30.48,
+   "PT": 9,
+   "REB": 7,
+   "AS": 2,
+   "BP": 2,
+   "T2": "3/4",
+   "T3": "0/0",
+   "TL": "3/5",
+   "VAL": 20,
+   "pm": -30,
+   "doble_doble": false,
+   "TS": 0.726,
+   "VAL_mitjana": 12.36,
+   "z": 1.15,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522870,
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "jugadora": "E. PUIGGROS ROVIRA",
+   "min": 14.87,
+   "PT": 21,
+   "REB": 3,
+   "AS": 0,
+   "BP": 0,
+   "T2": "0/0",
+   "T3": "7/12",
+   "TL": "0/0",
+   "VAL": 20,
+   "pm": 21,
+   "doble_doble": false,
+   "TS": 0.875,
+   "VAL_mitjana": 4.38,
+   "z": 2.43,
+   "partits_previs": 8
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "jugadora": "M. CONNER",
+   "min": 21.05,
+   "PT": 18,
+   "REB": 3,
+   "AS": 2,
+   "BP": 2,
+   "T2": "0/1",
+   "T3": "5/6",
+   "TL": "3/3",
+   "VAL": 19,
+   "pm": 40,
+   "doble_doble": false,
+   "TS": 1.082,
+   "VAL_mitjana": 11.9,
+   "z": 0.73,
+   "partits_previs": 10
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "jugadora": "J. CAMILION CUCCARO",
+   "min": 23.25,
+   "PT": 9,
+   "REB": 2,
+   "AS": 4,
+   "BP": 2,
+   "T2": "2/3",
+   "T3": "1/1",
+   "TL": "2/4",
+   "VAL": 19,
+   "pm": 8,
+   "doble_doble": false,
+   "TS": 0.781,
+   "VAL_mitjana": 4.91,
+   "z": 2.95,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522863,
+   "equip": "VALENCIA B.C.",
+   "jugadora": "V. TAKACS-KISS",
+   "min": 19.55,
+   "PT": 9,
+   "REB": 9,
+   "AS": 2,
+   "BP": 0,
+   "T2": "1/4",
+   "T3": "0/2",
+   "TL": "7/8",
+   "VAL": 18,
+   "pm": 27,
+   "doble_doble": false,
+   "TS": 0.473,
+   "VAL_mitjana": 12.09,
+   "z": 0.69,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522863,
+   "equip": "VALENCIA B.C.",
+   "jugadora": "A. FLOREZ GETINO",
+   "min": 24.88,
+   "PT": 11,
+   "REB": 6,
+   "AS": 3,
+   "BP": 1,
+   "T2": "1/3",
+   "T3": "1/3",
+   "TL": "6/6",
+   "VAL": 18,
+   "pm": 22,
+   "doble_doble": false,
+   "TS": 0.637,
+   "VAL_mitjana": 8.57,
+   "z": 1.94,
+   "partits_previs": 7
+  },
+  {
+   "id": 2522866,
+   "equip": "CADI LA SEU",
+   "jugadora": "L. SONTAG",
+   "min": 27.58,
+   "PT": 9,
+   "REB": 9,
+   "AS": 2,
+   "BP": 3,
+   "T2": "2/3",
+   "T3": "1/7",
+   "TL": "2/3",
+   "VAL": 18,
+   "pm": -10,
+   "doble_doble": false,
+   "TS": 0.398,
+   "VAL_mitjana": 7,
+   "z": 2.1,
+   "partits_previs": 8
+  },
+  {
+   "id": 2522866,
+   "equip": "CASADEMONT ZARAGOZA",
+   "jugadora": "Y. GARZON",
+   "min": 17.93,
+   "PT": 16,
+   "REB": 2,
+   "AS": 1,
+   "BP": 0,
+   "T2": "3/4",
+   "T3": "3/5",
+   "TL": "1/1",
+   "VAL": 18,
+   "pm": 11,
+   "doble_doble": false,
+   "TS": 0.847,
+   "VAL_mitjana": 5.27,
+   "z": 2.64,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522869,
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "jugadora": "A. TORRENS SALOM",
+   "min": 16.22,
+   "PT": 18,
+   "REB": 1,
+   "AS": 0,
+   "BP": 1,
+   "T2": "1/1",
+   "T3": "5/7",
+   "TL": "1/2",
+   "VAL": 16,
+   "pm": 14,
+   "doble_doble": false,
+   "TS": 1.014,
+   "VAL_mitjana": 12.55,
+   "z": 0.56,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "jugadora": "K. BELL",
+   "min": 21.83,
+   "PT": 17,
+   "REB": 4,
+   "AS": 1,
+   "BP": 1,
+   "T2": "1/2",
+   "T3": "5/11",
+   "TL": "0/0",
+   "VAL": 15,
+   "pm": -2,
+   "doble_doble": false,
+   "TS": 0.654,
+   "VAL_mitjana": 4,
+   "z": 1.74,
+   "partits_previs": 4
+  },
+  {
+   "id": 2522867,
+   "equip": "INNOVA-TSN LEGANÉS",
+   "jugadora": "R. AGUILAR MOTTA",
+   "min": 23.67,
+   "PT": 16,
+   "REB": 1,
+   "AS": 3,
+   "BP": 0,
+   "T2": "1/7",
+   "T3": "4/7",
+   "TL": "2/2",
+   "VAL": 13,
+   "pm": 14,
+   "doble_doble": false,
+   "TS": 0.538,
+   "VAL_mitjana": 1.55,
+   "z": 2.19,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522870,
+   "equip": "IMPULSO 360 ESTEPONA",
+   "jugadora": "L. WESTERIK",
+   "min": 23.57,
+   "PT": 14,
+   "REB": 6,
+   "AS": 0,
+   "BP": 4,
+   "T2": "6/8",
+   "T3": "0/3",
+   "TL": "2/2",
+   "VAL": 12,
+   "pm": -8,
+   "doble_doble": false,
+   "TS": 0.589,
+   "VAL_mitjana": 2,
+   "z": 2.67,
+   "partits_previs": 6
+  },
+  {
+   "id": 2522863,
+   "equip": "KUTXABANK ARASKI",
+   "jugadora": "M. ROTERS DUBININA",
+   "min": 24.67,
+   "PT": 8,
+   "REB": 5,
+   "AS": 1,
+   "BP": 0,
+   "T2": "0/2",
+   "T3": "2/6",
+   "TL": "2/2",
+   "VAL": 11,
+   "pm": -12,
+   "doble_doble": false,
+   "TS": 0.45,
+   "VAL_mitjana": 4.45,
+   "z": 2.28,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522869,
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "jugadora": "K. HOLM",
+   "min": 24.78,
+   "PT": 6,
+   "REB": 3,
+   "AS": 8,
+   "BP": 3,
+   "T2": "2/4",
+   "T3": "0/3",
+   "TL": "2/4",
+   "VAL": 11,
+   "pm": 19,
+   "doble_doble": false,
+   "TS": 0.342,
+   "VAL_mitjana": 26.45,
+   "z": -2.06,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522869,
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "jugadora": "M. ARROJO JIMENEZ",
+   "min": 16.15,
+   "PT": 8,
+   "REB": 2,
+   "AS": 0,
+   "BP": 1,
+   "T2": "1/1",
+   "T3": "1/1",
+   "TL": "3/4",
+   "VAL": 10,
+   "pm": -2,
+   "doble_doble": false,
+   "TS": 1.064,
+   "VAL_mitjana": 2.6,
+   "z": 2.26,
+   "partits_previs": 10
+  },
+  {
+   "id": 2522869,
+   "equip": "MEINS AVENIDA",
+   "jugadora": "D. ANGEL VILLEN",
+   "min": 22.82,
+   "PT": 9,
+   "REB": 3,
+   "AS": 0,
+   "BP": 0,
+   "T2": "3/5",
+   "T3": "1/4",
+   "TL": "0/0",
+   "VAL": 5,
+   "pm": -12,
+   "doble_doble": false,
+   "TS": 0.5,
+   "VAL_mitjana": 0.09,
+   "z": 1.99,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522866,
+   "equip": "CASADEMONT ZARAGOZA",
+   "jugadora": "O. BANKOLE",
+   "min": 23.55,
+   "PT": 8,
+   "REB": 2,
+   "AS": 1,
+   "BP": 2,
+   "T2": "3/9",
+   "T3": "0/3",
+   "TL": "2/2",
+   "VAL": 1,
+   "pm": 9,
+   "doble_doble": false,
+   "TS": 0.311,
+   "VAL_mitjana": 11.18,
+   "z": -1.89,
+   "partits_previs": 11
+  },
+  {
+   "id": 2522870,
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "jugadora": "L. MCSPADDEN",
+   "min": 11.7,
+   "PT": 0,
+   "REB": 0,
+   "AS": 2,
+   "BP": 3,
+   "T2": "0/0",
+   "T3": "0/1",
+   "TL": "0/0",
+   "VAL": -3,
+   "pm": 10,
+   "doble_doble": false,
+   "TS": 0.0,
+   "VAL_mitjana": 9.18,
+   "z": -1.89,
+   "partits_previs": 11
+  }
+ ],
+ "finals_ajustats": [],
+ "quintets": [
+  {
+   "id": 2522863,
+   "equip": "KUTXABANK ARASKI",
+   "mes_usat": {
+    "quintet": "J.MUNGO / L.PIERA / M.BROTONS / M.ROTERS / N.DUDASOVA",
+    "minuts": 4.8,
+    "dif": 3
+   },
+   "millor": {
+    "quintet": "A.LOPEZ / K.HIGGINS / K.RAKOVIC / L.PIERA / M.ROTERS",
+    "minuts": 4.4,
+    "dif": 5
+   },
+   "pitjor": {
+    "quintet": "J.MUNGO / L.PIERA / M.BROTONS / M.ROTERS / N.DUDASOVA",
+    "minuts": 4.8,
+    "dif": 3
+   }
+  },
+  {
+   "id": 2522863,
+   "equip": "VALENCIA B.C.",
+   "mes_usat": {
+    "quintet": "A.PETERSON / C.BIBBY / E.BUENAVIDA / R.CARRERA / V.TAKACS-KISS",
+    "minuts": 7.2,
+    "dif": 16
+   },
+   "millor": {
+    "quintet": "A.PETERSON / C.BIBBY / E.BUENAVIDA / R.CARRERA / V.TAKACS-KISS",
+    "minuts": 7.2,
+    "dif": 16
+   },
+   "pitjor": {
+    "quintet": "A.FLOREZ / E.BUENAVIDA / I.HERNANDEZ / K.BORKOWSKA / M.SUAREZ",
+    "minuts": 4.9,
+    "dif": -6
+   }
+  },
+  {
+   "id": 2522864,
+   "equip": "BAXI FERROL",
+   "mes_usat": {
+    "quintet": "C.MELIA / G.MESTRES / K.SOTOLOVÁ / M.DOOGAN / N.PRIEDE",
+    "minuts": 8.6,
+    "dif": -10
+   },
+   "millor": {
+    "quintet": "E.CASTEDO / G.MESTRES / K.SOTOLOVÁ / M.DOOGAN / T.EKE",
+    "minuts": 6.1,
+    "dif": 8
+   },
+   "pitjor": {
+    "quintet": "C.MELIA / G.MESTRES / K.SOTOLOVÁ / M.DOOGAN / N.PRIEDE",
+    "minuts": 8.6,
+    "dif": -10
+   }
+  },
+  {
+   "id": 2522864,
+   "equip": "DURÁN MAQUINARIA ENSINO",
+   "mes_usat": {
+    "quintet": "A.VILARO / L.SAKEVICIUTE / M.HAIDARA / N.BOSCH / Z.HERNANDEZ",
+    "minuts": 9.9,
+    "dif": 6
+   },
+   "millor": {
+    "quintet": "A.VILARO / K.WILLIAMS / L.SAKEVICIUTE / M.DEMBELE / M.HAIDARA",
+    "minuts": 5.6,
+    "dif": 13
+   },
+   "pitjor": {
+    "quintet": "A.VILARO / L.SAKEVICIUTE / M.HAIDARA / N.BOSCH / Z.HERNANDEZ",
+    "minuts": 9.9,
+    "dif": 6
+   }
+  },
+  {
+   "id": 2522865,
+   "equip": "MIRAI EUSKOTREN",
+   "mes_usat": {
+    "quintet": "I.ARIZTIMUÑO / K.FAYE / M.ERAUNCETAMURGIL / P.ROBINSON / V.REMENÁROVÁ",
+    "minuts": 5.1,
+    "dif": -1
+   },
+   "millor": {
+    "quintet": "G.CAPEL / I.MURUA / I.TATE / L.GONZALEZ / S.WASHINGTON",
+    "minuts": 4.2,
+    "dif": 0
+   },
+   "pitjor": {
+    "quintet": "I.ARIZTIMUÑO / K.FAYE / M.ERAUNCETAMURGIL / P.ROBINSON / V.REMENÁROVÁ",
+    "minuts": 5.1,
+    "dif": -1
+   }
+  },
+  {
+   "id": 2522865,
+   "equip": "HOZONO GLOBAL JAIRIS",
+   "mes_usat": {
+    "quintet": "A.AYUSO / A.PRIETO / B.MASSEY / J.HOBBS / T.ALARCON",
+    "minuts": 9.6,
+    "dif": 3
+   },
+   "millor": {
+    "quintet": "A.AYUSO / A.PRIETO / B.MASSEY / J.HOBBS / T.ALARCON",
+    "minuts": 9.6,
+    "dif": 3
+   },
+   "pitjor": {
+    "quintet": "E.BESSOIR / L.GIL / M.MANE / S.HILL / T.ALARCON",
+    "minuts": 4.2,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2522866,
+   "equip": "CADI LA SEU",
+   "mes_usat": {
+    "quintet": "A.DONARSKI / A.ORSILI / A.PALMA / L.SONTAG / N.NIARE",
+    "minuts": 14.8,
+    "dif": -11
+   },
+   "millor": {
+    "quintet": "L.RAVENTOS / M.AVIÑOA / M.MATA / M.MORALES / P.MBU",
+    "minuts": 6.4,
+    "dif": 0
+   },
+   "pitjor": {
+    "quintet": "A.DONARSKI / A.ORSILI / A.PALMA / L.SONTAG / N.NIARE",
+    "minuts": 14.8,
+    "dif": -11
+   }
+  },
+  {
+   "id": 2522866,
+   "equip": "CASADEMONT ZARAGOZA",
+   "mes_usat": {
+    "quintet": "A.SHEPPARD / K.VITOLA / L.FLORES / N.FINGALL / O.BANKOLE",
+    "minuts": 9.6,
+    "dif": 4
+   },
+   "millor": {
+    "quintet": "A.SHEPPARD / K.VITOLA / L.FLORES / N.FINGALL / O.BANKOLE",
+    "minuts": 9.6,
+    "dif": 4
+   },
+   "pitjor": {
+    "quintet": "A.SHEPPARD / K.VITOLA / L.FLORES / N.FINGALL / O.BANKOLE",
+    "minuts": 9.6,
+    "dif": 4
+   }
+  },
+  {
+   "id": 2522867,
+   "equip": "INNOVA-TSN LEGANÉS",
+   "mes_usat": {
+    "quintet": "E.RODRIGUEZ / M.JOINER / N.DRIESSEN / R.AGUILAR / R.IGBOWKE",
+    "minuts": 9.7,
+    "dif": 11
+   },
+   "millor": {
+    "quintet": "E.RODRIGUEZ / M.JOINER / N.DRIESSEN / R.AGUILAR / R.IGBOWKE",
+    "minuts": 9.7,
+    "dif": 11
+   },
+   "pitjor": {
+    "quintet": "A.SAHIE / E.RODRIGUEZ / M.JOINER / N.DRIESSEN / R.AGUILAR",
+    "minuts": 5.4,
+    "dif": 10
+   }
+  },
+  {
+   "id": 2522867,
+   "equip": "MOVISTAR ESTUDIANTES",
+   "mes_usat": {
+    "quintet": "G.BERGER / I.ETXARRI / I.LATORRE / J.FEQUIERE / M.GARCIA",
+    "minuts": 12.6,
+    "dif": 6
+   },
+   "millor": {
+    "quintet": "G.BERGER / I.ETXARRI / I.LATORRE / J.FEQUIERE / M.GARCIA",
+    "minuts": 12.6,
+    "dif": 6
+   },
+   "pitjor": {
+    "quintet": "G.BERGER / I.ETXARRI / I.LATORRE / J.FEQUIERE / M.GARCIA",
+    "minuts": 12.6,
+    "dif": 6
+   }
+  },
+  {
+   "id": 2522868,
+   "equip": "CELTA FEMXA ZORKA",
+   "mes_usat": {
+    "quintet": "C.SAMSON / D.BERMEJO / E.RONSIEK / M.GAKDENG / P.SALINAS",
+    "minuts": 5.0,
+    "dif": -3
+   },
+   "millor": {
+    "quintet": "C.SAMSON / D.BERMEJO / E.RONSIEK / M.GAKDENG / P.SALINAS",
+    "minuts": 5.0,
+    "dif": -3
+   },
+   "pitjor": {
+    "quintet": "C.SAMSON / D.BERMEJO / E.RONSIEK / M.GAKDENG / P.SALINAS",
+    "minuts": 5.0,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2522868,
+   "equip": "SPAR GIRONA",
+   "mes_usat": {
+    "quintet": "C.GUERRERO / I.MARTIN / M.CONNER / Q.CASAS / U.ONYIAH",
+    "minuts": 5.9,
+    "dif": 15
+   },
+   "millor": {
+    "quintet": "C.GUERRERO / I.MARTIN / M.CONNER / Q.CASAS / U.ONYIAH",
+    "minuts": 5.9,
+    "dif": 15
+   },
+   "pitjor": {
+    "quintet": "A.MERCERON / J.CAMILION / K.BELL / Q.CASAS / T.SENYUREK",
+    "minuts": 5.0,
+    "dif": -4
+   }
+  },
+  {
+   "id": 2522869,
+   "equip": "MEINS AVENIDA",
+   "mes_usat": {
+    "quintet": "C.SORIANO / E.JOHANSSON / M.CANELLA / R.MIKULASIKOVA / S.MAWULI",
+    "minuts": 5.4,
+    "dif": -2
+   },
+   "millor": {
+    "quintet": "C.SORIANO / E.JOHANSSON / M.CANELLA / R.MIKULASIKOVA / S.MAWULI",
+    "minuts": 5.4,
+    "dif": -2
+   },
+   "pitjor": {
+    "quintet": "C.SORIANO / E.JOHANSSON / M.CANELLA / R.MIKULASIKOVA / S.MAWULI",
+    "minuts": 5.4,
+    "dif": -2
+   }
+  },
+  {
+   "id": 2522869,
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "mes_usat": {
+    "quintet": "A.TORRENS / B.MILLAN / G.DEMBELE / K.ALEXANDER / K.HOLM",
+    "minuts": 8.2,
+    "dif": 8
+   },
+   "millor": {
+    "quintet": "A.TORRENS / B.MILLAN / G.DEMBELE / K.ALEXANDER / K.HOLM",
+    "minuts": 8.2,
+    "dif": 8
+   },
+   "pitjor": {
+    "quintet": "I.JUNIO / M.ARROJO / M.GREEN / S.KONE / Y.EJIM",
+    "minuts": 4.3,
+    "dif": 7
+   }
+  },
+  {
+   "id": 2522870,
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "mes_usat": {
+    "quintet": "A.OLAETA / A.SALVADORES / A.VONLEH / S.GALANOPOULOS / S.RIDARD",
+    "minuts": 13.8,
+    "dif": -6
+   },
+   "millor": {
+    "quintet": "A.OLAETA / A.SALVADORES / A.VONLEH / J.BROWN / S.RIDARD",
+    "minuts": 4.6,
+    "dif": 2
+   },
+   "pitjor": {
+    "quintet": "A.OLAETA / A.SALVADORES / A.VONLEH / S.GALANOPOULOS / S.RIDARD",
+    "minuts": 13.8,
+    "dif": -6
+   }
+  },
+  {
+   "id": 2522870,
+   "equip": "IMPULSO 360 ESTEPONA",
+   "mes_usat": {
+    "quintet": "L.HOWARD / L.RODRIGUEZ / L.WESTERIK / M.GRETTER / U.DIALLO",
+    "minuts": 9.4,
+    "dif": 4
+   },
+   "millor": {
+    "quintet": "L.HOWARD / L.RODRIGUEZ / L.WESTERIK / M.GRETTER / U.DIALLO",
+    "minuts": 9.4,
+    "dif": 4
+   },
+   "pitjor": {
+    "quintet": "L.HOWARD / L.RODRIGUEZ / M.GRETTER / M.ORTEGA / T.MOORE",
+    "minuts": 4.2,
+    "dif": -9
+   }
+  }
+ ],
+ "classificacio": [
+  {
+   "equip": "AZULMARINO MALLORCA PALMA",
+   "V": 11,
+   "D": 1
+  },
+  {
+   "equip": "CASADEMONT ZARAGOZA",
+   "V": 11,
+   "D": 1
+  },
+  {
+   "equip": "VALENCIA B.C.",
+   "V": 11,
+   "D": 1
+  },
+  {
+   "equip": "HOZONO GLOBAL JAIRIS",
+   "V": 10,
+   "D": 2
+  },
+  {
+   "equip": "BAXI FERROL",
+   "V": 7,
+   "D": 5
+  },
+  {
+   "equip": "MIRAI EUSKOTREN",
+   "V": 7,
+   "D": 5
+  },
+  {
+   "equip": "CADI LA SEU",
+   "V": 6,
+   "D": 6
+  },
+  {
+   "equip": "IMPULSO 360 ESTEPONA",
+   "V": 6,
+   "D": 6
+  },
+  {
+   "equip": "INVERSUS GERNIKA BIZKAIA",
+   "V": 6,
+   "D": 6
+  },
+  {
+   "equip": "INNOVA-TSN LEGANÉS",
+   "V": 5,
+   "D": 7
+  },
+  {
+   "equip": "MEINS AVENIDA",
+   "V": 5,
+   "D": 7
+  },
+  {
+   "equip": "SPAR GIRONA",
+   "V": 5,
+   "D": 7
+  },
+  {
+   "equip": "MOVISTAR ESTUDIANTES",
+   "V": 3,
+   "D": 9
+  },
+  {
+   "equip": "CELTA FEMXA ZORKA",
+   "V": 1,
+   "D": 11
+  },
+  {
+   "equip": "DURÁN MAQUINARIA ENSINO",
+   "V": 1,
+   "D": 11
+  },
+  {
+   "equip": "KUTXABANK ARASKI",
+   "V": 1,
+   "D": 11
+  }
+ ],
+ "avis": [
+  "2522863: el play-by-play no quadra amb l'acta; ratxes i quintets no s'han calculat"
+ ]
+}

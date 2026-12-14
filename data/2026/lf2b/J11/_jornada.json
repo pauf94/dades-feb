@@ -53,129 +53,130 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-12-10T20:42:22.563093+00:00",
+ "generated": "2026-12-14T22:07:24.862701+00:00",
  "games": [
   {
    "id": 2524949,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "KINES IBAIZABAL GDKO",
+    "BASKET ALMEDA"
+   ],
+   "score": [
+    58,
+    47
+   ],
+   "error": null,
    "date": "13/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "KINES IBAIZABAL GDKO - BASKET ALMEDA *-* 13/12/2026 12:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524950,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "XEREZ CLUB DEPORTIVO",
+    "LUCENTUM ALICANTE"
+   ],
+   "score": [
+    67,
+    70
+   ],
+   "error": null,
    "date": "13/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "XEREZ CLUB DEPORTIVO - LUCENTUM ALICANTE *-* 13/12/2026 13:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524951,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "SMARTLOG OINTXE",
+    "DISHELEC 65 VILADECANS"
+   ],
+   "score": [
+    78,
+    64
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "SMARTLOG OINTXE - DISHELEC 65 VILADECANS *-* 12/12/2026 18:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524952,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "STADIUM CASABLANCA-PATATAS GÓMEZ",
+    "MANRESA CBF A"
+   ],
+   "score": [
+    56,
+    64
+   ],
+   "error": null,
    "date": "13/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "STADIUM CASABLANCA-PATATAS GÓMEZ - MANRESA CBF A *-* 13/12/2026 12:45"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [
+    "N. FERNANDEZ AZNAR 7/1"
+   ],
+   "shot_orphans": []
   },
   {
    "id": 2524953,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "HORBISA SPIRIT AUSARTA BARAKALDO",
+    "BALONCESTO CLARET BENIMACLET"
+   ],
+   "score": [
+    54,
+    63
+   ],
+   "error": null,
    "date": "13/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "HORBISA SPIRIT AUSARTA BARAKALDO - BALONCESTO CLARET BENIMACLET *-* 13/12/2026 12:15"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524954,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "TGN BASQUET A",
+    "SEGLE XXI"
+   ],
+   "score": [
+    61,
+    66
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "TGN BASQUET A - SEGLE XXI *-* 12/12/2026 18:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524955,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "GEIEG PACISA",
+    "ROMAKURUMA U.E.MATARÓ"
+   ],
+   "score": [
+    59,
+    56
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "GEIEG PACISA - ROMAKURUMA U.E.MATARÓ *-* 12/12/2026 17:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   }
  ],
- "pendents": [
-  {
-   "id": 2524949,
-   "date": "13/12/2026",
-   "fila": "KINES IBAIZABAL GDKO - BASKET ALMEDA *-* 13/12/2026 12:30"
-  },
-  {
-   "id": 2524950,
-   "date": "13/12/2026",
-   "fila": "XEREZ CLUB DEPORTIVO - LUCENTUM ALICANTE *-* 13/12/2026 13:30"
-  },
-  {
-   "id": 2524951,
-   "date": "12/12/2026",
-   "fila": "SMARTLOG OINTXE - DISHELEC 65 VILADECANS *-* 12/12/2026 18:00"
-  },
-  {
-   "id": 2524952,
-   "date": "13/12/2026",
-   "fila": "STADIUM CASABLANCA-PATATAS GÓMEZ - MANRESA CBF A *-* 13/12/2026 12:45"
-  },
-  {
-   "id": 2524953,
-   "date": "13/12/2026",
-   "fila": "HORBISA SPIRIT AUSARTA BARAKALDO - BALONCESTO CLARET BENIMACLET *-* 13/12/2026 12:15"
-  },
-  {
-   "id": 2524954,
-   "date": "12/12/2026",
-   "fila": "TGN BASQUET A - SEGLE XXI *-* 12/12/2026 18:00"
-  },
-  {
-   "id": 2524955,
-   "date": "12/12/2026",
-   "fila": "GEIEG PACISA - ROMAKURUMA U.E.MATARÓ *-* 12/12/2026 17:00"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }

@@ -1,0 +1,205 @@
+{
+ "comp": "lf",
+ "season": 2026,
+ "fase": "Liga Regular Único",
+ "jornada": 12,
+ "jornada_text": "Jornada 12(13/12/2026)",
+ "dates": {
+  "1": "2026-10-03",
+  "2": "2026-10-09",
+  "3": "2026-10-11",
+  "4": "2026-10-17",
+  "5": "2026-10-24",
+  "6": "2026-10-31",
+  "7": "2026-11-06",
+  "8": "2026-11-22",
+  "9": "2026-11-28",
+  "10": "2026-12-05",
+  "11": "2026-12-09",
+  "12": "2026-12-13",
+  "13": "2026-12-19",
+  "14": "2026-12-22",
+  "15": "2026-12-29",
+  "16": "2027-01-03",
+  "17": "2027-01-09",
+  "18": "2027-01-16",
+  "19": "2027-01-23",
+  "20": "2027-01-30",
+  "21": "2027-02-05",
+  "22": "2027-02-21",
+  "23": "2027-02-27",
+  "24": "2027-03-06",
+  "25": "2027-03-13",
+  "26": "2027-03-17",
+  "27": "2027-03-20",
+  "28": "2027-04-03",
+  "29": "2027-04-11",
+  "30": "2027-04-21"
+ },
+ "altres_jornades": [
+  2522871,
+  2522872,
+  2522873,
+  2522874,
+  2522875,
+  2522876,
+  2522877,
+  2522878
+ ],
+ "data": "13/12/2026",
+ "ids": [
+  2522863,
+  2522864,
+  2522865,
+  2522866,
+  2522867,
+  2522868,
+  2522869,
+  2522870
+ ],
+ "desplacats": [],
+ "ids_method": 3,
+ "generated": "2026-12-14T21:59:55.253737+00:00",
+ "games": [
+  {
+   "id": 2522863,
+   "teams": [
+    "KUTXABANK ARASKI",
+    "VALENCIA B.C."
+   ],
+   "score": [
+    58,
+    98
+   ],
+   "error": null,
+   "date": "13/12/2026",
+   "pbp_ok": false,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
+  },
+  {
+   "id": 2522864,
+   "teams": [
+    "BAXI FERROL",
+    "DURÁN MAQUINARIA ENSINO"
+   ],
+   "score": [
+    72,
+    59
+   ],
+   "error": null,
+   "date": "13/12/2026",
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
+  },
+  {
+   "id": 2522865,
+   "teams": [
+    "MIRAI EUSKOTREN",
+    "HOZONO GLOBAL JAIRIS"
+   ],
+   "score": [
+    62,
+    71
+   ],
+   "error": null,
+   "date": "13/12/2026",
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
+  },
+  {
+   "id": 2522866,
+   "teams": [
+    "CADI LA SEU",
+    "CASADEMONT ZARAGOZA"
+   ],
+   "score": [
+    51,
+    63
+   ],
+   "error": null,
+   "date": "13/12/2026",
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
+  },
+  {
+   "id": 2522867,
+   "teams": [
+    "INNOVA-TSN LEGANÉS",
+    "MOVISTAR ESTUDIANTES"
+   ],
+   "score": [
+    86,
+    70
+   ],
+   "error": null,
+   "date": "12/12/2026",
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
+  },
+  {
+   "id": 2522868,
+   "teams": [
+    "CELTA FEMXA ZORKA",
+    "SPAR GIRONA"
+   ],
+   "score": [
+    71,
+    101
+   ],
+   "error": null,
+   "date": "13/12/2026",
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
+  },
+  {
+   "id": 2522869,
+   "teams": [
+    "MEINS AVENIDA",
+    "AZULMARINO MALLORCA PALMA"
+   ],
+   "score": [
+    62,
+    91
+   ],
+   "error": null,
+   "date": "13/12/2026",
+   "pbp_ok": true,
+   "shots_ok": false,
+   "shot_mismatch": [
+    "K. ALEXANDER 4/5"
+   ],
+   "shot_orphans": []
+  },
+  {
+   "id": 2522870,
+   "teams": [
+    "INVERSUS GERNIKA BIZKAIA",
+    "IMPULSO 360 ESTEPONA"
+   ],
+   "score": [
+    85,
+    68
+   ],
+   "error": null,
+   "date": "13/12/2026",
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
+  }
+ ],
+ "pendents": [],
+ "completa": true
+}

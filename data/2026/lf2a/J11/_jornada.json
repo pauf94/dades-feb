@@ -53,129 +53,130 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-12-10T20:40:58.609568+00:00",
+ "generated": "2026-12-14T22:04:23.260390+00:00",
  "games": [
   {
    "id": 2524767,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "CB ISLA BONITA SANO SANO CATERING",
+    "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO"
+   ],
+   "score": [
+    71,
+    54
+   ],
+   "error": null,
    "date": "13/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "CB ISLA BONITA SANO SANO CATERING - MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO *-* 13/12/2026 14:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524768,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "CB POZUELO",
+    "C.B. LAS ROZAS"
+   ],
+   "score": [
+    32,
+    69
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "CB POZUELO - C.B. LAS ROZAS *-* 12/12/2026 18:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524769,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "ACEITES ABRIL ADBA SANFER",
+    "MARISCOS ANTÓN CORTEGADA"
+   ],
+   "score": [
+    77,
+    66
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "ACEITES ABRIL ADBA SANFER - MARISCOS ANTÓN CORTEGADA *-* 12/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524770,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "SPAR GRAN CANARIA",
+    "SIROKO GIJON BASKETBALL"
+   ],
+   "score": [
+    73,
+    80
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "SPAR GRAN CANARIA - SIROKO GIJON BASKETBALL *-* 12/12/2026 20:00"
+   "pbp_ok": false,
+   "shots_ok": false,
+   "shot_mismatch": [
+    "S. HAMIDI SHEVELEVA 7/8"
+   ],
+   "shot_orphans": []
   },
   {
    "id": 2524771,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "DPES-SUMIALKI CB CIUDAD DE MOSTOLES",
+    "SERNOVA RENOVABLES REAL CANOE"
+   ],
+   "score": [
+    51,
+    68
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES - SERNOVA RENOVABLES REAL CANOE *-* 12/12/2026 18:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524772,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "CESUR DISTRITO OLIMPICO",
+    "GRUPO INTERBUS ALCOBENDAS"
+   ],
+   "score": [
+    62,
+    71
+   ],
+   "error": null,
    "date": "12/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "CESUR DISTRITO OLIMPICO - GRUPO INTERBUS ALCOBENDAS *-* 12/12/2026 18:45"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524773,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "HIERROS DÍAZ EXTREMADURA MIRALVALLE",
+    "EL COCHINILLO SEGOVIANO SL"
+   ],
+   "score": [
+    75,
+    73
+   ],
+   "error": null,
    "date": "13/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "HIERROS DÍAZ EXTREMADURA MIRALVALLE - EL COCHINILLO SEGOVIANO SL *-* 13/12/2026 12:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   }
  ],
- "pendents": [
-  {
-   "id": 2524767,
-   "date": "13/12/2026",
-   "fila": "CB ISLA BONITA SANO SANO CATERING - MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO *-* 13/12/2026 14:00"
-  },
-  {
-   "id": 2524768,
-   "date": "12/12/2026",
-   "fila": "CB POZUELO - C.B. LAS ROZAS *-* 12/12/2026 18:30"
-  },
-  {
-   "id": 2524769,
-   "date": "12/12/2026",
-   "fila": "ACEITES ABRIL ADBA SANFER - MARISCOS ANTÓN CORTEGADA *-* 12/12/2026 20:00"
-  },
-  {
-   "id": 2524770,
-   "date": "12/12/2026",
-   "fila": "SPAR GRAN CANARIA - SIROKO GIJON BASKETBALL *-* 12/12/2026 20:00"
-  },
-  {
-   "id": 2524771,
-   "date": "12/12/2026",
-   "fila": "DPES-SUMIALKI CB CIUDAD DE MOSTOLES - SERNOVA RENOVABLES REAL CANOE *-* 12/12/2026 18:30"
-  },
-  {
-   "id": 2524772,
-   "date": "12/12/2026",
-   "fila": "CESUR DISTRITO OLIMPICO - GRUPO INTERBUS ALCOBENDAS *-* 12/12/2026 18:45"
-  },
-  {
-   "id": 2524773,
-   "date": "13/12/2026",
-   "fila": "HIERROS DÍAZ EXTREMADURA MIRALVALLE - EL COCHINILLO SEGOVIANO SL *-* 13/12/2026 12:30"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }
