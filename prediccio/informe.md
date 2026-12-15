@@ -23,7 +23,7 @@ Què aporta cada factor (log-loss traient-lo; si puja, el factor ajuda):
 - Model original (sense distància ni context de jugada): 0.6397
 - Sense rival: 0.6283
 - Sense moment: 0.6279
-- Sense jugadora: 0.6291
+- Sense jugadora: 0.6290
 - Sense distància exacta: 0.6332
 - Sense segona oportunitat: 0.6285
 - Sense temps de possessió: 0.6283
