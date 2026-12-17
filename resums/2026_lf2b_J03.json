@@ -711,9 +711,9 @@
    "pm": 14,
    "doble_doble": true,
    "TS": 0.727,
-   "VAL_mitjana": 6,
-   "z": null,
-   "partits_previs": 1
+   "VAL_mitjana": 10.5,
+   "z": 1.65,
+   "partits_previs": 2
   },
   {
    "id": 2524898,
@@ -811,9 +811,9 @@
    "pm": -2,
    "doble_doble": false,
    "TS": 0.444,
-   "VAL_mitjana": 13,
-   "z": null,
-   "partits_previs": 1
+   "VAL_mitjana": 12,
+   "z": 4.24,
+   "partits_previs": 2
   },
   {
    "id": 2524897,
@@ -851,9 +851,9 @@
    "pm": 17,
    "doble_doble": false,
    "TS": 0.751,
-   "VAL_mitjana": -4,
-   "z": null,
-   "partits_previs": 1
+   "VAL_mitjana": -0.5,
+   "z": 3.54,
+   "partits_previs": 2
   },
   {
    "id": 2524897,
@@ -1252,9 +1252,19 @@
  ],
  "classificacio": [
   {
+   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "V": 3,
+   "D": 0
+  },
+  {
    "equip": "SMARTLOG OINTXE",
    "V": 3,
    "D": 0
+  },
+  {
+   "equip": "GEIEG PACISA",
+   "V": 2,
+   "D": 1
   },
   {
    "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
@@ -1267,11 +1277,6 @@
    "D": 1
   },
   {
-   "equip": "ROMAKURUMA U.E.MATARÓ",
-   "V": 2,
-   "D": 0
-  },
-  {
    "equip": "XEREZ CLUB DEPORTIVO",
    "V": 2,
    "D": 1
@@ -1279,7 +1284,7 @@
   {
    "equip": "BALONCESTO CLARET BENIMACLET",
    "V": 1,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "BASKET ALMEDA",
@@ -1292,28 +1297,23 @@
    "D": 2
   },
   {
-   "equip": "GEIEG PACISA",
-   "V": 1,
-   "D": 1
-  },
-  {
-   "equip": "MANRESA CBF A",
-   "V": 1,
-   "D": 1
-  },
-  {
-   "equip": "SEGLE XXI",
-   "V": 1,
-   "D": 1
-  },
-  {
-   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "equip": "KINES IBAIZABAL GDKO",
    "V": 1,
    "D": 2
   },
   {
-   "equip": "KINES IBAIZABAL GDKO",
-   "V": 0,
+   "equip": "MANRESA CBF A",
+   "V": 1,
+   "D": 2
+  },
+  {
+   "equip": "SEGLE XXI",
+   "V": 1,
+   "D": 2
+  },
+  {
+   "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "V": 1,
    "D": 2
   },
   {

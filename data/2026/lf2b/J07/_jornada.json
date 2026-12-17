@@ -55,7 +55,7 @@
   2524927
  ],
  "ids_method": 3,
- "generated": "2026-12-16T15:45:38.761828+00:00",
+ "generated": "2026-12-17T11:34:19.496801+00:00",
  "games": [
   {
    "id": 2524921,
@@ -143,17 +143,22 @@
   },
   {
    "id": 2524927,
-   "error": "sense_acta",
+   "teams": [
+    "HORBISA SPIRIT AUSARTA BARAKALDO",
+    "TGN BASQUET A"
+   ],
+   "score": [
+    83,
+    77
+   ],
+   "error": null,
    "date": "16/12/2026",
-   "fila": "HORBISA SPIRIT AUSARTA BARAKALDO - TGN BASQUET A *-* 16/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   }
  ],
- "pendents": [
-  {
-   "id": 2524927,
-   "date": "16/12/2026",
-   "fila": "HORBISA SPIRIT AUSARTA BARAKALDO - TGN BASQUET A *-* 16/12/2026 20:00"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }

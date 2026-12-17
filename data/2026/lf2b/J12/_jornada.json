@@ -1,0 +1,181 @@
+{
+ "comp": "lf2b",
+ "season": 2026,
+ "fase": "Liga Regular \"B\"",
+ "jornada": 12,
+ "jornada_text": "Jornada 12(19/12/2026)",
+ "dates": {
+  "1": "2026-10-03",
+  "2": "2026-10-10",
+  "3": "2026-10-17",
+  "4": "2026-10-24",
+  "5": "2026-10-31",
+  "6": "2026-11-07",
+  "7": "2026-11-14",
+  "8": "2026-11-21",
+  "9": "2026-11-28",
+  "10": "2026-12-05",
+  "11": "2026-12-12",
+  "12": "2026-12-19",
+  "13": "2027-01-09",
+  "14": "2027-01-16",
+  "15": "2027-01-23",
+  "16": "2027-01-30",
+  "17": "2027-02-06",
+  "18": "2027-02-13",
+  "19": "2027-02-20",
+  "20": "2027-02-27",
+  "21": "2027-03-06",
+  "22": "2027-03-13",
+  "23": "2027-03-20",
+  "24": "2027-04-03",
+  "25": "2027-04-10",
+  "26": "2027-04-17"
+ },
+ "altres_jornades": [
+  2524963,
+  2524964,
+  2524965,
+  2524966,
+  2524967,
+  2524968,
+  2524969
+ ],
+ "data": "19/12/2026",
+ "ids": [
+  2524956,
+  2524957,
+  2524958,
+  2524959,
+  2524960,
+  2524961,
+  2524962
+ ],
+ "desplacats": [],
+ "ids_method": 3,
+ "generated": "2026-12-17T11:34:31.628193+00:00",
+ "games": [
+  {
+   "id": 2524956,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "20/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "KINES IBAIZABAL GDKO - ROMAKURUMA U.E.MATARÓ *-* 20/12/2026 12:30"
+  },
+  {
+   "id": 2524957,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "SEGLE XXI - GEIEG PACISA *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524958,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "BALONCESTO CLARET BENIMACLET - TGN BASQUET A *-* 19/12/2026 17:30"
+  },
+  {
+   "id": 2524959,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "MANRESA CBF A - HORBISA SPIRIT AUSARTA BARAKALDO *-* 19/12/2026 16:45"
+  },
+  {
+   "id": 2524960,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "DISHELEC 65 VILADECANS - STADIUM CASABLANCA-PATATAS GÓMEZ *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524961,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "20/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "LUCENTUM ALICANTE - SMARTLOG OINTXE *-* 20/12/2026 16:00"
+  },
+  {
+   "id": 2524962,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "BASKET ALMEDA - XEREZ CLUB DEPORTIVO *-* 19/12/2026 16:00"
+  }
+ ],
+ "pendents": [
+  {
+   "id": 2524956,
+   "date": "20/12/2026",
+   "fila": "KINES IBAIZABAL GDKO - ROMAKURUMA U.E.MATARÓ *-* 20/12/2026 12:30"
+  },
+  {
+   "id": 2524957,
+   "date": "19/12/2026",
+   "fila": "SEGLE XXI - GEIEG PACISA *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524958,
+   "date": "19/12/2026",
+   "fila": "BALONCESTO CLARET BENIMACLET - TGN BASQUET A *-* 19/12/2026 17:30"
+  },
+  {
+   "id": 2524959,
+   "date": "19/12/2026",
+   "fila": "MANRESA CBF A - HORBISA SPIRIT AUSARTA BARAKALDO *-* 19/12/2026 16:45"
+  },
+  {
+   "id": 2524960,
+   "date": "19/12/2026",
+   "fila": "DISHELEC 65 VILADECANS - STADIUM CASABLANCA-PATATAS GÓMEZ *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524961,
+   "date": "20/12/2026",
+   "fila": "LUCENTUM ALICANTE - SMARTLOG OINTXE *-* 20/12/2026 16:00"
+  },
+  {
+   "id": 2524962,
+   "date": "19/12/2026",
+   "fila": "BASKET ALMEDA - XEREZ CLUB DEPORTIVO *-* 19/12/2026 16:00"
+  }
+ ],
+ "completa": false
+}

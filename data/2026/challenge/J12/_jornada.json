@@ -1,0 +1,204 @@
+{
+ "comp": "challenge",
+ "season": 2026,
+ "fase": "Liga Regular Único",
+ "jornada": 12,
+ "jornada_text": "Jornada 12(19/12/2026)",
+ "dates": {
+  "1": "2026-10-03",
+  "2": "2026-10-10",
+  "3": "2026-10-17",
+  "4": "2026-10-24",
+  "5": "2026-10-31",
+  "6": "2026-11-06",
+  "7": "2026-11-21",
+  "8": "2026-11-28",
+  "9": "2026-12-05",
+  "10": "2026-12-08",
+  "11": "2026-12-12",
+  "12": "2026-12-19",
+  "13": "2026-12-29",
+  "14": "2027-01-02",
+  "15": "2027-01-09",
+  "16": "2027-01-16",
+  "17": "2027-01-23",
+  "18": "2027-01-30",
+  "19": "2027-02-05",
+  "20": "2027-02-20",
+  "21": "2027-02-27",
+  "22": "2027-03-06",
+  "23": "2027-03-13",
+  "24": "2027-03-20",
+  "25": "2027-03-27",
+  "26": "2027-03-31",
+  "27": "2027-04-03",
+  "28": "2027-04-10",
+  "29": "2027-04-17",
+  "30": "2027-04-24"
+ },
+ "altres_jornades": [
+  2524551,
+  2524552,
+  2524553,
+  2524554,
+  2524555,
+  2524556,
+  2524557,
+  2524558
+ ],
+ "data": "19/12/2026",
+ "ids": [
+  2524543,
+  2524544,
+  2524545,
+  2524546,
+  2524547,
+  2524548,
+  2524549,
+  2524550
+ ],
+ "desplacats": [],
+ "ids_method": 3,
+ "generated": "2026-12-17T11:30:30.311637+00:00",
+ "games": [
+  {
+   "id": 2524543,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "20/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "CLUB JOVENTUT BADALONA - BOSONIT UNIBASKET *-* 20/12/2026 12:30"
+  },
+  {
+   "id": 2524544,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "C.B. AL-QAZERES EXTREMADURA - FUSTECMA NBF CASTELLÓ *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524545,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "SPARKING TRUTH MARISTAS - MCR LIMA-HORTA BARCELONA *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524546,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "DOMUSA TEKNIK ISB - SEVILLA CAJASOL GARDENSTORE BALONCESTO *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524547,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "SPAR GRAN CANARIA - MIPELLETYMAS B.F. LEON *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524548,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "VALENCIA BASKET - OSES CONSTRUCCION *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524549,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "RECOLETAS ZAMORA - UNICAJA MIJAS *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524550,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "MELILLA CIUDAD DEL DEPORTE LA SALLE - LA LAGUNA TOYOTA ADAREVA *-* 19/12/2026 20:00"
+  }
+ ],
+ "pendents": [
+  {
+   "id": 2524543,
+   "date": "20/12/2026",
+   "fila": "CLUB JOVENTUT BADALONA - BOSONIT UNIBASKET *-* 20/12/2026 12:30"
+  },
+  {
+   "id": 2524544,
+   "date": "19/12/2026",
+   "fila": "C.B. AL-QAZERES EXTREMADURA - FUSTECMA NBF CASTELLÓ *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524545,
+   "date": "19/12/2026",
+   "fila": "SPARKING TRUTH MARISTAS - MCR LIMA-HORTA BARCELONA *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524546,
+   "date": "19/12/2026",
+   "fila": "DOMUSA TEKNIK ISB - SEVILLA CAJASOL GARDENSTORE BALONCESTO *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524547,
+   "date": "19/12/2026",
+   "fila": "SPAR GRAN CANARIA - MIPELLETYMAS B.F. LEON *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524548,
+   "date": "19/12/2026",
+   "fila": "VALENCIA BASKET - OSES CONSTRUCCION *-* 19/12/2026 18:00"
+  },
+  {
+   "id": 2524549,
+   "date": "19/12/2026",
+   "fila": "RECOLETAS ZAMORA - UNICAJA MIJAS *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524550,
+   "date": "19/12/2026",
+   "fila": "MELILLA CIUDAD DEL DEPORTE LA SALLE - LA LAGUNA TOYOTA ADAREVA *-* 19/12/2026 20:00"
+  }
+ ],
+ "completa": false
+}

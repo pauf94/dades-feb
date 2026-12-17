@@ -657,9 +657,9 @@
    "pm": 9,
    "doble_doble": true,
    "TS": 0.481,
-   "VAL_mitjana": 14.5,
-   "z": 1.61,
-   "partits_previs": 2
+   "VAL_mitjana": 17,
+   "z": 1.43,
+   "partits_previs": 3
   },
   {
    "id": 2524901,
@@ -697,9 +697,9 @@
    "pm": 29,
    "doble_doble": false,
    "TS": 0.426,
-   "VAL_mitjana": 10,
-   "z": 1.41,
-   "partits_previs": 2
+   "VAL_mitjana": 16.33,
+   "z": 0.59,
+   "partits_previs": 3
   },
   {
    "id": 2524906,
@@ -717,9 +717,9 @@
    "pm": -4,
    "doble_doble": true,
    "TS": 0.85,
-   "VAL_mitjana": 13.5,
-   "z": 0.71,
-   "partits_previs": 2
+   "VAL_mitjana": 14,
+   "z": 0.93,
+   "partits_previs": 3
   },
   {
    "id": 2524900,
@@ -757,9 +757,9 @@
    "pm": 0,
    "doble_doble": false,
    "TS": 0.517,
-   "VAL_mitjana": 9,
-   "z": 3.89,
-   "partits_previs": 2
+   "VAL_mitjana": 12.33,
+   "z": 1.25,
+   "partits_previs": 3
   },
   {
    "id": 2524906,
@@ -777,9 +777,9 @@
    "pm": 4,
    "doble_doble": false,
    "TS": 0.588,
-   "VAL_mitjana": 8,
-   "z": 1.06,
-   "partits_previs": 2
+   "VAL_mitjana": 8.33,
+   "z": 1.45,
+   "partits_previs": 3
   },
   {
    "id": 2524906,
@@ -797,9 +797,9 @@
    "pm": -4,
    "doble_doble": false,
    "TS": 0.381,
-   "VAL_mitjana": 8,
-   "z": 1.7,
-   "partits_previs": 2
+   "VAL_mitjana": 11.67,
+   "z": 1.03,
+   "partits_previs": 3
   },
   {
    "id": 2524902,
@@ -837,9 +837,9 @@
    "pm": 7,
    "doble_doble": false,
    "TS": 0.705,
-   "VAL_mitjana": 9.5,
-   "z": 1.52,
-   "partits_previs": 2
+   "VAL_mitjana": 9.67,
+   "z": 2.09,
+   "partits_previs": 3
   },
   {
    "id": 2524904,
@@ -877,9 +877,9 @@
    "pm": 6,
    "doble_doble": true,
    "TS": 0.342,
-   "VAL_mitjana": 7.5,
-   "z": 10.61,
-   "partits_previs": 2
+   "VAL_mitjana": 9.67,
+   "z": 1.41,
+   "partits_previs": 3
   }
  ],
  "finals_ajustats": [
@@ -911,7 +911,7 @@
    "clutch": {
     "minuts": 1.9,
     "parcial": "HORBISA SPIRIT AUSARTA BARAKALDO 5-0 SMARTLOG OINTXE",
-    "destacada": "C. CARRAL MAZA"
+    "destacada": "N. SOW"
    }
   },
   {
@@ -1213,12 +1213,22 @@
  ],
  "classificacio": [
   {
+   "equip": "GEIEG PACISA",
+   "V": 3,
+   "D": 1
+  },
+  {
    "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
    "V": 3,
    "D": 1
   },
   {
    "equip": "LUCENTUM ALICANTE",
+   "V": 3,
+   "D": 1
+  },
+  {
+   "equip": "ROMAKURUMA U.E.MATARÓ",
    "V": 3,
    "D": 1
   },
@@ -1233,24 +1243,14 @@
    "D": 1
   },
   {
-   "equip": "GEIEG PACISA",
-   "V": 2,
-   "D": 1
-  },
-  {
    "equip": "MANRESA CBF A",
    "V": 2,
-   "D": 1
-  },
-  {
-   "equip": "ROMAKURUMA U.E.MATARÓ",
-   "V": 2,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "SEGLE XXI",
    "V": 2,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
@@ -1260,7 +1260,7 @@
   {
    "equip": "BALONCESTO CLARET BENIMACLET",
    "V": 1,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "BASKET ALMEDA",
@@ -1274,7 +1274,7 @@
   },
   {
    "equip": "KINES IBAIZABAL GDKO",
-   "V": 0,
+   "V": 1,
    "D": 3
   },
   {

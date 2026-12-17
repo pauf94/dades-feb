@@ -420,6 +420,77 @@
      "net": -0.1952
     }
    ]
+  },
+  {
+   "id": 2524927,
+   "equips": [
+    "HORBISA SPIRIT AUSARTA BARAKALDO",
+    "TGN BASQUET A"
+   ],
+   "marcador": [
+    83,
+    77
+   ],
+   "data": "16/12/2026",
+   "parcials": [
+    "21/21",
+    "16/14",
+    "27/23",
+    "8/14",
+    "11/5"
+   ],
+   "metriques": [
+    {
+     "PF": 83,
+     "PR": 77,
+     "poss": 83.24,
+     "ritme": 82.68,
+     "OER": 0.9971,
+     "DER": 0.9377,
+     "eFG": 0.4416,
+     "eFG_riv": 0.4328,
+     "pRO": 0.3023,
+     "pRD": 0.75,
+     "pBP": 0.1201,
+     "pBP_riv": 0.1827,
+     "FTr": 0.2727,
+     "t3r": 0.4416,
+     "pT2": 0.4419,
+     "pT3": 0.2941,
+     "pTL": 0.7143,
+     "pAS": 0.5172,
+     "RO": 13,
+     "BP": 10,
+     "BR": 10,
+     "AS": 15,
+     "net": 0.0595
+    },
+    {
+     "PF": 77,
+     "PR": 83,
+     "poss": 82.12,
+     "ritme": 82.68,
+     "OER": 0.9377,
+     "DER": 0.9971,
+     "eFG": 0.4328,
+     "eFG_riv": 0.4416,
+     "pRO": 0.25,
+     "pRD": 0.6977,
+     "pBP": 0.1827,
+     "pBP_riv": 0.1201,
+     "FTr": 0.3433,
+     "t3r": 0.4179,
+     "pT2": 0.5128,
+     "pT3": 0.2143,
+     "pTL": 0.8261,
+     "pAS": 0.6538,
+     "RO": 10,
+     "BP": 15,
+     "BR": 6,
+     "AS": 17,
+     "net": -0.0595
+    }
+   ]
   }
  ],
  "desviacions": [
@@ -428,24 +499,16 @@
    "rival": "DISHELEC 65 VILADECANS",
    "metrica": "punts per possessió",
    "valor": 0.9773,
-   "mitjana": 0.8273,
-   "z": 2.98
+   "mitjana": 0.8182,
+   "z": 3.17
   },
   {
    "equip": "KINES IBAIZABAL GDKO",
    "rival": "DISHELEC 65 VILADECANS",
    "metrica": "%eFG",
    "valor": 0.4773,
-   "mitjana": 0.3868,
-   "z": 2.36
-  },
-  {
-   "equip": "KINES IBAIZABAL GDKO",
-   "rival": "DISHELEC 65 VILADECANS",
-   "metrica": "ritme",
-   "valor": 74.38,
-   "mitjana": 78.284,
-   "z": -1.99
+   "mitjana": 0.3929,
+   "z": 2.26
   },
   {
    "equip": "DISHELEC 65 VILADECANS",
@@ -484,16 +547,24 @@
    "rival": "LUCENTUM ALICANTE",
    "metrica": "punts per possessió",
    "valor": 0.9455,
-   "mitjana": 0.7203,
-   "z": 1.7
+   "mitjana": 0.7237,
+   "z": 1.87
   },
   {
    "equip": "MANRESA CBF A",
    "rival": "LUCENTUM ALICANTE",
    "metrica": "%eFG",
    "valor": 0.4825,
-   "mitjana": 0.3256,
-   "z": 2.31
+   "mitjana": 0.3344,
+   "z": 2.3
+  },
+  {
+   "equip": "MANRESA CBF A",
+   "rival": "LUCENTUM ALICANTE",
+   "metrica": "ritme",
+   "valor": 70.02,
+   "mitjana": 80.85,
+   "z": -1.53
   },
   {
    "equip": "BASKET ALMEDA",
@@ -516,16 +587,16 @@
    "rival": "BASKET ALMEDA",
    "metrica": "punts per possessió",
    "valor": 0.9905,
-   "mitjana": 0.8524,
-   "z": 1.67
+   "mitjana": 0.8521,
+   "z": 1.87
   },
   {
    "equip": "BALONCESTO CLARET BENIMACLET",
    "rival": "BASKET ALMEDA",
    "metrica": "% rebot ofensiu",
    "valor": 0.4375,
-   "mitjana": 0.2342,
-   "z": 2.88
+   "mitjana": 0.2357,
+   "z": 3.19
   },
   {
    "equip": "XEREZ CLUB DEPORTIVO",
@@ -540,24 +611,24 @@
    "rival": "XEREZ CLUB DEPORTIVO",
    "metrica": "%eFG",
    "valor": 0.5448,
-   "mitjana": 0.4132,
-   "z": 1.85
+   "mitjana": 0.3968,
+   "z": 1.97
   },
   {
    "equip": "SEGLE XXI",
    "rival": "XEREZ CLUB DEPORTIVO",
    "metrica": "ràtio de TL",
    "valor": 0.2836,
-   "mitjana": 0.1833,
-   "z": 1.69
+   "mitjana": 0.1733,
+   "z": 1.88
   },
   {
    "equip": "ROMAKURUMA U.E.MATARÓ",
    "rival": "SMARTLOG OINTXE",
    "metrica": "punts rebuts per possessió",
    "valor": 1.0588,
-   "mitjana": 0.7089,
-   "z": 2.18
+   "mitjana": 0.7325,
+   "z": 2.11
   },
   {
    "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
@@ -578,10 +649,42 @@
   {
    "equip": "GEIEG PACISA",
    "rival": "STADIUM CASABLANCA-PATATAS GÓMEZ",
+   "metrica": "%eFG",
+   "valor": 0.3468,
+   "mitjana": 0.4187,
+   "z": -1.52
+  },
+  {
+   "equip": "GEIEG PACISA",
+   "rival": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "metrica": "% pèrdues",
    "valor": 0.3349,
-   "mitjana": 0.2433,
-   "z": 1.91
+   "mitjana": 0.2554,
+   "z": 1.52
+  },
+  {
+   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "rival": "TGN BASQUET A",
+   "metrica": "% pèrdues",
+   "valor": 0.1201,
+   "mitjana": 0.2012,
+   "z": -2.4
+  },
+  {
+   "equip": "TGN BASQUET A",
+   "rival": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "metrica": "punts per possessió",
+   "valor": 0.9377,
+   "mitjana": 0.7808,
+   "z": 1.54
+  },
+  {
+   "equip": "TGN BASQUET A",
+   "rival": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "metrica": "ritme",
+   "valor": 82.68,
+   "mitjana": 75.29,
+   "z": 1.93
   }
  ],
  "sorpreses": [
@@ -631,6 +734,30 @@
    "marcador": "44-45 → 54-45",
    "quintet": "A.NDABUKIYE / E.LAGUNAS / I.RAMOS / I.RUBIO / M.CENIS",
    "quintet_rival": "C.CALVET / C.MORENTE / H.CONDOM / J.FERNANDEZ / R.CALVET",
+   "temps_mort": []
+  },
+  {
+   "id": 2524927,
+   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "punts": 10,
+   "de": "Q3 09:05",
+   "a": "Q3 07:32",
+   "marcador": "39-37 → 49-37",
+   "quintet": "A.PANAGIOTOPOULOU / C.CARRAL / E.RAVN / L.BERNARDO / R.KALAYDJIEV",
+   "quintet_rival": "A.FARELL / A.MAGRIÑA / A.TERRÓN / M.PICO / N.LEMONGANG",
+   "temps_mort": [
+    "Q3 08:23"
+   ]
+  },
+  {
+   "id": 2524927,
+   "equip": "TGN BASQUET A",
+   "punts": 10,
+   "de": "Q3 01:00",
+   "a": "Q4 08:52",
+   "marcador": "64-53 → 64-63",
+   "quintet": "A.FARELL / A.MAGRIÑA / A.SISNIEGA / E.GUILERA / N.LEMONGANG",
+   "quintet_rival": "A.BARNEDA / B.ANGUERA / I.TOMAS / J.RAZO / L.BERNARDO",
    "temps_mort": []
   },
   {
@@ -703,9 +830,29 @@
    "pm": 11,
    "doble_doble": false,
    "TS": 0.677,
-   "VAL_mitjana": 14,
-   "z": 1.85,
-   "partits_previs": 5
+   "VAL_mitjana": 13.67,
+   "z": 2.1,
+   "partits_previs": 6
+  },
+  {
+   "id": 2524927,
+   "equip": "TGN BASQUET A",
+   "jugadora": "A. MAGRIÑA GARCIA",
+   "min": 39.9,
+   "PT": 19,
+   "REB": 8,
+   "AS": 4,
+   "BP": 2,
+   "T2": "5/10",
+   "T3": "0/3",
+   "TL": "9/9",
+   "VAL": 28,
+   "pm": 0,
+   "doble_doble": false,
+   "TS": 0.56,
+   "VAL_mitjana": 11.67,
+   "z": 4.32,
+   "partits_previs": 6
   },
   {
    "id": 2524921,
@@ -723,9 +870,9 @@
    "pm": 7,
    "doble_doble": false,
    "TS": 0.85,
-   "VAL_mitjana": 7.5,
-   "z": 7.37,
-   "partits_previs": 4
+   "VAL_mitjana": 7.4,
+   "z": 8.51,
+   "partits_previs": 5
   },
   {
    "id": 2524925,
@@ -763,9 +910,9 @@
    "pm": 13,
    "doble_doble": false,
    "TS": 0.615,
-   "VAL_mitjana": 4.8,
-   "z": 5.67,
-   "partits_previs": 5
+   "VAL_mitjana": 5,
+   "z": 6.2,
+   "partits_previs": 6
   },
   {
    "id": 2524922,
@@ -783,9 +930,9 @@
    "pm": 17,
    "doble_doble": false,
    "TS": 0.618,
-   "VAL_mitjana": 13,
-   "z": 1.21,
-   "partits_previs": 5
+   "VAL_mitjana": 13.33,
+   "z": 1.31,
+   "partits_previs": 6
   },
   {
    "id": 2524926,
@@ -823,9 +970,49 @@
    "pm": 11,
    "doble_doble": false,
    "TS": 0.858,
-   "VAL_mitjana": 9.8,
-   "z": 2.07,
-   "partits_previs": 5
+   "VAL_mitjana": 8.33,
+   "z": 2.18,
+   "partits_previs": 6
+  },
+  {
+   "id": 2524927,
+   "equip": "TGN BASQUET A",
+   "jugadora": "N. LEMONGANG",
+   "min": 31.03,
+   "PT": 15,
+   "REB": 10,
+   "AS": 3,
+   "BP": 4,
+   "T2": "4/8",
+   "T3": "0/0",
+   "TL": "7/10",
+   "VAL": 23,
+   "pm": -1,
+   "doble_doble": true,
+   "TS": 0.605,
+   "VAL_mitjana": 3.33,
+   "z": 3.34,
+   "partits_previs": 6
+  },
+  {
+   "id": 2524927,
+   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "jugadora": "C. CARRAL MAZA",
+   "min": 33.1,
+   "PT": 17,
+   "REB": 5,
+   "AS": 1,
+   "BP": 2,
+   "T2": "3/9",
+   "T3": "1/3",
+   "TL": "8/8",
+   "VAL": 22,
+   "pm": 3,
+   "doble_doble": false,
+   "TS": 0.548,
+   "VAL_mitjana": 14.5,
+   "z": 0.8,
+   "partits_previs": 6
   },
   {
    "id": 2524922,
@@ -863,9 +1050,9 @@
    "pm": 2,
    "doble_doble": false,
    "TS": 1.0,
-   "VAL_mitjana": 11.2,
-   "z": 1.5,
-   "partits_previs": 5
+   "VAL_mitjana": 11.17,
+   "z": 1.68,
+   "partits_previs": 6
   },
   {
    "id": 2524926,
@@ -928,6 +1115,26 @@
    "partits_previs": 6
   },
   {
+   "id": 2524927,
+   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "jugadora": "I. TOMAS BONET",
+   "min": 20.63,
+   "PT": 9,
+   "REB": 6,
+   "AS": 3,
+   "BP": 1,
+   "T2": "4/7",
+   "T3": "0/1",
+   "TL": "1/2",
+   "VAL": 14,
+   "pm": 7,
+   "doble_doble": false,
+   "TS": 0.507,
+   "VAL_mitjana": 6.67,
+   "z": 2.61,
+   "partits_previs": 6
+  },
+  {
    "id": 2524921,
    "equip": "DISHELEC 65 VILADECANS",
    "jugadora": "M. VILAFRANCA RODRIGUEZ",
@@ -963,9 +1170,9 @@
    "pm": 17,
    "doble_doble": true,
    "TS": 0.519,
-   "VAL_mitjana": 2.6,
+   "VAL_mitjana": 1.67,
    "z": 2.63,
-   "partits_previs": 5
+   "partits_previs": 6
   },
   {
    "id": 2524921,
@@ -988,23 +1195,23 @@
    "partits_previs": 6
   },
   {
-   "id": 2524921,
-   "equip": "KINES IBAIZABAL GDKO",
-   "jugadora": "J. ROYALE SACRISTAN",
-   "min": 26.18,
-   "PT": 10,
-   "REB": 5,
-   "AS": 2,
+   "id": 2524925,
+   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "jugadora": "A. TALAVERON GARCIA",
+   "min": 12.12,
+   "PT": 6,
+   "REB": 4,
+   "AS": 0,
    "BP": 1,
-   "T2": "3/7",
-   "T3": "1/5",
+   "T2": "1/4",
+   "T3": "1/2",
    "TL": "1/2",
-   "VAL": 9,
-   "pm": 11,
+   "VAL": 2,
+   "pm": 2,
    "doble_doble": false,
-   "TS": 0.388,
-   "VAL_mitjana": 17,
-   "z": -2.0,
+   "TS": 0.436,
+   "VAL_mitjana": 7.2,
+   "z": -2.91,
    "partits_previs": 5
   },
   {
@@ -1023,9 +1230,9 @@
    "pm": -8,
    "doble_doble": false,
    "TS": 0.145,
-   "VAL_mitjana": 11.8,
-   "z": -2.53,
-   "partits_previs": 5
+   "VAL_mitjana": 11.5,
+   "z": -2.72,
+   "partits_previs": 6
   },
   {
    "id": 2524926,
@@ -1043,12 +1250,51 @@
    "pm": -3,
    "doble_doble": false,
    "TS": 0.286,
-   "VAL_mitjana": 7.6,
-   "z": -2.4,
+   "VAL_mitjana": 6.83,
+   "z": -2.11,
+   "partits_previs": 6
+  },
+  {
+   "id": 2524926,
+   "equip": "GEIEG PACISA",
+   "jugadora": "C. MORENTE LOPEZ",
+   "min": 16.4,
+   "PT": 2,
+   "REB": 1,
+   "AS": 0,
+   "BP": 2,
+   "T2": "1/3",
+   "T3": "0/1",
+   "TL": "0/0",
+   "VAL": -4,
+   "pm": -16,
+   "doble_doble": false,
+   "TS": 0.25,
+   "VAL_mitjana": 0.6,
+   "z": -3.03,
    "partits_previs": 5
   }
  ],
- "finals_ajustats": [],
+ "finals_ajustats": [
+  {
+   "id": 2524927,
+   "equips": [
+    "HORBISA SPIRIT AUSARTA BARAKALDO",
+    "TGN BASQUET A"
+   ],
+   "marcador": [
+    83,
+    77
+   ],
+   "marge_a_5_min": 5,
+   "marge_minim": 0,
+   "clutch": {
+    "minuts": 9.5,
+    "parcial": "HORBISA SPIRIT AUSARTA BARAKALDO 13-12 TGN BASQUET A",
+    "destacada": "N. LEMONGANG"
+   }
+  }
+ ],
  "quintets": [
   {
    "id": 2524921,
@@ -1277,17 +1523,55 @@
     "minuts": 4.4,
     "dif": -4
    }
+  },
+  {
+   "id": 2524927,
+   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "mes_usat": {
+    "quintet": "A.PANAGIOTOPOULOU / C.CARRAL / E.RAVN / L.BERNARDO / R.KALAYDJIEV",
+    "minuts": 11.4,
+    "dif": -1
+   },
+   "millor": {
+    "quintet": "A.PANAGIOTOPOULOU / C.CARRAL / E.RAVN / L.BERNARDO / R.KALAYDJIEV",
+    "minuts": 11.4,
+    "dif": -1
+   },
+   "pitjor": {
+    "quintet": "B.ANGUERA / C.CARRAL / E.RAVN / L.BERNARDO / R.KALAYDJIEV",
+    "minuts": 5.9,
+    "dif": -6
+   }
+  },
+  {
+   "id": 2524927,
+   "equip": "TGN BASQUET A",
+   "mes_usat": {
+    "quintet": "A.MAGRIÑA / A.TERRÓN / L.LORENZO / M.DIAZ / N.LEMONGANG",
+    "minuts": 7.6,
+    "dif": 5
+   },
+   "millor": {
+    "quintet": "A.MAGRIÑA / A.TERRÓN / L.LORENZO / M.DIAZ / N.LEMONGANG",
+    "minuts": 7.6,
+    "dif": 5
+   },
+   "pitjor": {
+    "quintet": "A.FARELL / A.MAGRIÑA / A.SISNIEGA / L.LORENZO / N.LEMONGANG",
+    "minuts": 4.9,
+    "dif": 2
+   }
   }
  ],
  "classificacio": [
   {
-   "equip": "SMARTLOG OINTXE",
+   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
    "V": 6,
    "D": 1
   },
   {
-   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
-   "V": 5,
+   "equip": "SMARTLOG OINTXE",
+   "V": 6,
    "D": 1
   },
   {
@@ -1298,7 +1582,7 @@
   {
    "equip": "BALONCESTO CLARET BENIMACLET",
    "V": 4,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "LUCENTUM ALICANTE",
@@ -1306,9 +1590,14 @@
    "D": 3
   },
   {
+   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "V": 4,
+   "D": 3
+  },
+  {
    "equip": "SEGLE XXI",
    "V": 4,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
@@ -1316,29 +1605,24 @@
    "D": 3
   },
   {
-   "equip": "MANRESA CBF A",
+   "equip": "GEIEG PACISA",
    "V": 3,
-   "D": 3
+   "D": 4
   },
   {
-   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "equip": "KINES IBAIZABAL GDKO",
    "V": 3,
-   "D": 3
+   "D": 4
+  },
+  {
+   "equip": "MANRESA CBF A",
+   "V": 3,
+   "D": 4
   },
   {
    "equip": "DISHELEC 65 VILADECANS",
    "V": 2,
    "D": 5
-  },
-  {
-   "equip": "GEIEG PACISA",
-   "V": 2,
-   "D": 4
-  },
-  {
-   "equip": "KINES IBAIZABAL GDKO",
-   "V": 2,
-   "D": 4
   },
   {
    "equip": "BASKET ALMEDA",
@@ -1348,7 +1632,7 @@
   {
    "equip": "TGN BASQUET A",
    "V": 0,
-   "D": 6
+   "D": 7
   }
  ],
  "avis": [

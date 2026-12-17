@@ -498,8 +498,8 @@
    "rival": "BASKET ALMEDA",
    "metrica": "ritme",
    "valor": 67.36,
-   "mitjana": 75.6244,
-   "z": -1.96
+   "mitjana": 75.14,
+   "z": -1.83
   },
   {
    "equip": "BASKET ALMEDA",
@@ -538,56 +538,48 @@
    "rival": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "metrica": "%eFG",
    "valor": 0.5185,
-   "mitjana": 0.3656,
-   "z": 2.04
+   "mitjana": 0.3669,
+   "z": 2.14
   },
   {
    "equip": "MANRESA CBF A",
    "rival": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "metrica": "% pèrdues",
    "valor": 0.3222,
-   "mitjana": 0.21,
-   "z": 2.14
+   "mitjana": 0.2096,
+   "z": 2.28
   },
   {
    "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
    "rival": "BALONCESTO CLARET BENIMACLET",
    "metrica": "ràtio de TL",
    "valor": 0.1618,
-   "mitjana": 0.3822,
-   "z": -2.13
+   "mitjana": 0.3713,
+   "z": -2.02
   },
   {
    "equip": "BALONCESTO CLARET BENIMACLET",
    "rival": "HORBISA SPIRIT AUSARTA BARAKALDO",
    "metrica": "%eFG",
    "valor": 0.3788,
-   "mitjana": 0.4496,
-   "z": -1.66
+   "mitjana": 0.452,
+   "z": -1.79
   },
   {
    "equip": "TGN BASQUET A",
    "rival": "SEGLE XXI",
    "metrica": "%eFG",
    "valor": 0.5,
-   "mitjana": 0.4234,
-   "z": 1.7
-  },
-  {
-   "equip": "SEGLE XXI",
-   "rival": "TGN BASQUET A",
-   "metrica": "% rebot ofensiu",
-   "valor": 0.2812,
-   "mitjana": 0.4002,
-   "z": -1.61
+   "mitjana": 0.4243,
+   "z": 1.78
   },
   {
    "equip": "ROMAKURUMA U.E.MATARÓ",
    "rival": "GEIEG PACISA",
    "metrica": "ritme",
    "valor": 78.52,
-   "mitjana": 73.4889,
-   "z": 1.77
+   "mitjana": 73.844,
+   "z": 1.61
   }
  ],
  "sorpreses": [
@@ -741,9 +733,9 @@
    "pm": -6,
    "doble_doble": true,
    "TS": 0.666,
-   "VAL_mitjana": 9.44,
-   "z": 2.74,
-   "partits_previs": 9
+   "VAL_mitjana": 9.7,
+   "z": 2.85,
+   "partits_previs": 10
   },
   {
    "id": 2524950,
@@ -781,9 +773,9 @@
    "pm": 21,
    "doble_doble": false,
    "TS": 0.631,
-   "VAL_mitjana": 10.67,
-   "z": 2.68,
-   "partits_previs": 9
+   "VAL_mitjana": 11.5,
+   "z": 2.41,
+   "partits_previs": 10
   },
   {
    "id": 2524951,
@@ -841,9 +833,9 @@
    "pm": 3,
    "doble_doble": true,
    "TS": 0.721,
-   "VAL_mitjana": 12.56,
-   "z": 1.17,
-   "partits_previs": 9
+   "VAL_mitjana": 12.8,
+   "z": 1.2,
+   "partits_previs": 10
   },
   {
    "id": 2524954,
@@ -861,9 +853,9 @@
    "pm": 14,
    "doble_doble": false,
    "TS": 0.773,
-   "VAL_mitjana": 8.57,
-   "z": 1.78,
-   "partits_previs": 7
+   "VAL_mitjana": 9.75,
+   "z": 1.5,
+   "partits_previs": 8
   },
   {
    "id": 2524951,
@@ -902,8 +894,8 @@
    "doble_doble": false,
    "TS": 0.67,
    "VAL_mitjana": 2,
-   "z": 2.44,
-   "partits_previs": 9
+   "z": 2.59,
+   "partits_previs": 10
   },
   {
    "id": 2524950,
@@ -948,22 +940,22 @@
   {
    "id": 2524955,
    "equip": "GEIEG PACISA",
-   "jugadora": "J. FERNANDEZ COLOMER",
-   "min": 26.75,
-   "PT": 3,
-   "REB": 8,
+   "jugadora": "N. MITJANAS COSTA",
+   "min": 30.08,
+   "PT": 17,
+   "REB": 7,
    "AS": 0,
-   "BP": 2,
-   "T2": "0/0",
-   "T3": "1/3",
-   "TL": "0/2",
-   "VAL": 8,
-   "pm": 16,
+   "BP": 1,
+   "T2": "6/9",
+   "T3": "1/5",
+   "TL": "2/2",
+   "VAL": 15,
+   "pm": 2,
    "doble_doble": false,
-   "TS": 0.387,
-   "VAL_mitjana": 1.33,
-   "z": 2.48,
-   "partits_previs": 9
+   "TS": 0.571,
+   "VAL_mitjana": 2.9,
+   "z": 1.9,
+   "partits_previs": 10
   },
   {
    "id": 2524955,
@@ -981,9 +973,9 @@
    "pm": -10,
    "doble_doble": false,
    "TS": 0.19,
-   "VAL_mitjana": 12.33,
-   "z": -2.71,
-   "partits_previs": 9
+   "VAL_mitjana": 12.2,
+   "z": -2.83,
+   "partits_previs": 10
   },
   {
    "id": 2524950,
@@ -1021,9 +1013,9 @@
    "pm": 6,
    "doble_doble": false,
    "TS": 0.0,
-   "VAL_mitjana": 1.5,
-   "z": -1.93,
-   "partits_previs": 8
+   "VAL_mitjana": 1.22,
+   "z": -1.81,
+   "partits_previs": 9
   },
   {
    "id": 2524955,
@@ -1041,9 +1033,9 @@
    "pm": -13,
    "doble_doble": false,
    "TS": 0.125,
-   "VAL_mitjana": 5.44,
-   "z": -1.96,
-   "partits_previs": 9
+   "VAL_mitjana": 4.7,
+   "z": -1.84,
+   "partits_previs": 10
   }
  ],
  "finals_ajustats": [
@@ -1413,14 +1405,19 @@
    "D": 1
   },
   {
-   "equip": "BALONCESTO CLARET BENIMACLET",
-   "V": 7,
+   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "V": 8,
    "D": 3
   },
   {
-   "equip": "HORBISA SPIRIT AUSARTA BARAKALDO",
+   "equip": "BALONCESTO CLARET BENIMACLET",
    "V": 7,
-   "D": 3
+   "D": 4
+  },
+  {
+   "equip": "KINES IBAIZABAL GDKO",
+   "V": 7,
+   "D": 4
   },
   {
    "equip": "LUCENTUM ALICANTE",
@@ -1430,11 +1427,6 @@
   {
    "equip": "SEGLE XXI",
    "V": 7,
-   "D": 3
-  },
-  {
-   "equip": "KINES IBAIZABAL GDKO",
-   "V": 6,
    "D": 4
   },
   {
@@ -1443,19 +1435,24 @@
    "D": 5
   },
   {
+   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "V": 5,
+   "D": 6
+  },
+  {
    "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
    "V": 5,
    "D": 6
   },
   {
-   "equip": "MANRESA CBF A",
+   "equip": "GEIEG PACISA",
    "V": 4,
-   "D": 6
+   "D": 7
   },
   {
-   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "equip": "MANRESA CBF A",
    "V": 4,
-   "D": 6
+   "D": 7
   },
   {
    "equip": "BASKET ALMEDA",
@@ -1468,14 +1465,9 @@
    "D": 8
   },
   {
-   "equip": "GEIEG PACISA",
-   "V": 3,
-   "D": 7
-  },
-  {
    "equip": "TGN BASQUET A",
    "V": 1,
-   "D": 9
+   "D": 10
   }
  ],
  "avis": []

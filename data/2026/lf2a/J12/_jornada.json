@@ -1,0 +1,181 @@
+{
+ "comp": "lf2a",
+ "season": 2026,
+ "fase": "Liga Regular \"A\"",
+ "jornada": 12,
+ "jornada_text": "Jornada 12(19/12/2026)",
+ "dates": {
+  "1": "2026-10-03",
+  "2": "2026-10-10",
+  "3": "2026-10-17",
+  "4": "2026-10-24",
+  "5": "2026-10-31",
+  "6": "2026-11-07",
+  "7": "2026-11-14",
+  "8": "2026-11-21",
+  "9": "2026-11-28",
+  "10": "2026-12-05",
+  "11": "2026-12-12",
+  "12": "2026-12-19",
+  "13": "2027-01-09",
+  "14": "2027-01-16",
+  "15": "2027-01-23",
+  "16": "2027-01-30",
+  "17": "2027-02-06",
+  "18": "2027-02-13",
+  "19": "2027-02-20",
+  "20": "2027-02-27",
+  "21": "2027-03-06",
+  "22": "2027-03-13",
+  "23": "2027-03-20",
+  "24": "2027-04-03",
+  "25": "2027-04-10",
+  "26": "2027-04-17"
+ },
+ "altres_jornades": [
+  2524781,
+  2524782,
+  2524783,
+  2524784,
+  2524785,
+  2524786,
+  2524787
+ ],
+ "data": "19/12/2026",
+ "ids": [
+  2524774,
+  2524775,
+  2524776,
+  2524777,
+  2524778,
+  2524779,
+  2524780
+ ],
+ "desplacats": [],
+ "ids_method": 3,
+ "generated": "2026-12-17T11:32:01.062575+00:00",
+ "games": [
+  {
+   "id": 2524774,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "CB ISLA BONITA SANO SANO CATERING - EL COCHINILLO SEGOVIANO SL *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524775,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "GRUPO INTERBUS ALCOBENDAS - HIERROS DÍAZ EXTREMADURA MIRALVALLE *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524776,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "SERNOVA RENOVABLES REAL CANOE - CESUR DISTRITO OLIMPICO *-* 19/12/2026 19:30"
+  },
+  {
+   "id": 2524777,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "SIROKO GIJON BASKETBALL - DPES-SUMIALKI CB CIUDAD DE MOSTOLES *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524778,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "MARISCOS ANTÓN CORTEGADA - SPAR GRAN CANARIA *-* 19/12/2026 19:30"
+  },
+  {
+   "id": 2524779,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "19/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "C.B. LAS ROZAS - ACEITES ABRIL ADBA SANFER *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524780,
+   "teams": null,
+   "score": null,
+   "error": "sense_acta",
+   "date": "20/12/2026",
+   "pbp_ok": null,
+   "shots_ok": null,
+   "shot_mismatch": null,
+   "shot_orphans": null,
+   "fila": "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO - CB POZUELO *-* 20/12/2026 13:30"
+  }
+ ],
+ "pendents": [
+  {
+   "id": 2524774,
+   "date": "19/12/2026",
+   "fila": "CB ISLA BONITA SANO SANO CATERING - EL COCHINILLO SEGOVIANO SL *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524775,
+   "date": "19/12/2026",
+   "fila": "GRUPO INTERBUS ALCOBENDAS - HIERROS DÍAZ EXTREMADURA MIRALVALLE *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524776,
+   "date": "19/12/2026",
+   "fila": "SERNOVA RENOVABLES REAL CANOE - CESUR DISTRITO OLIMPICO *-* 19/12/2026 19:30"
+  },
+  {
+   "id": 2524777,
+   "date": "19/12/2026",
+   "fila": "SIROKO GIJON BASKETBALL - DPES-SUMIALKI CB CIUDAD DE MOSTOLES *-* 19/12/2026 20:00"
+  },
+  {
+   "id": 2524778,
+   "date": "19/12/2026",
+   "fila": "MARISCOS ANTÓN CORTEGADA - SPAR GRAN CANARIA *-* 19/12/2026 19:30"
+  },
+  {
+   "id": 2524779,
+   "date": "19/12/2026",
+   "fila": "C.B. LAS ROZAS - ACEITES ABRIL ADBA SANFER *-* 19/12/2026 17:00"
+  },
+  {
+   "id": 2524780,
+   "date": "20/12/2026",
+   "fila": "MAGEC TÍAS LANZAROTE CONTRA LA VIOLENCIA DE GÉNERO - CB POZUELO *-* 20/12/2026 13:30"
+  }
+ ],
+ "completa": false
+}

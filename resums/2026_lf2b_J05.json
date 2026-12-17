@@ -494,6 +494,30 @@
  ],
  "desviacions": [
   {
+   "equip": "KINES IBAIZABAL GDKO",
+   "rival": "MANRESA CBF A",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.4118,
+   "mitjana": 0.234,
+   "z": 1.54
+  },
+  {
+   "equip": "KINES IBAIZABAL GDKO",
+   "rival": "MANRESA CBF A",
+   "metrica": "% pèrdues",
+   "valor": 0.2846,
+   "mitjana": 0.1902,
+   "z": 2.29
+  },
+  {
+   "equip": "MANRESA CBF A",
+   "rival": "KINES IBAIZABAL GDKO",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.1053,
+   "mitjana": 0.3125,
+   "z": -5.63
+  },
+  {
    "equip": "DISHELEC 65 VILADECANS",
    "rival": "BALONCESTO CLARET BENIMACLET",
    "metrica": "punts per possessió",
@@ -534,12 +558,36 @@
    "z": 2.06
   },
   {
+   "equip": "BALONCESTO CLARET BENIMACLET",
+   "rival": "DISHELEC 65 VILADECANS",
+   "metrica": "punts rebuts per possessió",
+   "valor": 0.6452,
+   "mitjana": 0.8407,
+   "z": -2.6
+  },
+  {
    "equip": "LUCENTUM ALICANTE",
    "rival": "SEGLE XXI",
    "metrica": "punts rebuts per possessió",
    "valor": 0.6225,
    "mitjana": 0.7566,
    "z": -1.64
+  },
+  {
+   "equip": "SEGLE XXI",
+   "rival": "LUCENTUM ALICANTE",
+   "metrica": "% pèrdues",
+   "valor": 0.3303,
+   "mitjana": 0.2156,
+   "z": 2.4
+  },
+  {
+   "equip": "SEGLE XXI",
+   "rival": "LUCENTUM ALICANTE",
+   "metrica": "ràtio de TL",
+   "valor": 0.2,
+   "mitjana": 0.1414,
+   "z": 2.17
   },
   {
    "equip": "BASKET ALMEDA",
@@ -550,12 +598,44 @@
    "z": -3.38
   },
   {
+   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "rival": "BASKET ALMEDA",
+   "metrica": "punts per possessió",
+   "valor": 0.9728,
+   "mitjana": 0.864,
+   "z": 3.95
+  },
+  {
+   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "rival": "BASKET ALMEDA",
+   "metrica": "%eFG",
+   "valor": 0.5,
+   "mitjana": 0.3717,
+   "z": 16.21
+  },
+  {
    "equip": "XEREZ CLUB DEPORTIVO",
    "rival": "GEIEG PACISA",
    "metrica": "%eFG",
    "valor": 0.5072,
    "mitjana": 0.4241,
    "z": 1.68
+  },
+  {
+   "equip": "GEIEG PACISA",
+   "rival": "XEREZ CLUB DEPORTIVO",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.0224,
+   "mitjana": 0.7092,
+   "z": 2.16
+  },
+  {
+   "equip": "GEIEG PACISA",
+   "rival": "XEREZ CLUB DEPORTIVO",
+   "metrica": "ritme",
+   "valor": 87.32,
+   "mitjana": 81.625,
+   "z": 3.72
   },
   {
    "equip": "SMARTLOG OINTXE",
@@ -918,9 +998,9 @@
    "pm": -20,
    "doble_doble": false,
    "TS": 0.735,
-   "VAL_mitjana": 2.67,
-   "z": 3.44,
-   "partits_previs": 3
+   "VAL_mitjana": 1.75,
+   "z": 4.06,
+   "partits_previs": 4
   },
   {
    "id": 2524910,
@@ -938,9 +1018,9 @@
    "pm": 23,
    "doble_doble": true,
    "TS": 0.5,
-   "VAL_mitjana": 12.67,
-   "z": 0.95,
-   "partits_previs": 3
+   "VAL_mitjana": 14.25,
+   "z": 0.75,
+   "partits_previs": 4
   },
   {
    "id": 2524911,
@@ -958,9 +1038,9 @@
    "pm": -13,
    "doble_doble": false,
    "TS": 0.781,
-   "VAL_mitjana": 14.67,
-   "z": 0.41,
-   "partits_previs": 3
+   "VAL_mitjana": 18.25,
+   "z": 0.07,
+   "partits_previs": 4
   },
   {
    "id": 2524907,
@@ -978,9 +1058,9 @@
    "pm": 9,
    "doble_doble": false,
    "TS": 0.917,
-   "VAL_mitjana": 8.5,
-   "z": 1.49,
-   "partits_previs": 2
+   "VAL_mitjana": 9.33,
+   "z": 1.83,
+   "partits_previs": 3
   },
   {
    "id": 2524908,
@@ -998,9 +1078,9 @@
    "pm": 9,
    "doble_doble": false,
    "TS": 0.687,
-   "VAL_mitjana": 9.67,
-   "z": 0.47,
-   "partits_previs": 3
+   "VAL_mitjana": 8.25,
+   "z": 0.66,
+   "partits_previs": 4
   },
   {
    "id": 2524912,
@@ -1343,6 +1423,11 @@
    "D": 1
   },
   {
+   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "V": 4,
+   "D": 1
+  },
+  {
    "equip": "SMARTLOG OINTXE",
    "V": 4,
    "D": 1
@@ -1353,29 +1438,29 @@
    "D": 1
   },
   {
-   "equip": "ROMAKURUMA U.E.MATARÓ",
+   "equip": "GEIEG PACISA",
    "V": 3,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "BALONCESTO CLARET BENIMACLET",
    "V": 2,
-   "D": 2
+   "D": 3
   },
   {
-   "equip": "GEIEG PACISA",
+   "equip": "KINES IBAIZABAL GDKO",
    "V": 2,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "MANRESA CBF A",
    "V": 2,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "SEGLE XXI",
    "V": 2,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "STADIUM CASABLANCA-PATATAS GÓMEZ",
@@ -1391,11 +1476,6 @@
    "equip": "DISHELEC 65 VILADECANS",
    "V": 1,
    "D": 4
-  },
-  {
-   "equip": "KINES IBAIZABAL GDKO",
-   "V": 1,
-   "D": 3
   },
   {
    "equip": "TGN BASQUET A",

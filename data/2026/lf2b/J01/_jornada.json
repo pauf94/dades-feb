@@ -59,25 +59,60 @@
   2524884
  ],
  "ids_method": 3,
- "generated": "2026-12-16T15:45:37.829615+00:00",
+ "generated": "2026-12-17T11:33:20.607006+00:00",
  "games": [
   {
    "id": 2524879,
-   "error": "sense_acta",
+   "teams": [
+    "KINES IBAIZABAL GDKO",
+    "SEGLE XXI"
+   ],
+   "score": [
+    53,
+    50
+   ],
+   "error": null,
    "date": "16/12/2026",
-   "fila": "KINES IBAIZABAL GDKO - SEGLE XXI *-* 16/12/2026 19:30"
+   "pbp_ok": true,
+   "shots_ok": false,
+   "shot_mismatch": [
+    "A. SMYKOVSKAIA MIGUNOVA 9/10"
+   ],
+   "shot_orphans": []
   },
   {
    "id": 2524880,
-   "error": "sense_acta",
+   "teams": [
+    "BALONCESTO CLARET BENIMACLET",
+    "ROMAKURUMA U.E.MATARÓ"
+   ],
+   "score": [
+    63,
+    67
+   ],
+   "error": null,
    "date": "16/12/2026",
-   "fila": "BALONCESTO CLARET BENIMACLET - ROMAKURUMA U.E.MATARÓ *-* 16/12/2026 17:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524881,
-   "error": "sense_acta",
+   "teams": [
+    "MANRESA CBF A",
+    "GEIEG PACISA"
+   ],
+   "score": [
+    61,
+    65
+   ],
+   "error": null,
    "date": "16/12/2026",
-   "fila": "MANRESA CBF A - GEIEG PACISA *-* 16/12/2026 21:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524882,
@@ -136,22 +171,6 @@
    "shots_ok": true
   }
  ],
- "pendents": [
-  {
-   "id": 2524879,
-   "date": "16/12/2026",
-   "fila": "KINES IBAIZABAL GDKO - SEGLE XXI *-* 16/12/2026 19:30"
-  },
-  {
-   "id": 2524880,
-   "date": "16/12/2026",
-   "fila": "BALONCESTO CLARET BENIMACLET - ROMAKURUMA U.E.MATARÓ *-* 16/12/2026 17:30"
-  },
-  {
-   "id": 2524881,
-   "date": "16/12/2026",
-   "fila": "MANRESA CBF A - GEIEG PACISA *-* 16/12/2026 21:00"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }
