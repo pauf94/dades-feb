@@ -59,170 +59,158 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-12-17T11:28:36.707030+00:00",
+ "generated": "2026-12-21T12:38:28.134746+00:00",
  "games": [
   {
    "id": 2522871,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "AZULMARINO MALLORCA PALMA",
+    "INVERSUS GERNIKA BIZKAIA"
+   ],
+   "score": [
+    76,
+    55
+   ],
+   "error": null,
    "date": "19/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "AZULMARINO MALLORCA PALMA - INVERSUS GERNIKA BIZKAIA *-* 19/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522872,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "SPAR GIRONA",
+    "INNOVA-TSN LEGANÉS"
+   ],
+   "score": [
+    83,
+    53
+   ],
+   "error": null,
    "date": "19/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "SPAR GIRONA - INNOVA-TSN LEGANÉS *-* 19/12/2026 18:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522873,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "DURÁN MAQUINARIA ENSINO",
+    "MOVISTAR ESTUDIANTES"
+   ],
+   "score": [
+    62,
+    59
+   ],
+   "error": null,
    "date": "19/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "DURÁN MAQUINARIA ENSINO - MOVISTAR ESTUDIANTES *-* 19/12/2026 16:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522874,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "IMPULSO 360 ESTEPONA",
+    "MIRAI EUSKOTREN"
+   ],
+   "score": [
+    64,
+    54
+   ],
+   "error": null,
    "date": "19/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "IMPULSO 360 ESTEPONA - MIRAI EUSKOTREN *-* 19/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522875,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "HOZONO GLOBAL JAIRIS",
+    "KUTXABANK ARASKI"
+   ],
+   "score": [
+    92,
+    71
+   ],
+   "error": null,
    "date": "19/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "HOZONO GLOBAL JAIRIS - KUTXABANK ARASKI *-* 19/12/2026 18:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522876,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "CELTA FEMXA ZORKA",
+    "MEINS AVENIDA"
+   ],
+   "score": [
+    71,
+    79
+   ],
+   "error": null,
    "date": "19/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "CELTA FEMXA ZORKA - MEINS AVENIDA *-* 19/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522877,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "VALENCIA B.C.",
+    "CADI LA SEU"
+   ],
+   "score": [
+    91,
+    63
+   ],
+   "error": null,
    "date": "20/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "VALENCIA B.C. - CADI LA SEU *-* 20/12/2026 17:30"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522878,
-   "teams": null,
-   "score": null,
-   "error": "sense_acta",
+   "teams": [
+    "CASADEMONT ZARAGOZA",
+    "BAXI FERROL"
+   ],
+   "score": [
+    89,
+    65
+   ],
+   "error": null,
    "date": "19/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
-   "fila": "CASADEMONT ZARAGOZA - BAXI FERROL *-* 19/12/2026 21:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522879,
-   "teams": null,
-   "score": null,
    "error": "sense_acta",
    "date": "22/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
    "fila": "KUTXABANK ARASKI - CASADEMONT ZARAGOZA *-* 22/12/2026 19:00"
   },
   {
    "id": 2522880,
-   "teams": null,
-   "score": null,
    "error": "sense_acta",
    "date": "22/12/2026",
-   "pbp_ok": null,
-   "shots_ok": null,
-   "shot_mismatch": null,
-   "shot_orphans": null,
    "fila": "BAXI FERROL - CELTA FEMXA ZORKA *-* 22/12/2026 21:00"
   }
  ],
  "pendents": [
-  {
-   "id": 2522871,
-   "date": "19/12/2026",
-   "fila": "AZULMARINO MALLORCA PALMA - INVERSUS GERNIKA BIZKAIA *-* 19/12/2026 19:00"
-  },
-  {
-   "id": 2522872,
-   "date": "19/12/2026",
-   "fila": "SPAR GIRONA - INNOVA-TSN LEGANÉS *-* 19/12/2026 18:30"
-  },
-  {
-   "id": 2522873,
-   "date": "19/12/2026",
-   "fila": "DURÁN MAQUINARIA ENSINO - MOVISTAR ESTUDIANTES *-* 19/12/2026 16:30"
-  },
-  {
-   "id": 2522874,
-   "date": "19/12/2026",
-   "fila": "IMPULSO 360 ESTEPONA - MIRAI EUSKOTREN *-* 19/12/2026 19:00"
-  },
-  {
-   "id": 2522875,
-   "date": "19/12/2026",
-   "fila": "HOZONO GLOBAL JAIRIS - KUTXABANK ARASKI *-* 19/12/2026 18:30"
-  },
-  {
-   "id": 2522876,
-   "date": "19/12/2026",
-   "fila": "CELTA FEMXA ZORKA - MEINS AVENIDA *-* 19/12/2026 19:00"
-  },
-  {
-   "id": 2522877,
-   "date": "20/12/2026",
-   "fila": "VALENCIA B.C. - CADI LA SEU *-* 20/12/2026 17:30"
-  },
-  {
-   "id": 2522878,
-   "date": "19/12/2026",
-   "fila": "CASADEMONT ZARAGOZA - BAXI FERROL *-* 19/12/2026 21:00"
-  },
   {
    "id": 2522879,
    "date": "22/12/2026",
