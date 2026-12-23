@@ -32,7 +32,27 @@ def load(data_dir, season, comp):
             g["jornada"] = jn
             g["teams"] = [nteam(t) for t in g["teams"]]
             games.append(g)
+    etiquetes(games)
     return games
+
+def etiquetes(games):
+    """Nom curt de cada jugadora a les alineacions, únic dins del seu equip.
+
+    Si dues companyes comparteixen inicial i primer cognom (J. FERNANDEZ PINSACH i
+    J. FERNANDEZ COLOMER), s'hi afegeix la resta del nom; si no, es fusionarien
+    als quintets, parelles i trios. Es calcula amb tota la temporada perquè
+    l'etiqueta sigui la mateixa a tots els partits."""
+    noms = defaultdict(lambda: defaultdict(set))
+    for g in games:
+        for p in g["players"]:
+            if p.get("min", 0) > 0: noms[g["teams"][p["team"]]][short(p["name"])].add(p["name"])
+    lab = {}
+    for t, d in noms.items():
+        for curt, ns in d.items():
+            for n in ns:
+                resta = " ".join(n.split(" ")[2:])
+                lab[(t, n)] = curt if len(ns) == 1 else (f"{curt} {resta}" if resta else n)
+    for g in games: g["etiquetes"] = lab
 
 # ---------------------------------------------------------------- mètriques d'equip
 def team_totals(g, ti):
@@ -97,7 +117,8 @@ def walk(g):
     PRB = defaultdict(lambda: dict(ro=0, rd=0, ro_riv=0, rd_riv=0))
     sc = {t: 0 for t in teams}; last = 0; miss = None
     runs = []; run = None; tos = []; timeline = []; tpts = {t: 0 for t in teams}
-    def key(t): return (t, " / ".join(sorted(short(x) for x in on[t])))
+    lab = g.get("etiquetes", {})
+    def key(t): return (t, " / ".join(sorted(lab.get((t, x)) or short(x) for x in on[t])))
     for e in ev:
         if e["team"] not in sc: continue
         now = qstart(e["q"]) + qlen(e["q"]) - e["rem"]
@@ -392,6 +413,12 @@ def player_rows(games):
                         VALde=st.stdev(o["VALS"]) if len(o["VALS"]) > 1 else 0))
     return sorted(out, key=lambda r: (r["equip"], -r["MIN"]))
 
+# Fiabilitat d'una alineació segons les possessions jugades juntes. El marge d'error
+# del net per 100 possessions és d'uns ±14 punts amb 100 possessions i ±9 amb 250.
+MOSTRA_ORIENTATIVA, MOSTRA_FIABLE = 100, 250
+def mostra(poss):
+    return "fiable" if poss >= MOSTRA_FIABLE else "orientativa" if poss >= MOSTRA_ORIENTATIVA else "curta"
+
 def combo_rows(games, min_min=(20, 100, 100)):
     Q, C2, C3 = defaultdict(lambda: defaultdict(float)), defaultdict(lambda: defaultdict(float)), defaultdict(lambda: defaultdict(float))
     excluded = []
@@ -415,10 +442,58 @@ def combo_rows(games, min_min=(20, 100, 100)):
             oposs = v["ofga"] + 0.44 * v["ofta"] + v["oto"] - v["oorb"]
             rows.append(dict(equip=team, combinacio=names.replace(" / ", " · "), minuts=round(v["min"], 1),
                              PF=int(v["pf"]), PC=int(v["pa"]), dif=int(v["pf"] - v["pa"]),
-                             ORtg=100 * v["pf"] / poss if poss else 0, DRtg=100 * v["pa"] / oposs if oposs else 0))
+                             ORtg=100 * v["pf"] / poss if poss else 0, DRtg=100 * v["pa"] / oposs if oposs else 0,
+                             poss=round((poss + oposs) / 2, 1), mostra=mostra((poss + oposs) / 2)))
             rows[-1]["net"] = rows[-1]["ORtg"] - rows[-1]["DRtg"]
         return sorted(rows, key=lambda r: (r["equip"], -r["minuts"]))
     return fmt(Q, min_min[0]), fmt(C2, min_min[1]), fmt(C3, min_min[2]), excluded
+
+# ---------------------------------------------------------------- victòries/derrotes i casa/fora
+# Només factors: OER, DER i net no hi són perquè gairebé per definició són millors quan es guanya.
+FACTORS = [("eFG","%eFG"),("eFG_riv","%eFG rival"),("pRO","%RO"),("pRD","%RD"),("pBP","%BP"),("pBP_riv","%BP rival"),
+           ("FTr","FTr"),("t3r","3PAr"),("pT3","%T3"),("ritme","Ritme")]
+MIN_VD = 4
+
+def vict_derr_rows(trows, min_n=MIN_VD):
+    """Per equip i factor: mitjana en victòries i en derrotes. `mida` és la diferència
+    dividida per la variació normal de l'equip dins de cada grup (d de Cohen), i `ordre`
+    la posició del factor dins de l'equip. Per sota de min_n victòries o derrotes es marca
+    com a mostra petita."""
+    eq = defaultdict(list)
+    for r in trows: eq[r["equip"]].append(r)
+    out = []
+    for team in sorted(eq):
+        V = [r for r in eq[team] if r["resultat"] == "V"]; D = [r for r in eq[team] if r["resultat"] != "V"]
+        if len(V) < 2 or len(D) < 2: continue
+        rows = []
+        for k, nom in FACTORS:
+            v = [r[k] for r in V]; d = [r[k] for r in D]
+            sd = (((len(v) - 1) * st.variance(v) + (len(d) - 1) * st.variance(d)) / (len(v) + len(d) - 2)) ** 0.5
+            dif = st.mean(v) - st.mean(d)
+            rows.append(dict(equip=team, V=len(V), D=len(D), factor=nom, clau=k, mv=st.mean(v), md=st.mean(d),
+                             dif=dif, mida=dif / sd if sd else 0, mostra_petita=min(len(V), len(D)) < min_n))
+        rows.sort(key=lambda r: -abs(r["mida"]))
+        for i, r in enumerate(rows, 1): r["ordre"] = i
+        out += rows
+    return out
+
+def casa_fora_rows(trows):
+    """Mitjanes de cada equip a casa i a fora. Net per 100 possessions."""
+    eq = defaultdict(list)
+    for r in trows: eq[r["equip"]].append(r)
+    out = []
+    for team, rs in eq.items():
+        L = [r for r in rs if r["local"] == "L"]; F = [r for r in rs if r["local"] != "L"]
+        if not L or not F: continue
+        d = dict(equip=team, mostra_petita=min(len(L), len(F)) < 4)
+        for s, x in (("c", L), ("f", F)):
+            v = sum(1 for r in x if r["resultat"] == "V")
+            d["bal_" + s] = f"{v}-{len(x) - v}"
+            for k in ("PF", "PR", "eFG", "pRO", "pRD", "pBP", "FTr"): d[f"{k}_{s}"] = st.mean(r[k] for r in x)
+            d["net_" + s] = 100 * st.mean(r["net"] for r in x)
+        d["dif_net"] = d["net_c"] - d["net_f"]
+        out.append(d)
+    return sorted(out, key=lambda d: -d["dif_net"])
 
 # ---------------------------------------------------------------- full de càlcul
 def write_xlsx(path, comp, season, trows, prows, q, c2, c3, shots, excluded, ctrows=None, cprows=None):
@@ -474,6 +549,26 @@ def write_xlsx(path, comp, season, trows, prows, q, c2, c3, shots, excluded, ctr
                               ("FTr","FTr"),("t3r","3PAr"),("pT2","%T2"),("pT3","%T3"),("pTL","%TL"),("pAS","%AS"),("RO","RO/P"),("BP","BP/P"),("BR","BR/P"),("AS","AS/P"),
                               ("DE_OER","DE OER"),("DE_DER","DE DER"),("DE_eFG","DE %eFG"),("DE_pRO","DE %RO"),("DE_pBP","DE %BP"),("DE_ritme","DE ritme")]]
     sheet("Equips", erows, EH, {"equip":24}, pct | {"pV","DE_eFG","DE_pRO","DE_pBP"}, {"OER","DER","net","FTr","t3r","DE_OER","DE_DER","DE_ritme"}, {"PF","PR","poss","ritme","RO","BP","BR","AS"})
+    GRIS = Font(name="Arial", size=10, italic=True, color="7A8591")
+    def grisos(ws, rows):
+        for r, row in enumerate(rows, 2):
+            if row.get("mostra_petita"):
+                for c in ws[r]: c.font = GRIS
+    vd = vict_derr_rows(trows)
+    ws = sheet("Vict-Derr", vd, [("equip","Equip"),("V","V"),("D","D"),("ordre","Ordre"),("factor","Factor"),
+                                 ("mv","En victòries"),("md","En derrotes"),("dif","Diferència"),("mida","Mida")],
+               {"equip":34,"factor":14,"mv":12,"md":12,"dif":12}, (), {"mida"})
+    for r, row in enumerate(vd, 2):
+        for c in (6, 7, 8): ws.cell(r, c).number_format = "0.0" if row["clau"] == "ritme" else "0.0%"
+    grisos(ws, vd)
+    cf = casa_fora_rows(trows)
+    ws = sheet("Casa-Fora", cf, [("equip","Equip"),("bal_c","V-D casa"),("bal_f","V-D fora"),
+                                 ("net_c","Net casa"),("net_f","Net fora"),("dif_net","Dif. net")] +
+               [(f"{k}_{s}", f"{n} {l}") for k, n in [("PF","PF/P"),("PR","PR/P"),("eFG","%eFG"),("pRO","%RO"),("pRD","%RD"),("pBP","%BP"),("FTr","FTr")]
+                for s, l in (("c","casa"),("f","fora"))],
+               {"equip":34}, {f"{k}_{s}" for k in ("eFG","pRO","pRD","pBP","FTr") for s in "cf"}, (),
+               {"net_c","net_f","dif_net","PF_c","PF_f","PR_c","PR_f"})
+    grisos(ws, cf)
     PH = [("equip","Equip"),("jugadora","Jugadora"),("PJ","PJ"),("TIT","Tit."),("MIN","MIN"),("PT","PTS"),
           ("T2A","T2A"),("T2I","T2I"),("T3A","T3A"),("T3I","T3I"),("TLA","TLA"),("TLI","TLI"),
           ("RO","RO"),("RD","RD"),("AS","AS"),("BR","BR"),("BP","BP"),("TF","TAP"),("FC","FC"),("FR","FR"),
@@ -484,11 +579,11 @@ def write_xlsx(path, comp, season, trows, prows, q, c2, c3, shots, excluded, ctr
           ("pRD_pista","%RD equip a pista"),("dif_pista_RD","Dif. RD pista vs equip")]
     sheet("Jugadores", prows, PH, {"equip":22,"jugadora":30},
           {"eFG","TS","us","pROj","pRDj","pRO_real","pRD_real","pRO_pista","pRD_pista","dif_pista_RO","dif_pista_RD"}, {"VALmitjana","VALde"}, {"MIN"})
-    CH = [("equip","Equip"),("combinacio","Combinació"),("minuts","Minuts"),("PF","PF"),("PC","PC"),("dif","+/-"),
+    CH = [("equip","Equip"),("combinacio","Combinació"),("minuts","Minuts"),("poss","Poss"),("mostra","Mostra"),("PF","PF"),("PC","PC"),("dif","+/-"),
           ("ORtg","ORtg"),("DRtg","DRtg"),("net","Net")]
-    sheet("Quintets", q, CH, {"equip":22,"combinacio":60}, (), {"ORtg","DRtg","net"}, {"minuts"})
-    sheet("Parelles", c2, CH, {"equip":22,"combinacio":42}, (), {"ORtg","DRtg","net"}, {"minuts"})
-    sheet("Trios", c3, CH, {"equip":22,"combinacio":52}, (), {"ORtg","DRtg","net"}, {"minuts"})
+    sheet("Quintets", q, CH, {"equip":22,"combinacio":60,"mostra":12}, (), {"ORtg","DRtg","net"}, {"minuts","poss"})
+    sheet("Parelles", c2, CH, {"equip":22,"combinacio":42,"mostra":12}, (), {"ORtg","DRtg","net"}, {"minuts","poss"})
+    sheet("Trios", c3, CH, {"equip":22,"combinacio":52,"mostra":12}, (), {"ORtg","DRtg","net"}, {"minuts","poss"})
     # Tirs per zona
     zt = defaultdict(lambda: [0, 0]); zl = defaultdict(lambda: [0, 0])
     for s in shots:
@@ -543,6 +638,9 @@ def write_xlsx(path, comp, season, trows, prows, q, c2, c3, shots, excluded, ctr
             ("Dif. pista vs equip", "%RO/%RD de l'equip amb ella a pista menys el %RO/%RD de l'equip en tots els seus partits amb pbp_ok"),
             ("%ús", "possessions de l'equip que acaba la jugadora mentre és a pista"),
             ("Quintets/Parelles/Trios", f"mínims de minuts junts: {20}, {100} i {100}. ORtg i DRtg per 100 possessions"),
+            ("Mostra (alineacions)", f"per possessions juntes: curta <{MOSTRA_ORIENTATIVA}, orientativa {MOSTRA_ORIENTATIVA}-{MOSTRA_FIABLE - 1}, fiable ≥{MOSTRA_FIABLE}"),
+            ("Vict-Derr", f"mitjana de cada factor en victòries i derrotes; Mida = diferència / variació normal de l'equip; en gris, menys de {MIN_VD} victòries o derrotes"),
+            ("Casa-Fora", "mitjanes a casa i a fora; net per 100 possessions; en gris, menys de 4 partits en un dels dos llocs"),
             ("Zones de tir", "12 zones; els triples s'ajusten perquè quadrin amb l'acta"),
             ("Clutch time", "últims 5 min del Q4 (o pròrrogues senceres) amb marge <=5 en tot moment; el rellotge s'atura si el marge s'obre"),
             ("Partits sense play-by-play", ", ".join(str(x) for x in excluded) or "cap")]
