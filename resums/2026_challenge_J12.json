@@ -617,8 +617,8 @@
    "rival": "SPARKING TRUTH MARISTAS",
    "metrica": "%eFG",
    "valor": 0.2955,
-   "mitjana": 0.3986,
-   "z": -1.71
+   "mitjana": 0.3971,
+   "z": -1.77
   },
   {
    "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
@@ -1069,9 +1069,9 @@
    "pm": 14,
    "doble_doble": true,
    "TS": 0.604,
-   "VAL_mitjana": 12.1,
-   "z": 1.41,
-   "partits_previs": 10
+   "VAL_mitjana": 11.91,
+   "z": 1.5,
+   "partits_previs": 11
   },
   {
    "id": 2524544,
@@ -1349,9 +1349,9 @@
    "pm": -11,
    "doble_doble": false,
    "TS": 0.54,
-   "VAL_mitjana": 7.67,
-   "z": 1.55,
-   "partits_previs": 6
+   "VAL_mitjana": 8.57,
+   "z": 1.44,
+   "partits_previs": 7
   },
   {
    "id": 2524545,
@@ -1472,6 +1472,26 @@
    "VAL_mitjana": 16.6,
    "z": -0.77,
    "partits_previs": 10
+  },
+  {
+   "id": 2524546,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "A. MASTRAL LEJARRAGA",
+   "min": 21.25,
+   "PT": 10,
+   "REB": 1,
+   "AS": 2,
+   "BP": 2,
+   "T2": "4/6",
+   "T3": "0/2",
+   "TL": "2/3",
+   "VAL": 9,
+   "pm": 10,
+   "doble_doble": false,
+   "TS": 0.536,
+   "VAL_mitjana": 0.18,
+   "z": 1.82,
+   "partits_previs": 11
   },
   {
    "id": 2524546,
@@ -1965,19 +1985,19 @@
    "D": 6
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 5,
+   "D": 7
+  },
+  {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 5,
-   "D": 6
+   "D": 7
   },
   {
    "equip": "BOSONIT UNIBASKET",
    "V": 4,
    "D": 8
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 4,
-   "D": 7
   },
   {
    "equip": "MIPELLETYMAS B.F. LEON",

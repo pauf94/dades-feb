@@ -572,20 +572,28 @@
    "z": 2.59
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "rival": "C.B. AL-QAZERES EXTREMADURA",
+   "metrica": "% pèrdues",
+   "valor": 0.3351,
+   "mitjana": 0.254,
+   "z": 1.57
+  },
+  {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "rival": "MIPELLETYMAS B.F. LEON",
    "metrica": "% rebot ofensiu",
    "valor": 0.125,
-   "mitjana": 0.267,
-   "z": -2.27
+   "mitjana": 0.2604,
+   "z": -2.33
   },
   {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "rival": "MIPELLETYMAS B.F. LEON",
    "metrica": "% pèrdues",
    "valor": 0.2057,
-   "mitjana": 0.1641,
-   "z": 2.56
+   "mitjana": 0.1642,
+   "z": 2.86
   },
   {
    "equip": "BOSONIT UNIBASKET",
@@ -1026,9 +1034,9 @@
    "pm": 13,
    "doble_doble": false,
    "TS": 0.875,
-   "VAL_mitjana": 13.4,
-   "z": 3.54,
-   "partits_previs": 5
+   "VAL_mitjana": 12.5,
+   "z": 3.55,
+   "partits_previs": 6
   },
   {
    "id": 2524507,
@@ -1146,9 +1154,9 @@
    "pm": -5,
    "doble_doble": true,
    "TS": 0.833,
-   "VAL_mitjana": 7.4,
-   "z": 2.32,
-   "partits_previs": 5
+   "VAL_mitjana": 9.67,
+   "z": 1.48,
+   "partits_previs": 6
   },
   {
    "id": 2524505,
@@ -1186,9 +1194,9 @@
    "pm": -1,
    "doble_doble": true,
    "TS": 0.798,
-   "VAL_mitjana": 11.4,
-   "z": 0.84,
-   "partits_previs": 5
+   "VAL_mitjana": 11.17,
+   "z": 0.97,
+   "partits_previs": 6
   },
   {
    "id": 2524504,
@@ -1286,9 +1294,9 @@
    "pm": -2,
    "doble_doble": false,
    "TS": 0.67,
-   "VAL_mitjana": 13,
-   "z": 0.84,
-   "partits_previs": 5
+   "VAL_mitjana": 12.67,
+   "z": 0.99,
+   "partits_previs": 6
   },
   {
    "id": 2524510,
@@ -1486,9 +1494,9 @@
    "pm": -7,
    "doble_doble": false,
    "TS": 0.518,
-   "VAL_mitjana": 1.4,
-   "z": 4.18,
-   "partits_previs": 5
+   "VAL_mitjana": 1.17,
+   "z": 4.55,
+   "partits_previs": 6
   },
   {
    "id": 2524510,
@@ -2082,7 +2090,7 @@
   {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 4,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
@@ -2098,6 +2106,11 @@
    "equip": "UNICAJA MIJAS",
    "V": 4,
    "D": 3
+  },
+  {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 3,
+   "D": 4
   },
   {
    "equip": "MIPELLETYMAS B.F. LEON",
@@ -2118,11 +2131,6 @@
    "equip": "BOSONIT UNIBASKET",
    "V": 2,
    "D": 5
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 2,
-   "D": 4
   },
   {
    "equip": "LA LAGUNA TOYOTA ADAREVA",

@@ -560,6 +560,146 @@
      "net": -0.338
     }
    ]
+  },
+  {
+   "id": 2522879,
+   "equips": [
+    "KUTXABANK ARASKI",
+    "CASADEMONT ZARAGOZA"
+   ],
+   "marcador": [
+    72,
+    93
+   ],
+   "data": "22/12/2026",
+   "parcials": [
+    "20/27",
+    "15/22",
+    "16/23",
+    "21/21"
+   ],
+   "metriques": [
+    {
+     "PF": 72,
+     "PR": 93,
+     "poss": 80.48,
+     "ritme": 80.26,
+     "OER": 0.8946,
+     "DER": 1.1619,
+     "eFG": 0.4836,
+     "eFG_riv": 0.6288,
+     "pRO": 0.1818,
+     "pRD": 0.6923,
+     "pBP": 0.2237,
+     "pBP_riv": 0.1874,
+     "FTr": 0.2787,
+     "t3r": 0.4262,
+     "pT2": 0.4571,
+     "pT3": 0.3462,
+     "pTL": 0.7647,
+     "pAS": 0.44,
+     "RO": 6,
+     "BP": 18,
+     "BR": 9,
+     "AS": 11,
+     "net": -0.2673
+    },
+    {
+     "PF": 93,
+     "PR": 72,
+     "poss": 80.04,
+     "ritme": 80.26,
+     "OER": 1.1619,
+     "DER": 0.8946,
+     "eFG": 0.6288,
+     "eFG_riv": 0.4836,
+     "pRO": 0.3077,
+     "pRD": 0.8182,
+     "pBP": 0.1874,
+     "pBP_riv": 0.2237,
+     "FTr": 0.2424,
+     "t3r": 0.3939,
+     "pT2": 0.625,
+     "pT3": 0.4231,
+     "pTL": 0.625,
+     "pAS": 0.5556,
+     "RO": 8,
+     "BP": 15,
+     "BR": 11,
+     "AS": 20,
+     "net": 0.2673
+    }
+   ]
+  },
+  {
+   "id": 2522880,
+   "equips": [
+    "BAXI FERROL",
+    "CELTA FEMXA ZORKA"
+   ],
+   "marcador": [
+    76,
+    79
+   ],
+   "data": "22/12/2026",
+   "parcials": [
+    "22/18",
+    "22/26",
+    "20/25",
+    "12/10"
+   ],
+   "metriques": [
+    {
+     "PF": 76,
+     "PR": 79,
+     "poss": 78.48,
+     "ritme": 78.22,
+     "OER": 0.9684,
+     "DER": 1.0133,
+     "eFG": 0.5085,
+     "eFG_riv": 0.5769,
+     "pRO": 0.2143,
+     "pRD": 0.8485,
+     "pBP": 0.2294,
+     "pBP_riv": 0.1796,
+     "FTr": 0.2881,
+     "t3r": 0.4576,
+     "pT2": 0.4688,
+     "pT3": 0.3704,
+     "pTL": 0.9412,
+     "pAS": 0.84,
+     "RO": 6,
+     "BP": 18,
+     "BR": 7,
+     "AS": 21,
+     "net": -0.0449
+    },
+    {
+     "PF": 79,
+     "PR": 76,
+     "poss": 77.96,
+     "ritme": 78.22,
+     "OER": 1.0133,
+     "DER": 0.9684,
+     "eFG": 0.5769,
+     "eFG_riv": 0.5085,
+     "pRO": 0.1515,
+     "pRD": 0.7857,
+     "pBP": 0.1796,
+     "pBP_riv": 0.2294,
+     "FTr": 0.1385,
+     "t3r": 0.3538,
+     "pT2": 0.5,
+     "pT3": 0.4783,
+     "pTL": 0.4444,
+     "pAS": 0.6562,
+     "RO": 5,
+     "BP": 14,
+     "BR": 8,
+     "AS": 21,
+     "net": 0.0449
+    }
+   ]
   }
  ],
  "desviacions": [
@@ -706,6 +846,30 @@
    "valor": 1.1215,
    "mitjana": 0.9843,
    "z": 1.67
+  },
+  {
+   "equip": "KUTXABANK ARASKI",
+   "rival": "CASADEMONT ZARAGOZA",
+   "metrica": "ritme",
+   "valor": 80.26,
+   "mitjana": 73.2167,
+   "z": 1.92
+  },
+  {
+   "equip": "CELTA FEMXA ZORKA",
+   "rival": "BAXI FERROL",
+   "metrica": "%eFG",
+   "valor": 0.5769,
+   "mitjana": 0.4645,
+   "z": 1.72
+  },
+  {
+   "equip": "CELTA FEMXA ZORKA",
+   "rival": "BAXI FERROL",
+   "metrica": "ràtio de TL",
+   "valor": 0.1385,
+   "mitjana": 0.2727,
+   "z": -1.52
   }
  ],
  "sorpreses": [
@@ -806,6 +970,19 @@
    ]
   },
   {
+   "id": 2522879,
+   "equip": "CASADEMONT ZARAGOZA",
+   "punts": 10,
+   "de": "Q4 08:19",
+   "a": "Q4 06:16",
+   "marcador": "58-74 → 58-84",
+   "quintet": "C.BRITO / K.VITOLA / L.FLORES / O.BANKOLE / Y.GARZON",
+   "quintet_rival": "A.STANACEV / K.HIGGINS / K.RAKOVIC / L.LAHTINEN / M.ROTERS",
+   "temps_mort": [
+    "Q4 07:31"
+   ]
+  },
+  {
    "id": 2522874,
    "equip": "IMPULSO 360 ESTEPONA",
    "punts": 9,
@@ -856,9 +1033,115 @@
    "temps_mort": [
     "Q3 04:54"
    ]
+  },
+  {
+   "id": 2522879,
+   "equip": "CASADEMONT ZARAGOZA",
+   "punts": 8,
+   "de": "Q2 06:01",
+   "a": "Q2 04:20",
+   "marcador": "25-34 → 25-42",
+   "quintet": "H.OMA / K.VITOLA / M.ORTIZ / N.FINGALL / Y.GARZON",
+   "quintet_rival": "A.STANACEV / J.MUNGO / K.HIGGINS / L.LAHTINEN / M.ROTERS",
+   "temps_mort": [
+    "Q2 04:45"
+   ]
+  },
+  {
+   "id": 2522879,
+   "equip": "CASADEMONT ZARAGOZA",
+   "punts": 8,
+   "de": "Q3 08:02",
+   "a": "Q3 06:57",
+   "marcador": "39-49 → 39-57",
+   "quintet": "A.SHEPPARD / H.OMA / M.HEMPE / M.ORTIZ / N.HERMOSA",
+   "quintet_rival": "A.STANACEV / K.HIGGINS / K.RAKOVIC / L.LAHTINEN / L.PIERA",
+   "temps_mort": [
+    "Q3 06:57"
+   ]
   }
  ],
  "individuals": [
+  {
+   "id": 2522880,
+   "equip": "BAXI FERROL",
+   "jugadora": "C. MELIA",
+   "min": 29.45,
+   "PT": 18,
+   "REB": 8,
+   "AS": 7,
+   "BP": 2,
+   "T2": "3/8",
+   "T3": "2/4",
+   "TL": "6/6",
+   "VAL": 25,
+   "pm": 3,
+   "doble_doble": false,
+   "TS": 0.615,
+   "VAL_mitjana": 16.5,
+   "z": 1.09,
+   "partits_previs": 12
+  },
+  {
+   "id": 2522879,
+   "equip": "KUTXABANK ARASKI",
+   "jugadora": "L. LAHTINEN",
+   "min": 31.13,
+   "PT": 16,
+   "REB": 6,
+   "AS": 3,
+   "BP": 2,
+   "T2": "3/3",
+   "T3": "2/5",
+   "TL": "4/6",
+   "VAL": 24,
+   "pm": -14,
+   "doble_doble": false,
+   "TS": 0.752,
+   "VAL_mitjana": 4.08,
+   "z": 2.44,
+   "partits_previs": 12
+  },
+  {
+   "id": 2522879,
+   "equip": "CASADEMONT ZARAGOZA",
+   "jugadora": "O. BANKOLE",
+   "min": 23.97,
+   "PT": 12,
+   "REB": 7,
+   "AS": 4,
+   "BP": 2,
+   "T2": "5/5",
+   "T3": "0/1",
+   "TL": "2/2",
+   "VAL": 24,
+   "pm": 20,
+   "doble_doble": false,
+   "TS": 0.872,
+   "VAL_mitjana": 10.33,
+   "z": 2.31,
+   "partits_previs": 12
+  },
+  {
+   "id": 2522880,
+   "equip": "CELTA FEMXA ZORKA",
+   "jugadora": "E. RONSIEK",
+   "min": 36.22,
+   "PT": 22,
+   "REB": 7,
+   "AS": 3,
+   "BP": 2,
+   "T2": "5/9",
+   "T3": "4/7",
+   "TL": "0/1",
+   "VAL": 24,
+   "pm": -2,
+   "doble_doble": false,
+   "TS": 0.669,
+   "VAL_mitjana": 12.75,
+   "z": 1.25,
+   "partits_previs": 12
+  },
   {
    "id": 2522875,
    "equip": "HOZONO GLOBAL JAIRIS",
@@ -1020,6 +1303,26 @@
    "partits_previs": 12
   },
   {
+   "id": 2522880,
+   "equip": "BAXI FERROL",
+   "jugadora": "M. DOOGAN",
+   "min": 36.72,
+   "PT": 17,
+   "REB": 8,
+   "AS": 3,
+   "BP": 4,
+   "T2": "1/3",
+   "T3": "4/8",
+   "TL": "3/3",
+   "VAL": 21,
+   "pm": -5,
+   "doble_doble": false,
+   "TS": 0.69,
+   "VAL_mitjana": 19.92,
+   "z": 0.09,
+   "partits_previs": 12
+  },
+  {
    "id": 2522872,
    "equip": "SPAR GIRONA",
    "jugadora": "I. MARTIN CARRION",
@@ -1080,6 +1383,26 @@
    "partits_previs": 12
   },
   {
+   "id": 2522879,
+   "equip": "CASADEMONT ZARAGOZA",
+   "jugadora": "L. FLORES COSTA",
+   "min": 21.75,
+   "PT": 15,
+   "REB": 2,
+   "AS": 3,
+   "BP": 1,
+   "T2": "1/1",
+   "T3": "3/5",
+   "TL": "4/4",
+   "VAL": 19,
+   "pm": 20,
+   "doble_doble": false,
+   "TS": 0.966,
+   "VAL_mitjana": 7.58,
+   "z": 1.82,
+   "partits_previs": 12
+  },
+  {
    "id": 2522873,
    "equip": "DURÁN MAQUINARIA ENSINO",
    "jugadora": "M. HAIDARA",
@@ -1137,6 +1460,26 @@
    "TS": 0.448,
    "VAL_mitjana": 8,
    "z": 1.26,
+   "partits_previs": 12
+  },
+  {
+   "id": 2522880,
+   "equip": "BAXI FERROL",
+   "jugadora": "K. GALICKOVA",
+   "min": 19.33,
+   "PT": 13,
+   "REB": 3,
+   "AS": 1,
+   "BP": 0,
+   "T2": "4/4",
+   "T3": "1/3",
+   "TL": "2/2",
+   "VAL": 15,
+   "pm": 4,
+   "doble_doble": false,
+   "TS": 0.825,
+   "VAL_mitjana": 4,
+   "z": 2.78,
    "partits_previs": 12
   },
   {
@@ -1280,6 +1623,26 @@
    "partits_previs": 12
   },
   {
+   "id": 2522879,
+   "equip": "KUTXABANK ARASKI",
+   "jugadora": "M. ROTERS DUBININA",
+   "min": 19.07,
+   "PT": 2,
+   "REB": 3,
+   "AS": 1,
+   "BP": 1,
+   "T2": "0/2",
+   "T3": "0/4",
+   "TL": "2/3",
+   "VAL": -1,
+   "pm": -12,
+   "doble_doble": false,
+   "TS": 0.137,
+   "VAL_mitjana": 5,
+   "z": -1.8,
+   "partits_previs": 12
+  },
+  {
    "id": 2522874,
    "equip": "MIRAI EUSKOTREN",
    "jugadora": "P. ROBINSON",
@@ -1395,6 +1758,24 @@
     "minuts": 3.5,
     "parcial": "CELTA FEMXA ZORKA 6-16 MEINS AVENIDA",
     "destacada": "S. ROUMY"
+   }
+  },
+  {
+   "id": 2522880,
+   "equips": [
+    "BAXI FERROL",
+    "CELTA FEMXA ZORKA"
+   ],
+   "marcador": [
+    76,
+    79
+   ],
+   "marge_a_5_min": -3,
+   "marge_minim": 1,
+   "clutch": {
+    "minuts": 5.0,
+    "parcial": "BAXI FERROL 4-4 CELTA FEMXA ZORKA",
+    "destacada": "M. GAKDENG"
    }
   }
  ],
@@ -1702,16 +2083,92 @@
     "minuts": 4.5,
     "dif": -11
    }
+  },
+  {
+   "id": 2522879,
+   "equip": "KUTXABANK ARASKI",
+   "mes_usat": {
+    "quintet": "A.STANACEV / J.MUNGO / K.HIGGINS / L.LAHTINEN / M.ROTERS",
+    "minuts": 4.0,
+    "dif": -7
+   },
+   "millor": {
+    "quintet": "A.STANACEV / J.MUNGO / K.HIGGINS / L.LAHTINEN / M.ROTERS",
+    "minuts": 4.0,
+    "dif": -7
+   },
+   "pitjor": {
+    "quintet": "A.STANACEV / J.MUNGO / K.HIGGINS / L.LAHTINEN / M.ROTERS",
+    "minuts": 4.0,
+    "dif": -7
+   }
+  },
+  {
+   "id": 2522879,
+   "equip": "CASADEMONT ZARAGOZA",
+   "mes_usat": {
+    "quintet": "A.SHEPPARD / C.BRITO / L.FLORES / N.HERMOSA / O.BANKOLE",
+    "minuts": 6.0,
+    "dif": 8
+   },
+   "millor": {
+    "quintet": "A.SHEPPARD / C.BRITO / L.FLORES / N.HERMOSA / O.BANKOLE",
+    "minuts": 6.0,
+    "dif": 8
+   },
+   "pitjor": {
+    "quintet": "A.SHEPPARD / C.BRITO / L.FLORES / M.HEMPE / O.BANKOLE",
+    "minuts": 4.3,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2522880,
+   "equip": "BAXI FERROL",
+   "mes_usat": {
+    "quintet": "C.MELIA / E.CASTEDO / K.GALICKOVA / K.SOTOLOVÁ / M.DOOGAN",
+    "minuts": 10.2,
+    "dif": 2
+   },
+   "millor": {
+    "quintet": "C.MELIA / E.CASTEDO / K.GALICKOVA / K.SOTOLOVÁ / M.DOOGAN",
+    "minuts": 10.2,
+    "dif": 2
+   },
+   "pitjor": {
+    "quintet": "C.MELIA / E.CASTEDO / G.MESTRES / K.SOTOLOVÁ / M.DOOGAN",
+    "minuts": 6.6,
+    "dif": -1
+   }
+  },
+  {
+   "id": 2522880,
+   "equip": "CELTA FEMXA ZORKA",
+   "mes_usat": {
+    "quintet": "C.SAMSON / E.RONSIEK / L.VORPAHL / M.GAKDENG / T.SABEL",
+    "minuts": 6.5,
+    "dif": -10
+   },
+   "millor": {
+    "quintet": "C.SAMSON / D.BERMEJO / E.RONSIEK / M.GAKDENG / T.SABEL",
+    "minuts": 6.2,
+    "dif": 0
+   },
+   "pitjor": {
+    "quintet": "C.SAMSON / E.RONSIEK / L.VORPAHL / M.GAKDENG / T.SABEL",
+    "minuts": 6.5,
+    "dif": -10
+   }
   }
  ],
  "classificacio": [
   {
-   "equip": "AZULMARINO MALLORCA PALMA",
-   "V": 12,
+   "equip": "CASADEMONT ZARAGOZA",
+   "V": 13,
    "D": 1
   },
   {
-   "equip": "CASADEMONT ZARAGOZA",
+   "equip": "AZULMARINO MALLORCA PALMA",
    "V": 12,
    "D": 1
   },
@@ -1728,7 +2185,7 @@
   {
    "equip": "BAXI FERROL",
    "V": 7,
-   "D": 6
+   "D": 7
   },
   {
    "equip": "IMPULSO 360 ESTEPONA",
@@ -1771,19 +2228,19 @@
    "D": 10
   },
   {
+   "equip": "CELTA FEMXA ZORKA",
+   "V": 2,
+   "D": 12
+  },
+  {
    "equip": "DURÁN MAQUINARIA ENSINO",
    "V": 2,
    "D": 11
   },
   {
-   "equip": "CELTA FEMXA ZORKA",
-   "V": 1,
-   "D": 12
-  },
-  {
    "equip": "KUTXABANK ARASKI",
    "V": 1,
-   "D": 12
+   "D": 13
   }
  ],
  "avis": []

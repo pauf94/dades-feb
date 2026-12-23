@@ -588,6 +588,14 @@
    "z": 3.71
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "rival": "FUSTECMA NBF CASTELLÓ",
+   "metrica": "ràtio de TL",
+   "valor": 0.4386,
+   "mitjana": 0.291,
+   "z": 3.88
+  },
+  {
    "equip": "FUSTECMA NBF CASTELLÓ",
    "rival": "DOMUSA TEKNIK ISB",
    "metrica": "ràtio de TL",
@@ -618,6 +626,30 @@
    "valor": 0.2633,
    "mitjana": 0.1603,
    "z": 2.51
+  },
+  {
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "rival": "BOSONIT UNIBASKET",
+   "metrica": "punts per possessió",
+   "valor": 0.92,
+   "mitjana": 0.7517,
+   "z": 2.04
+  },
+  {
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "rival": "BOSONIT UNIBASKET",
+   "metrica": "%eFG",
+   "valor": 0.4483,
+   "mitjana": 0.3571,
+   "z": 1.65
+  },
+  {
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "rival": "BOSONIT UNIBASKET",
+   "metrica": "% rebot ofensiu",
+   "valor": 0.1667,
+   "mitjana": 0.2864,
+   "z": -2.85
   },
   {
    "equip": "SPAR GRAN CANARIA",
@@ -1039,9 +1071,9 @@
    "pm": 10,
    "doble_doble": true,
    "TS": 0.597,
-   "VAL_mitjana": 13,
-   "z": 3.02,
-   "partits_previs": 3
+   "VAL_mitjana": 12.5,
+   "z": 3.57,
+   "partits_previs": 4
   },
   {
    "id": 2524493,
@@ -1199,9 +1231,9 @@
    "pm": 15,
    "doble_doble": false,
    "TS": 1.027,
-   "VAL_mitjana": 12.33,
-   "z": 1.4,
-   "partits_previs": 3
+   "VAL_mitjana": 11.25,
+   "z": 1.71,
+   "partits_previs": 4
   },
   {
    "id": 2524488,
@@ -1219,9 +1251,9 @@
    "pm": 18,
    "doble_doble": true,
    "TS": 0.49,
-   "VAL_mitjana": 6,
-   "z": 1.22,
-   "partits_previs": 3
+   "VAL_mitjana": 7,
+   "z": 1.33,
+   "partits_previs": 4
   },
   {
    "id": 2524489,
@@ -1259,9 +1291,9 @@
    "pm": 8,
    "doble_doble": false,
    "TS": 0.53,
-   "VAL_mitjana": 7,
-   "z": 1.76,
-   "partits_previs": 3
+   "VAL_mitjana": 8.75,
+   "z": 1.5,
+   "partits_previs": 4
   },
   {
    "id": 2524494,
@@ -1710,9 +1742,14 @@
    "D": 1
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 3,
+   "D": 2
+  },
+  {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 3,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
@@ -1722,11 +1759,6 @@
   {
    "equip": "RECOLETAS ZAMORA",
    "V": 3,
-   "D": 2
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 2,
    "D": 2
   },
   {

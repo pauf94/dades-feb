@@ -616,24 +616,24 @@
    "rival": "BOSONIT UNIBASKET",
    "metrica": "punts per possessió",
    "valor": 0.6941,
-   "mitjana": 0.8763,
-   "z": -2.0
+   "mitjana": 0.8653,
+   "z": -1.84
   },
   {
    "equip": "DOMUSA TEKNIK ISB",
    "rival": "BOSONIT UNIBASKET",
    "metrica": "%eFG",
    "valor": 0.3448,
-   "mitjana": 0.4497,
-   "z": -1.67
+   "mitjana": 0.4475,
+   "z": -1.72
   },
   {
    "equip": "DOMUSA TEKNIK ISB",
    "rival": "BOSONIT UNIBASKET",
    "metrica": "% rebot ofensiu",
    "valor": 0.1176,
-   "mitjana": 0.3776,
-   "z": -2.36
+   "mitjana": 0.3669,
+   "z": -2.28
   },
   {
    "equip": "UNICAJA MIJAS",
@@ -888,9 +888,9 @@
    "pm": -12,
    "doble_doble": false,
    "TS": 0.501,
-   "VAL_mitjana": 16,
-   "z": 1.05,
-   "partits_previs": 9
+   "VAL_mitjana": 15.2,
+   "z": 1.14,
+   "partits_previs": 10
   },
   {
    "id": 2524541,
@@ -1008,9 +1008,9 @@
    "pm": 2,
    "doble_doble": false,
    "TS": 0.68,
-   "VAL_mitjana": 10.89,
-   "z": 1.03,
-   "partits_previs": 9
+   "VAL_mitjana": 11.9,
+   "z": 0.84,
+   "partits_previs": 10
   },
   {
    "id": 2524538,
@@ -1208,9 +1208,9 @@
    "pm": -12,
    "doble_doble": false,
    "TS": 0.727,
-   "VAL_mitjana": 2.33,
-   "z": 2.56,
-   "partits_previs": 9
+   "VAL_mitjana": 2.5,
+   "z": 2.61,
+   "partits_previs": 10
   },
   {
    "id": 2524538,
@@ -1749,7 +1749,7 @@
   {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 5,
-   "D": 5
+   "D": 6
   },
   {
    "equip": "RECOLETAS ZAMORA",
@@ -1772,13 +1772,13 @@
    "D": 7
   },
   {
-   "equip": "MIPELLETYMAS B.F. LEON",
+   "equip": "DOMUSA TEKNIK ISB",
    "V": 4,
    "D": 7
   },
   {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 3,
+   "equip": "MIPELLETYMAS B.F. LEON",
+   "V": 4,
    "D": 7
   },
   {

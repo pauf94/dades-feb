@@ -1349,9 +1349,14 @@
    "D": 1
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 2,
+   "D": 2
+  },
+  {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 2,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
@@ -1377,11 +1382,6 @@
    "equip": "BOSONIT UNIBASKET",
    "V": 1,
    "D": 3
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 1,
-   "D": 2
   },
   {
    "equip": "LA LAGUNA TOYOTA ADAREVA",

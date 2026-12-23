@@ -568,8 +568,8 @@
    "rival": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
    "metrica": "punts rebuts per possessió",
    "valor": 0.9026,
-   "mitjana": 0.744,
-   "z": 1.52
+   "mitjana": 0.7484,
+   "z": 1.7
   },
   {
    "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
@@ -1156,9 +1156,9 @@
    "pm": 9,
    "doble_doble": false,
    "TS": 0.83,
-   "VAL_mitjana": 9,
-   "z": 1.2,
-   "partits_previs": 4
+   "VAL_mitjana": 9.2,
+   "z": 1.36,
+   "partits_previs": 5
   },
   {
    "id": 2524502,
@@ -1416,9 +1416,9 @@
    "pm": -6,
    "doble_doble": false,
    "TS": 0.615,
-   "VAL_mitjana": 14.67,
-   "z": -0.05,
-   "partits_previs": 3
+   "VAL_mitjana": 12.5,
+   "z": 0.13,
+   "partits_previs": 4
   },
   {
    "id": 2524498,
@@ -1461,6 +1461,26 @@
    "partits_previs": 5
   },
   {
+   "id": 2524495,
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "jugadora": "E. MORALES LÓPEZ",
+   "min": 20.25,
+   "PT": 8,
+   "REB": 3,
+   "AS": 1,
+   "BP": 3,
+   "T2": "3/6",
+   "T3": "0/1",
+   "TL": "2/4",
+   "VAL": 5,
+   "pm": -9,
+   "doble_doble": false,
+   "TS": 0.457,
+   "VAL_mitjana": 14.2,
+   "z": -2.13,
+   "partits_previs": 5
+  },
+  {
    "id": 2524500,
    "equip": "OSES CONSTRUCCION",
    "jugadora": "S. SMITH",
@@ -1498,6 +1518,26 @@
    "TS": 0.45,
    "VAL_mitjana": 0.6,
    "z": 1.91,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524495,
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "jugadora": "X. SALZMANN ROMEU",
+   "min": 13.58,
+   "PT": 3,
+   "REB": 2,
+   "AS": 1,
+   "BP": 0,
+   "T2": "1/2",
+   "T3": "0/1",
+   "TL": "1/2",
+   "VAL": 4,
+   "pm": 6,
+   "doble_doble": false,
+   "TS": 0.387,
+   "VAL_mitjana": 0.6,
+   "z": 2.98,
    "partits_previs": 5
   },
   {
@@ -1578,6 +1618,26 @@
    "TS": 0.0,
    "VAL_mitjana": 7.8,
    "z": -2.24,
+   "partits_previs": 5
+  },
+  {
+   "id": 2524502,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "A. NDIBA SUNGULIA",
+   "min": 15.55,
+   "PT": 1,
+   "REB": 2,
+   "AS": 0,
+   "BP": 1,
+   "T2": "0/3",
+   "T3": "0/0",
+   "TL": "1/2",
+   "VAL": -2,
+   "pm": -13,
+   "doble_doble": false,
+   "TS": 0.129,
+   "VAL_mitjana": 12,
+   "z": -2.47,
    "partits_previs": 5
   },
   {
@@ -1689,7 +1749,7 @@
    "clutch": {
     "minuts": 0.4,
     "parcial": "RECOLETAS ZAMORA 4-1 DOMUSA TEKNIK ISB",
-    "destacada": "L. SOARES JOSEFINO"
+    "destacada": "K. BENITEZ DE LA ROSA"
    }
   }
  ],
@@ -2018,9 +2078,14 @@
    "D": 3
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 3,
+   "D": 3
+  },
+  {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 3,
-   "D": 2
+   "D": 3
   },
   {
    "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
@@ -2040,11 +2105,6 @@
   {
    "equip": "UNICAJA MIJAS",
    "V": 3,
-   "D": 3
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 2,
    "D": 3
   },
   {

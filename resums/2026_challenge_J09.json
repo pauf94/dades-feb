@@ -1058,8 +1058,8 @@
    "rival": "UNICAJA MIJAS",
    "metrica": "punts per possessió",
    "valor": 0.6525,
-   "mitjana": 0.8001,
-   "z": -1.62
+   "mitjana": 0.7904,
+   "z": -1.55
   },
   {
    "equip": "UNICAJA MIJAS",
@@ -1090,8 +1090,8 @@
    "rival": "MIPELLETYMAS B.F. LEON",
    "metrica": "ràtio de TL",
    "valor": 0.1972,
-   "mitjana": 0.3519,
-   "z": -1.65
+   "mitjana": 0.3442,
+   "z": -1.64
   },
   {
    "equip": "BOSONIT UNIBASKET",
@@ -1334,6 +1334,14 @@
    "z": 3.15
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "rival": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
+   "metrica": "punts per possessió",
+   "valor": 0.9894,
+   "mitjana": 0.8498,
+   "z": 1.51
+  },
+  {
    "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
    "rival": "DOMUSA TEKNIK ISB",
    "metrica": "punts per possessió",
@@ -1402,16 +1410,16 @@
    "rival": "RECOLETAS ZAMORA",
    "metrica": "ràtio de TL",
    "valor": 0.1692,
-   "mitjana": 0.352,
-   "z": -1.79
+   "mitjana": 0.3411,
+   "z": -1.73
   },
   {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "rival": "RECOLETAS ZAMORA",
    "metrica": "ritme",
    "valor": 69.38,
-   "mitjana": 79.0571,
-   "z": -1.85
+   "mitjana": 79.165,
+   "z": -2.01
   }
  ],
  "sorpreses": [
@@ -2087,9 +2095,9 @@
    "pm": 0,
    "doble_doble": false,
    "TS": 0.651,
-   "VAL_mitjana": 7.71,
-   "z": 2.46,
-   "partits_previs": 7
+   "VAL_mitjana": 6.25,
+   "z": 2.27,
+   "partits_previs": 8
   },
   {
    "id": 2524522,
@@ -2207,9 +2215,9 @@
    "pm": -2,
    "doble_doble": true,
    "TS": 0.536,
-   "VAL_mitjana": 12.86,
-   "z": 1.06,
-   "partits_previs": 7
+   "VAL_mitjana": 12.62,
+   "z": 1.18,
+   "partits_previs": 8
   },
   {
    "id": 2524522,
@@ -2407,9 +2415,9 @@
    "pm": 9,
    "doble_doble": false,
    "TS": 0.615,
-   "VAL_mitjana": 16.57,
-   "z": -0.24,
-   "partits_previs": 7
+   "VAL_mitjana": 15.5,
+   "z": -0.07,
+   "partits_previs": 8
   },
   {
    "id": 2524532,
@@ -2447,9 +2455,9 @@
    "pm": -4,
    "doble_doble": false,
    "TS": 0.441,
-   "VAL_mitjana": 16.57,
-   "z": -0.56,
-   "partits_previs": 7
+   "VAL_mitjana": 15.5,
+   "z": -0.37,
+   "partits_previs": 8
   },
   {
    "id": 2524525,
@@ -2569,26 +2577,6 @@
    "TS": 0.405,
    "VAL_mitjana": 2.86,
    "z": 1.81,
-   "partits_previs": 7
-  },
-  {
-   "id": 2524531,
-   "equip": "DOMUSA TEKNIK ISB",
-   "jugadora": "M. GUTIERREZ IBAÑEZ",
-   "min": 18.48,
-   "PT": 8,
-   "REB": 4,
-   "AS": 1,
-   "BP": 1,
-   "T2": "2/2",
-   "T3": "1/2",
-   "TL": "1/2",
-   "VAL": 11,
-   "pm": -3,
-   "doble_doble": false,
-   "TS": 0.82,
-   "VAL_mitjana": 2.86,
-   "z": 2.25,
    "partits_previs": 7
   },
   {
@@ -2727,9 +2715,9 @@
    "pm": -2,
    "doble_doble": false,
    "TS": 0.168,
-   "VAL_mitjana": 12.86,
-   "z": -2.38,
-   "partits_previs": 7
+   "VAL_mitjana": 12.62,
+   "z": -2.51,
+   "partits_previs": 8
   },
   {
    "id": 2524527,
@@ -2767,9 +2755,9 @@
    "pm": 5,
    "doble_doble": false,
    "TS": 0.425,
-   "VAL_mitjana": 4.71,
-   "z": -1.89,
-   "partits_previs": 7
+   "VAL_mitjana": 4.5,
+   "z": -1.97,
+   "partits_previs": 8
   },
   {
    "id": 2524532,
@@ -3603,7 +3591,7 @@
   {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 5,
-   "D": 4
+   "D": 5
   },
   {
    "equip": "RECOLETAS ZAMORA",
@@ -3621,6 +3609,11 @@
    "D": 5
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 4,
+   "D": 6
+  },
+  {
    "equip": "MIPELLETYMAS B.F. LEON",
    "V": 4,
    "D": 6
@@ -3629,11 +3622,6 @@
    "equip": "BOSONIT UNIBASKET",
    "V": 3,
    "D": 7
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 3,
-   "D": 6
   },
   {
    "equip": "LA LAGUNA TOYOTA ADAREVA",

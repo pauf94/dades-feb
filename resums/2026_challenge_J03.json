@@ -560,6 +560,76 @@
      "net": 0.093
     }
    ]
+  },
+  {
+   "id": 2524479,
+   "equips": [
+    "MCR LIMA-HORTA BARCELONA",
+    "DOMUSA TEKNIK ISB"
+   ],
+   "marcador": [
+    57,
+    62
+   ],
+   "data": "21/12/2026",
+   "parcials": [
+    "14/20",
+    "12/10",
+    "16/22",
+    "15/10"
+   ],
+   "metriques": [
+    {
+     "PF": 57,
+     "PR": 62,
+     "poss": 78.92,
+     "ritme": 79.92,
+     "OER": 0.7223,
+     "DER": 0.7662,
+     "eFG": 0.3824,
+     "eFG_riv": 0.4274,
+     "pRO": 0.2273,
+     "pRD": 0.7297,
+     "pBP": 0.1647,
+     "pBP_riv": 0.2595,
+     "FTr": 0.2647,
+     "t3r": 0.4118,
+     "pT2": 0.425,
+     "pT3": 0.2143,
+     "pTL": 0.2778,
+     "pAS": 0.6957,
+     "RO": 10,
+     "BP": 13,
+     "BR": 13,
+     "AS": 16,
+     "net": -0.0439
+    },
+    {
+     "PF": 62,
+     "PR": 57,
+     "poss": 80.92,
+     "ritme": 79.92,
+     "OER": 0.7662,
+     "DER": 0.7223,
+     "eFG": 0.4274,
+     "eFG_riv": 0.3824,
+     "pRO": 0.2703,
+     "pRD": 0.7727,
+     "pBP": 0.2595,
+     "pBP_riv": 0.1647,
+     "FTr": 0.2903,
+     "t3r": 0.3387,
+     "pT2": 0.3171,
+     "pT3": 0.4286,
+     "pTL": 0.5,
+     "pAS": 0.9091,
+     "RO": 10,
+     "BP": 21,
+     "BR": 7,
+     "AS": 20,
+     "net": 0.0439
+    }
+   ]
   }
  ],
  "desviacions": [],
@@ -876,6 +946,26 @@
    "partits_previs": 2
   },
   {
+   "id": 2524479,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "A. NDIBA SUNGULIA",
+   "min": 25.23,
+   "PT": 10,
+   "REB": 13,
+   "AS": 2,
+   "BP": 2,
+   "T2": "4/8",
+   "T3": "0/0",
+   "TL": "2/2",
+   "VAL": 21,
+   "pm": 1,
+   "doble_doble": true,
+   "TS": 0.563,
+   "VAL_mitjana": 11,
+   "z": 3.54,
+   "partits_previs": 2
+  },
+  {
    "id": 2524472,
    "equip": "OSES CONSTRUCCION",
    "jugadora": "C. CAPELLAN SANTANA",
@@ -933,6 +1023,26 @@
    "TS": 0.931,
    "VAL_mitjana": 4,
    "z": 2.47,
+   "partits_previs": 2
+  },
+  {
+   "id": 2524479,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "M. GUTIERREZ IBAÑEZ",
+   "min": 31.13,
+   "PT": 15,
+   "REB": 5,
+   "AS": 2,
+   "BP": 2,
+   "T2": "2/4",
+   "T3": "3/4",
+   "TL": "2/3",
+   "VAL": 18,
+   "pm": 12,
+   "doble_doble": false,
+   "TS": 0.805,
+   "VAL_mitjana": 3.5,
+   "z": 1.86,
    "partits_previs": 2
   },
   {
@@ -1014,6 +1124,26 @@
    "VAL_mitjana": 16.5,
    "z": -0.99,
    "partits_previs": 2
+  },
+  {
+   "id": 2524479,
+   "equip": "DOMUSA TEKNIK ISB",
+   "jugadora": "M. FALL",
+   "min": 14.73,
+   "PT": 10,
+   "REB": 10,
+   "AS": 0,
+   "BP": 1,
+   "T2": "4/11",
+   "T3": "0/0",
+   "TL": "2/7",
+   "VAL": 10,
+   "pm": 4,
+   "doble_doble": true,
+   "TS": 0.355,
+   "VAL_mitjana": 0.5,
+   "z": 2.69,
+   "partits_previs": 2
   }
  ],
  "finals_ajustats": [
@@ -1076,7 +1206,25 @@
    "clutch": {
     "minuts": 4.9,
     "parcial": "MELILLA CIUDAD DEL DEPORTE LA SALLE 8-11 RECOLETAS ZAMORA",
-    "destacada": "E. MORENO FERNANDEZ"
+    "destacada": "A. SENOSIAIN VERGARACHEA"
+   }
+  },
+  {
+   "id": 2524479,
+   "equips": [
+    "MCR LIMA-HORTA BARCELONA",
+    "DOMUSA TEKNIK ISB"
+   ],
+   "marcador": [
+    57,
+    62
+   ],
+   "marge_a_5_min": -5,
+   "marge_minim": 3,
+   "clutch": {
+    "minuts": 3.5,
+    "parcial": "MCR LIMA-HORTA BARCELONA 2-5 DOMUSA TEKNIK ISB",
+    "destacada": "A. NDIBA SUNGULIA"
    }
   }
  ],
@@ -1376,6 +1524,44 @@
     "minuts": 4.3,
     "dif": -3
    }
+  },
+  {
+   "id": 2524479,
+   "equip": "MCR LIMA-HORTA BARCELONA",
+   "mes_usat": {
+    "quintet": "C.RIPOLL / E.MORALES / L.ROIG / L.SOLER / M.AGUADO",
+    "minuts": 5.4,
+    "dif": -12
+   },
+   "millor": {
+    "quintet": "A.BADOSA / E.MORALES / L.ROIG / L.SOLER / M.AGUADO",
+    "minuts": 5.0,
+    "dif": 4
+   },
+   "pitjor": {
+    "quintet": "C.RIPOLL / E.MORALES / L.ROIG / L.SOLER / M.AGUADO",
+    "minuts": 5.4,
+    "dif": -12
+   }
+  },
+  {
+   "id": 2524479,
+   "equip": "DOMUSA TEKNIK ISB",
+   "mes_usat": {
+    "quintet": "A.ESNAL / A.NDIBA / G.LEAUPEPE / L.FINAU / M.GUTIERREZ",
+    "minuts": 6.1,
+    "dif": -3
+   },
+   "millor": {
+    "quintet": "A.ESNAL / A.NDIBA / G.LEAUPEPE / J.CARMONA / M.GUTIERREZ",
+    "minuts": 5.7,
+    "dif": 10
+   },
+   "pitjor": {
+    "quintet": "A.LIZUNDIA / A.MASTRAL / D.GUTIERREZ / L.FINAU / M.FALL",
+    "minuts": 5.5,
+    "dif": -6
+   }
   }
  ],
  "classificacio": [
@@ -1400,9 +1586,14 @@
    "D": 0
   },
   {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 2,
+   "D": 2
+  },
+  {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 2,
-   "D": 1
+   "D": 2
   },
   {
    "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
@@ -1426,11 +1617,6 @@
   },
   {
    "equip": "BOSONIT UNIBASKET",
-   "V": 1,
-   "D": 2
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
    "V": 1,
    "D": 2
   },

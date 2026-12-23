@@ -599,26 +599,34 @@
   {
    "equip": "DOMUSA TEKNIK ISB",
    "rival": "CLUB JOVENTUT BADALONA",
+   "metrica": "%eFG",
+   "valor": 0.52,
+   "mitjana": 0.4346,
+   "z": 1.66
+  },
+  {
+   "equip": "DOMUSA TEKNIK ISB",
+   "rival": "CLUB JOVENTUT BADALONA",
    "metrica": "% rebot ofensiu",
    "valor": 0.5714,
-   "mitjana": 0.3598,
-   "z": 2.05
+   "mitjana": 0.347,
+   "z": 2.24
   },
   {
    "equip": "DOMUSA TEKNIK ISB",
    "rival": "CLUB JOVENTUT BADALONA",
    "metrica": "% pèrdues",
    "valor": 0.3919,
-   "mitjana": 0.2666,
-   "z": 2.04
+   "mitjana": 0.2656,
+   "z": 2.25
   },
   {
    "equip": "DOMUSA TEKNIK ISB",
    "rival": "CLUB JOVENTUT BADALONA",
    "metrica": "ràtio de TL",
    "valor": 0.5,
-   "mitjana": 0.3273,
-   "z": 2.34
+   "mitjana": 0.322,
+   "z": 2.58
   },
   {
    "equip": "UNICAJA MIJAS",
@@ -673,16 +681,16 @@
    "rival": "OSES CONSTRUCCION",
    "metrica": "punts rebuts per possessió",
    "valor": 1.1445,
-   "mitjana": 0.7631,
-   "z": 3.56
+   "mitjana": 0.7635,
+   "z": 3.89
   },
   {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "rival": "OSES CONSTRUCCION",
    "metrica": "% pèrdues",
    "valor": 0.3342,
-   "mitjana": 0.171,
-   "z": 7.31
+   "mitjana": 0.1701,
+   "z": 8.0
   },
   {
    "equip": "SPAR GRAN CANARIA",
@@ -1106,9 +1114,9 @@
    "pm": 6,
    "doble_doble": true,
    "TS": 0.694,
-   "VAL_mitjana": 12.83,
-   "z": 1.35,
-   "partits_previs": 6
+   "VAL_mitjana": 12.43,
+   "z": 1.51,
+   "partits_previs": 7
   },
   {
    "id": 2524518,
@@ -1186,9 +1194,9 @@
    "pm": 1,
    "doble_doble": false,
    "TS": 0.788,
-   "VAL_mitjana": 15.67,
-   "z": 0.97,
-   "partits_previs": 6
+   "VAL_mitjana": 14.57,
+   "z": 1.12,
+   "partits_previs": 7
   },
   {
    "id": 2524517,
@@ -1453,6 +1461,26 @@
   {
    "id": 2524516,
    "equip": "MCR LIMA-HORTA BARCELONA",
+   "jugadora": "L. SOLER MADARIAGA",
+   "min": 28.92,
+   "PT": 6,
+   "REB": 5,
+   "AS": 2,
+   "BP": 0,
+   "T2": "2/3",
+   "T3": "0/1",
+   "TL": "2/2",
+   "VAL": 11,
+   "pm": -30,
+   "doble_doble": false,
+   "TS": 0.615,
+   "VAL_mitjana": 5,
+   "z": 1.96,
+   "partits_previs": 7
+  },
+  {
+   "id": 2524516,
+   "equip": "MCR LIMA-HORTA BARCELONA",
    "jugadora": "M. COS MORALES",
    "min": 28.13,
    "PT": 14,
@@ -1466,9 +1494,9 @@
    "pm": -41,
    "doble_doble": false,
    "TS": 0.595,
-   "VAL_mitjana": 1.33,
-   "z": 3.58,
-   "partits_previs": 6
+   "VAL_mitjana": 1.29,
+   "z": 3.93,
+   "partits_previs": 7
   },
   {
    "id": 2524515,
@@ -2048,12 +2076,17 @@
   {
    "equip": "MCR LIMA-HORTA BARCELONA",
    "V": 4,
-   "D": 3
+   "D": 4
   },
   {
    "equip": "SPAR GRAN CANARIA",
    "V": 4,
    "D": 4
+  },
+  {
+   "equip": "DOMUSA TEKNIK ISB",
+   "V": 3,
+   "D": 5
   },
   {
    "equip": "MIPELLETYMAS B.F. LEON",
@@ -2069,11 +2102,6 @@
    "equip": "BOSONIT UNIBASKET",
    "V": 2,
    "D": 6
-  },
-  {
-   "equip": "DOMUSA TEKNIK ISB",
-   "V": 2,
-   "D": 5
   },
   {
    "equip": "LA LAGUNA TOYOTA ADAREVA",

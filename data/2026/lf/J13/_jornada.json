@@ -59,7 +59,7 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-12-21T18:36:25.460147+00:00",
+ "generated": "2026-12-23T11:58:16.785735+00:00",
  "games": [
   {
    "id": 2522871,
@@ -175,28 +175,39 @@
   },
   {
    "id": 2522879,
-   "error": "sense_acta",
+   "teams": [
+    "KUTXABANK ARASKI",
+    "CASADEMONT ZARAGOZA"
+   ],
+   "score": [
+    72,
+    93
+   ],
+   "error": null,
    "date": "22/12/2026",
-   "fila": "KUTXABANK ARASKI - CASADEMONT ZARAGOZA *-* 22/12/2026 19:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522880,
-   "error": "sense_acta",
+   "teams": [
+    "BAXI FERROL",
+    "CELTA FEMXA ZORKA"
+   ],
+   "score": [
+    76,
+    79
+   ],
+   "error": null,
    "date": "22/12/2026",
-   "fila": "BAXI FERROL - CELTA FEMXA ZORKA *-* 22/12/2026 21:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   }
  ],
- "pendents": [
-  {
-   "id": 2522879,
-   "date": "22/12/2026",
-   "fila": "KUTXABANK ARASKI - CASADEMONT ZARAGOZA *-* 22/12/2026 19:00"
-  },
-  {
-   "id": 2522880,
-   "date": "22/12/2026",
-   "fila": "BAXI FERROL - CELTA FEMXA ZORKA *-* 22/12/2026 21:00"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }

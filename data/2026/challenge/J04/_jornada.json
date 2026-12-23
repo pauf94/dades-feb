@@ -61,13 +61,24 @@
   2524479
  ],
  "ids_method": 3,
- "generated": "2026-12-21T18:36:29.741245+00:00",
+ "generated": "2026-12-23T12:00:18.362612+00:00",
  "games": [
   {
    "id": 2524479,
-   "error": "sense_acta",
+   "teams": [
+    "MCR LIMA-HORTA BARCELONA",
+    "DOMUSA TEKNIK ISB"
+   ],
+   "score": [
+    57,
+    62
+   ],
+   "error": null,
    "date": "21/12/2026",
-   "fila": "MCR LIMA-HORTA BARCELONA - DOMUSA TEKNIK ISB *-* 21/12/2026 20:45"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524480,
@@ -168,12 +179,6 @@
    "shots_ok": false
   }
  ],
- "pendents": [
-  {
-   "id": 2524479,
-   "date": "21/12/2026",
-   "fila": "MCR LIMA-HORTA BARCELONA - DOMUSA TEKNIK ISB *-* 21/12/2026 20:45"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }
