@@ -59,7 +59,7 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-12-23T11:58:41.048191+00:00",
+ "generated": "2026-12-24T12:10:06.519233+00:00",
  "games": [
   {
    "id": 2522879,
@@ -71,12 +71,9 @@
     72,
     93
    ],
-   "error": null,
    "date": "22/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2522880,
@@ -88,18 +85,26 @@
     76,
     79
    ],
-   "error": null,
    "date": "22/12/2026",
+   "pbp_ok": true,
+   "shots_ok": true
+  },
+  {
+   "id": 2522881,
+   "teams": [
+    "CADI LA SEU",
+    "SPAR GIRONA"
+   ],
+   "score": [
+    76,
+    84
+   ],
+   "error": null,
+   "date": "23/12/2026",
    "pbp_ok": true,
    "shots_ok": true,
    "shot_mismatch": [],
    "shot_orphans": []
-  },
-  {
-   "id": 2522881,
-   "error": "sense_acta",
-   "date": "23/12/2026",
-   "fila": "CADI LA SEU - SPAR GIRONA *-* 23/12/2026 20:45"
   },
   {
    "id": 2522882,
@@ -111,12 +116,9 @@
     51,
     72
    ],
-   "error": null,
    "date": "22/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2522883,
@@ -128,12 +130,9 @@
     69,
     82
    ],
-   "error": null,
    "date": "22/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2522884,
@@ -145,12 +144,9 @@
     73,
     61
    ],
-   "error": null,
    "date": "22/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2522885,
@@ -162,12 +158,9 @@
     76,
     54
    ],
-   "error": null,
    "date": "22/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   },
   {
    "id": 2522886,
@@ -179,20 +172,11 @@
     73,
     77
    ],
-   "error": null,
    "date": "22/12/2026",
    "pbp_ok": true,
-   "shots_ok": true,
-   "shot_mismatch": [],
-   "shot_orphans": []
+   "shots_ok": true
   }
  ],
- "pendents": [
-  {
-   "id": 2522881,
-   "date": "23/12/2026",
-   "fila": "CADI LA SEU - SPAR GIRONA *-* 23/12/2026 20:45"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }

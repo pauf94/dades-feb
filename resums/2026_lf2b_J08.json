@@ -1290,17 +1290,17 @@
    "id": 2524929,
    "equip": "GEIEG PACISA",
    "mes_usat": {
-    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ COLOMER / R.CALVET",
     "minuts": 5.0,
     "dif": -4
    },
    "millor": {
-    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ COLOMER / R.CALVET",
     "minuts": 5.0,
     "dif": -4
    },
    "pitjor": {
-    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ COLOMER / R.CALVET",
     "minuts": 5.0,
     "dif": -4
    }

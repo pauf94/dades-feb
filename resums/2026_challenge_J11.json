@@ -592,16 +592,8 @@
    "rival": "MIPELLETYMAS B.F. LEON",
    "metrica": "punts per possessió",
    "valor": 1.1292,
-   "mitjana": 0.945,
-   "z": 2.97
-  },
-  {
-   "equip": "CLUB JOVENTUT BADALONA",
-   "rival": "MIPELLETYMAS B.F. LEON",
-   "metrica": "% pèrdues",
-   "valor": 0.0788,
-   "mitjana": 0.2485,
-   "z": -2.38
+   "mitjana": 0.9701,
+   "z": 1.67
   },
   {
    "equip": "BOSONIT UNIBASKET",
@@ -680,16 +672,16 @@
    "rival": "LA LAGUNA TOYOTA ADAREVA",
    "metrica": "punts per possessió",
    "valor": 1.2121,
-   "mitjana": 0.9835,
-   "z": 1.94
+   "mitjana": 0.9838,
+   "z": 2.06
   },
   {
    "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
    "rival": "LA LAGUNA TOYOTA ADAREVA",
    "metrica": "% pèrdues",
    "valor": 0.0964,
-   "mitjana": 0.2004,
-   "z": -2.24
+   "mitjana": 0.1993,
+   "z": -2.34
   },
   {
    "equip": "RECOLETAS ZAMORA",
@@ -828,9 +820,9 @@
    "pm": 20,
    "doble_doble": true,
    "TS": 0.8,
-   "VAL_mitjana": 18.44,
-   "z": 1.67,
-   "partits_previs": 9
+   "VAL_mitjana": 16.9,
+   "z": 1.61,
+   "partits_previs": 10
   },
   {
    "id": 2524541,
@@ -1088,9 +1080,9 @@
    "pm": 19,
    "doble_doble": false,
    "TS": 0.649,
-   "VAL_mitjana": 5.5,
-   "z": 3.33,
-   "partits_previs": 6
+   "VAL_mitjana": 7,
+   "z": 1.97,
+   "partits_previs": 7
   },
   {
    "id": 2524540,
@@ -1108,9 +1100,9 @@
    "pm": 17,
    "doble_doble": false,
    "TS": 0.751,
-   "VAL_mitjana": 3.78,
-   "z": 2.52,
-   "partits_previs": 9
+   "VAL_mitjana": 4.5,
+   "z": 2.3,
+   "partits_previs": 10
   },
   {
    "id": 2524535,
@@ -1168,9 +1160,9 @@
    "pm": 21,
    "doble_doble": false,
    "TS": 0.444,
-   "VAL_mitjana": 5.88,
-   "z": 1.84,
-   "partits_previs": 8
+   "VAL_mitjana": 5.33,
+   "z": 1.93,
+   "partits_previs": 9
   },
   {
    "id": 2524538,
@@ -1724,11 +1716,11 @@
   {
    "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
    "V": 10,
-   "D": 0
+   "D": 1
   },
   {
    "equip": "CLUB JOVENTUT BADALONA",
-   "V": 8,
+   "V": 9,
    "D": 1
   },
   {

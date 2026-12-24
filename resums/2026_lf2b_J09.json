@@ -829,7 +829,7 @@
    "a": "Q1 06:59",
    "marcador": "2-2 → 10-2",
    "quintet": "A.FARELL / A.MAGRIÑA / A.SISNIEGA / M.PICO / N.LEMONGANG",
-   "quintet_rival": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ / R.CALVET",
+   "quintet_rival": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ COLOMER / R.CALVET",
    "temps_mort": [
     "Q1 06:59"
    ]
@@ -1351,7 +1351,7 @@
    "clutch": {
     "minuts": 5.2,
     "parcial": "BASKET ALMEDA 10-7 DISHELEC 65 VILADECANS",
-    "destacada": "L. PEREZ TARIFA"
+    "destacada": "C. ORTAS NET"
    }
   },
   {
@@ -1617,7 +1617,7 @@
    "id": 2524941,
    "equip": "GEIEG PACISA",
    "mes_usat": {
-    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ COLOMER / R.CALVET",
     "minuts": 5.4,
     "dif": -6
    },
@@ -1627,7 +1627,7 @@
     "dif": -2
    },
    "pitjor": {
-    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / C.CALVET / H.CONDOM / J.FERNANDEZ COLOMER / R.CALVET",
     "minuts": 5.4,
     "dif": -6
    }

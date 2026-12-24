@@ -785,7 +785,7 @@
    "de": "Q3 07:26",
    "a": "Q3 05:39",
    "marcador": "49-34 → 49-46",
-   "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ / R.CALVET",
+   "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ PINSACH / R.CALVET",
    "quintet_rival": "A.GONZÁLEZ / E.KUBALA / J.MEJIAS / L.FLETA / S.VALENCIA",
    "temps_mort": [
     "Q3 06:30"
@@ -862,7 +862,7 @@
    "a": "Q3 08:15",
    "marcador": "40-34 → 49-34",
    "quintet": "A.BOURGAREL / A.LINARES / J.MEJIAS / L.CRUZADO / L.FLETA",
-   "quintet_rival": "A.COMA / C.MORENO / J.FERNANDEZ / M.CARBO / R.CALVET",
+   "quintet_rival": "A.COMA / C.MORENO / J.FERNANDEZ PINSACH / M.CARBO / R.CALVET",
    "temps_mort": [
     "Q3 08:15"
    ]
@@ -1319,18 +1319,18 @@
    "id": 2524911,
    "equip": "GEIEG PACISA",
    "mes_usat": {
-    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ PINSACH / R.CALVET",
     "minuts": 8.1,
     "dif": -4
    },
    "millor": {
-    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ PINSACH / R.CALVET",
     "minuts": 8.1,
     "dif": -4
    },
    "pitjor": {
-    "quintet": "A.COMA / C.MORENTE / H.CONDOM / J.FERNANDEZ / R.CALVET",
-    "minuts": 4.4,
+    "quintet": "A.COMA / C.MORENTE / H.CONDOM / J.FERNANDEZ PINSACH / R.CALVET",
+    "minuts": 4.1,
     "dif": -6
    }
   },

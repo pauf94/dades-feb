@@ -2,6 +2,76 @@
  "jornada": 14,
  "partits": [
   {
+   "id": 2522881,
+   "equips": [
+    "CADI LA SEU",
+    "SPAR GIRONA"
+   ],
+   "marcador": [
+    76,
+    84
+   ],
+   "data": "23/12/2026",
+   "parcials": [
+    "15/23",
+    "21/16",
+    "19/19",
+    "21/26"
+   ],
+   "metriques": [
+    {
+     "PF": 76,
+     "PR": 84,
+     "poss": 72.4,
+     "ritme": 70.1,
+     "OER": 1.0497,
+     "DER": 1.2389,
+     "eFG": 0.4928,
+     "eFG_riv": 0.5635,
+     "pRO": 0.1818,
+     "pRD": 0.6452,
+     "pBP": 0.0691,
+     "pBP_riv": 0.1032,
+     "FTr": 0.1449,
+     "t3r": 0.3043,
+     "pT2": 0.5208,
+     "pT3": 0.2857,
+     "pTL": 0.8,
+     "pAS": 0.4839,
+     "RO": 6,
+     "BP": 5,
+     "BR": 3,
+     "AS": 15,
+     "net": -0.1892
+    },
+    {
+     "PF": 84,
+     "PR": 76,
+     "poss": 67.8,
+     "ritme": 70.1,
+     "OER": 1.2389,
+     "DER": 1.0497,
+     "eFG": 0.5635,
+     "eFG_riv": 0.4928,
+     "pRO": 0.3548,
+     "pRD": 0.8182,
+     "pBP": 0.1032,
+     "pBP_riv": 0.0691,
+     "FTr": 0.3175,
+     "t3r": 0.4444,
+     "pT2": 0.5429,
+     "pT3": 0.3929,
+     "pTL": 0.65,
+     "pAS": 0.5,
+     "RO": 11,
+     "BP": 7,
+     "BR": 3,
+     "AS": 15,
+     "net": 0.1892
+    }
+   ]
+  },
+  {
    "id": 2522882,
    "equips": [
     "DURÁN MAQUINARIA ENSINO",
@@ -354,6 +424,22 @@
  ],
  "desviacions": [
   {
+   "equip": "CADI LA SEU",
+   "rival": "SPAR GIRONA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.2389,
+   "mitjana": 0.9226,
+   "z": 1.96
+  },
+  {
+   "equip": "CADI LA SEU",
+   "rival": "SPAR GIRONA",
+   "metrica": "% pèrdues",
+   "valor": 0.0691,
+   "mitjana": 0.1999,
+   "z": -3.67
+  },
+  {
    "equip": "DURÁN MAQUINARIA ENSINO",
    "rival": "MEINS AVENIDA",
    "metrica": "% pèrdues",
@@ -538,6 +624,19 @@
    "temps_mort": []
   },
   {
+   "id": 2522881,
+   "equip": "CADI LA SEU",
+   "punts": 9,
+   "de": "Q3 07:21",
+   "a": "Q3 04:44",
+   "marcador": "41-47 → 50-47",
+   "quintet": "A.DONARSKI / A.PALMA / L.SONTAG / M.AVIÑOA / M.MATA",
+   "quintet_rival": "C.GUERRERO / I.MARTIN / M.CONNER / Q.CASAS / U.ONYIAH",
+   "temps_mort": [
+    "Q3 05:43"
+   ]
+  },
+  {
    "id": 2522882,
    "equip": "DURÁN MAQUINARIA ENSINO",
    "punts": 9,
@@ -693,6 +792,46 @@
    "partits_previs": 13
   },
   {
+   "id": 2522881,
+   "equip": "CADI LA SEU",
+   "jugadora": "A. DONARSKI",
+   "min": 26.12,
+   "PT": 19,
+   "REB": 3,
+   "AS": 2,
+   "BP": 1,
+   "T2": "5/6",
+   "T3": "2/3",
+   "TL": "3/3",
+   "VAL": 21,
+   "pm": -8,
+   "doble_doble": false,
+   "TS": 0.921,
+   "VAL_mitjana": 9,
+   "z": 2.09,
+   "partits_previs": 13
+  },
+  {
+   "id": 2522881,
+   "equip": "SPAR GIRONA",
+   "jugadora": "U. ONYIAH",
+   "min": 24.37,
+   "PT": 14,
+   "REB": 8,
+   "AS": 1,
+   "BP": 1,
+   "T2": "5/7",
+   "T3": "0/0",
+   "TL": "4/6",
+   "VAL": 21,
+   "pm": 6,
+   "doble_doble": false,
+   "TS": 0.726,
+   "VAL_mitjana": 9.89,
+   "z": 1.81,
+   "partits_previs": 9
+  },
+  {
    "id": 2522883,
    "equip": "AZULMARINO MALLORCA PALMA",
    "jugadora": "S. KONE",
@@ -711,6 +850,26 @@
    "VAL_mitjana": 16.57,
    "z": 0.25,
    "partits_previs": 7
+  },
+  {
+   "id": 2522881,
+   "equip": "CADI LA SEU",
+   "jugadora": "N. NIARE",
+   "min": 22.57,
+   "PT": 11,
+   "REB": 7,
+   "AS": 0,
+   "BP": 0,
+   "T2": "4/7",
+   "T3": "0/0",
+   "TL": "3/3",
+   "VAL": 19,
+   "pm": -1,
+   "doble_doble": false,
+   "TS": 0.661,
+   "VAL_mitjana": 5.92,
+   "z": 2.57,
+   "partits_previs": 13
   },
   {
    "id": 2522882,
@@ -833,6 +992,26 @@
    "partits_previs": 12
   },
   {
+   "id": 2522881,
+   "equip": "CADI LA SEU",
+   "jugadora": "A. PALMA JORGE",
+   "min": 21.02,
+   "PT": 4,
+   "REB": 2,
+   "AS": 2,
+   "BP": 1,
+   "T2": "2/3",
+   "T3": "0/2",
+   "TL": "0/0",
+   "VAL": 1,
+   "pm": -3,
+   "doble_doble": false,
+   "TS": 0.4,
+   "VAL_mitjana": 8.62,
+   "z": -2.03,
+   "partits_previs": 13
+  },
+  {
    "id": 2522885,
    "equip": "HOZONO GLOBAL JAIRIS",
    "jugadora": "J. HOBBS",
@@ -915,6 +1094,24 @@
  ],
  "finals_ajustats": [
   {
+   "id": 2522881,
+   "equips": [
+    "CADI LA SEU",
+    "SPAR GIRONA"
+   ],
+   "marcador": [
+    76,
+    84
+   ],
+   "marge_a_5_min": -6,
+   "marge_minim": 4,
+   "clutch": {
+    "minuts": 1.5,
+    "parcial": "CADI LA SEU 0-5 SPAR GIRONA",
+    "destacada": "M. CONNER"
+   }
+  },
+  {
    "id": 2522886,
    "equips": [
     "INVERSUS GERNIKA BIZKAIA",
@@ -934,6 +1131,44 @@
   }
  ],
  "quintets": [
+  {
+   "id": 2522881,
+   "equip": "CADI LA SEU",
+   "mes_usat": {
+    "quintet": "A.DONARSKI / A.PALMA / L.SONTAG / M.AVIÑOA / M.MATA",
+    "minuts": 8.7,
+    "dif": 0
+   },
+   "millor": {
+    "quintet": "A.DONARSKI / A.PALMA / L.SONTAG / M.AVIÑOA / M.MATA",
+    "minuts": 8.7,
+    "dif": 0
+   },
+   "pitjor": {
+    "quintet": "A.ORSILI / L.RAVENTOS / M.MORALES / N.NIARE / P.MBU",
+    "minuts": 6.2,
+    "dif": -4
+   }
+  },
+  {
+   "id": 2522881,
+   "equip": "SPAR GIRONA",
+   "mes_usat": {
+    "quintet": "C.GUERRERO / I.MARTIN / M.CONNER / Q.CASAS / U.ONYIAH",
+    "minuts": 12.6,
+    "dif": 4
+   },
+   "millor": {
+    "quintet": "C.GUERRERO / I.MARTIN / M.CONNER / Q.CASAS / U.ONYIAH",
+    "minuts": 12.6,
+    "dif": 4
+   },
+   "pitjor": {
+    "quintet": "A.MERCERON / J.CAMILION / K.BELL / Q.CASAS / T.SENYUREK",
+    "minuts": 4.8,
+    "dif": 3
+   }
+  },
   {
    "id": 2522882,
    "equip": "DURÁN MAQUINARIA ENSINO",
@@ -1167,9 +1402,14 @@
    "D": 7
   },
   {
+   "equip": "SPAR GIRONA",
+   "V": 7,
+   "D": 7
+  },
+  {
    "equip": "CADI LA SEU",
    "V": 6,
-   "D": 7
+   "D": 8
   },
   {
    "equip": "INNOVA-TSN LEGANÉS",
@@ -1180,11 +1420,6 @@
    "equip": "INVERSUS GERNIKA BIZKAIA",
    "V": 6,
    "D": 8
-  },
-  {
-   "equip": "SPAR GIRONA",
-   "V": 6,
-   "D": 7
   },
   {
    "equip": "MOVISTAR ESTUDIANTES",

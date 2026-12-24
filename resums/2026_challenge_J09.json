@@ -72,6 +72,76 @@
    ]
   },
   {
+   "id": 2524520,
+   "equips": [
+    "CLUB JOVENTUT BADALONA",
+    "SEVILLA CAJASOL GARDENSTORE BALONCESTO"
+   ],
+   "marcador": [
+    85,
+    68
+   ],
+   "data": "23/12/2026",
+   "parcials": [
+    "14/18",
+    "23/15",
+    "26/21",
+    "22/14"
+   ],
+   "metriques": [
+    {
+     "PF": 85,
+     "PR": 68,
+     "poss": 72.56,
+     "ritme": 70.74,
+     "OER": 1.1714,
+     "DER": 0.9867,
+     "eFG": 0.4861,
+     "eFG_riv": 0.4918,
+     "pRO": 0.3429,
+     "pRD": 0.6286,
+     "pBP": 0.0276,
+     "pBP_riv": 0.1886,
+     "FTr": 0.3333,
+     "t3r": 0.4028,
+     "pT2": 0.3953,
+     "pT3": 0.4138,
+     "pTL": 0.625,
+     "pAS": 0.8966,
+     "RO": 12,
+     "BP": 2,
+     "BR": 8,
+     "AS": 26,
+     "net": 0.1848
+    },
+    {
+     "PF": 68,
+     "PR": 85,
+     "poss": 68.92,
+     "ritme": 70.74,
+     "OER": 0.9867,
+     "DER": 1.1714,
+     "eFG": 0.4918,
+     "eFG_riv": 0.4861,
+     "pRO": 0.3714,
+     "pRD": 0.6571,
+     "pBP": 0.1886,
+     "pBP_riv": 0.0276,
+     "FTr": 0.2951,
+     "t3r": 0.5082,
+     "pT2": 0.5,
+     "pT3": 0.3226,
+     "pTL": 0.4444,
+     "pAS": 0.48,
+     "RO": 13,
+     "BP": 13,
+     "BR": 0,
+     "AS": 12,
+     "net": -0.1848
+    }
+   ]
+  },
+  {
    "id": 2524521,
    "equips": [
     "MIPELLETYMAS B.F. LEON",
@@ -1078,6 +1148,38 @@
    "z": -2.98
   },
   {
+   "equip": "CLUB JOVENTUT BADALONA",
+   "rival": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
+   "metrica": "punts per possessió",
+   "valor": 1.1714,
+   "mitjana": 0.9468,
+   "z": 3.37
+  },
+  {
+   "equip": "CLUB JOVENTUT BADALONA",
+   "rival": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
+   "metrica": "% pèrdues",
+   "valor": 0.0276,
+   "mitjana": 0.2644,
+   "z": -3.96
+  },
+  {
+   "equip": "CLUB JOVENTUT BADALONA",
+   "rival": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
+   "metrica": "ritme",
+   "valor": 70.74,
+   "mitjana": 79.6286,
+   "z": -2.61
+  },
+  {
+   "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
+   "rival": "CLUB JOVENTUT BADALONA",
+   "metrica": "punts rebuts per possessió",
+   "valor": 1.1714,
+   "mitjana": 0.8249,
+   "z": 3.69
+  },
+  {
    "equip": "MIPELLETYMAS B.F. LEON",
    "rival": "DOMUSA TEKNIK ISB",
    "metrica": "ràtio de TL",
@@ -1424,6 +1526,15 @@
  ],
  "sorpreses": [
   {
+   "id": 2524520,
+   "guanyador": "CLUB JOVENTUT BADALONA",
+   "tipus": "guanya tirant pitjor",
+   "eFG": [
+    0.486,
+    0.492
+   ]
+  },
+  {
    "id": 2524521,
    "guanyador": "DOMUSA TEKNIK ISB",
    "tipus": "guanya tirant pitjor",
@@ -1674,6 +1785,19 @@
    "temps_mort": []
   },
   {
+   "id": 2524520,
+   "equip": "CLUB JOVENTUT BADALONA",
+   "punts": 9,
+   "de": "Q2 00:13",
+   "a": "Q3 08:37",
+   "marcador": "34-33 → 43-33",
+   "quintet": "C.PINTO / E.LORBEK / E.TRAWALLY / N.DIARRA / R.DE",
+   "quintet_rival": "A.BELLOSO / A.OROIS / I.GIMENEZ / L.VAN / M.DAVYDOVA",
+   "temps_mort": [
+    "Q3 09:12"
+   ]
+  },
+  {
    "id": 2524523,
    "equip": "OSES CONSTRUCCION",
    "punts": 9,
@@ -1737,6 +1861,19 @@
    "quintet_rival": "A.PEREZ / C.PEREZ / J.NAVARRO / L.SOARES / S.KOSAREVA",
    "temps_mort": [
     "Q4 09:03"
+   ]
+  },
+  {
+   "id": 2524520,
+   "equip": "CLUB JOVENTUT BADALONA",
+   "punts": 8,
+   "de": "Q4 08:54",
+   "a": "Q4 07:09",
+   "marcador": "65-56 → 73-56",
+   "quintet": "A.MICHEAUX / C.PINTO / E.TRAWALLY / N.DIARRA / R.DE",
+   "quintet_rival": "A.BELLOSO / A.PRIM / L.VAN / M.DAVYDOVA / T.SIDBERRY",
+   "temps_mort": [
+    "Q4 08:19"
    ]
   },
   {
@@ -1898,6 +2035,26 @@
    "VAL_mitjana": 17.5,
    "z": 1.41,
    "partits_previs": 6
+  },
+  {
+   "id": 2524520,
+   "equip": "CLUB JOVENTUT BADALONA",
+   "jugadora": "C. PINTO",
+   "min": 23.55,
+   "PT": 15,
+   "REB": 6,
+   "AS": 7,
+   "BP": 0,
+   "T2": "4/5",
+   "T3": "2/4",
+   "TL": "1/2",
+   "VAL": 27,
+   "pm": 19,
+   "doble_doble": false,
+   "TS": 0.759,
+   "VAL_mitjana": 14,
+   "z": 0.81,
+   "partits_previs": 7
   },
   {
    "id": 2524519,
@@ -2340,6 +2497,26 @@
    "partits_previs": 8
   },
   {
+   "id": 2524520,
+   "equip": "CLUB JOVENTUT BADALONA",
+   "jugadora": "R. DE LIMA VIEGAS LANEIRO",
+   "min": 26.57,
+   "PT": 16,
+   "REB": 1,
+   "AS": 8,
+   "BP": 0,
+   "T2": "3/8",
+   "T3": "3/6",
+   "TL": "1/1",
+   "VAL": 16,
+   "pm": 18,
+   "doble_doble": false,
+   "TS": 0.554,
+   "VAL_mitjana": 4.4,
+   "z": 4.82,
+   "partits_previs": 5
+  },
+  {
    "id": 2524526,
    "equip": "MELILLA CIUDAD DEL DEPORTE LA SALLE",
    "jugadora": "L. MOYA BLANCH",
@@ -2657,6 +2834,26 @@
    "TS": 0.342,
    "VAL_mitjana": 25.25,
    "z": -2.3,
+   "partits_previs": 8
+  },
+  {
+   "id": 2524520,
+   "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
+   "jugadora": "T. SIDBERRY",
+   "min": 19.02,
+   "PT": 4,
+   "REB": 4,
+   "AS": 1,
+   "BP": 3,
+   "T2": "2/3",
+   "T3": "0/1",
+   "TL": "0/0",
+   "VAL": 3,
+   "pm": -8,
+   "doble_doble": false,
+   "TS": 0.5,
+   "VAL_mitjana": 19.75,
+   "z": -2.74,
    "partits_previs": 8
   },
   {
@@ -3037,6 +3234,44 @@
    "pitjor": {
     "quintet": "A.ZUÑIGA / D.REIS / F.PARRA / L.VINDEL / S.GALERON",
     "minuts": 4.2,
+    "dif": -3
+   }
+  },
+  {
+   "id": 2524520,
+   "equip": "CLUB JOVENTUT BADALONA",
+   "mes_usat": {
+    "quintet": "A.MICHEAUX / C.PINTO / E.TRAWALLY / N.DIARRA / R.DE",
+    "minuts": 6.6,
+    "dif": 15
+   },
+   "millor": {
+    "quintet": "A.MICHEAUX / C.PINTO / E.TRAWALLY / N.DIARRA / R.DE",
+    "minuts": 6.6,
+    "dif": 15
+   },
+   "pitjor": {
+    "quintet": "A.MICHEAUX / C.PINTO / E.TRAWALLY / P.SARAVIA / R.DE",
+    "minuts": 6.0,
+    "dif": 0
+   }
+  },
+  {
+   "id": 2524520,
+   "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
+   "mes_usat": {
+    "quintet": "A.MARTIN / A.OROIS / I.GIMENEZ / L.VAN / M.DAVYDOVA",
+    "minuts": 6.2,
+    "dif": -3
+   },
+   "millor": {
+    "quintet": "A.MARTIN / A.PRIM / A.TRAORE / L.VAN / T.SIDBERRY",
+    "minuts": 4.6,
+    "dif": 3
+   },
+   "pitjor": {
+    "quintet": "A.MARTIN / A.OROIS / I.GIMENEZ / L.VAN / M.DAVYDOVA",
+    "minuts": 6.2,
     "dif": -3
    }
   },
@@ -3566,11 +3801,11 @@
   {
    "equip": "SEVILLA CAJASOL GARDENSTORE BALONCESTO",
    "V": 9,
-   "D": 0
+   "D": 1
   },
   {
    "equip": "CLUB JOVENTUT BADALONA",
-   "V": 7,
+   "V": 8,
    "D": 1
   },
   {

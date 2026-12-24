@@ -651,7 +651,7 @@
    "a": "Q1 07:15",
    "marcador": "0-0 → 0-10",
    "quintet": "A.COULIBALY / J.LEGARRETA / M.CUESTA / M.PEREIRA / N.SARASUA",
-   "quintet_rival": "A.COMA / B.RIBAS / H.CONDOM / J.FERNANDEZ / M.CARBO",
+   "quintet_rival": "A.COMA / B.RIBAS / H.CONDOM / J.FERNANDEZ COLOMER / M.CARBO",
    "temps_mort": [
     "Q1 07:44"
    ]
@@ -1387,12 +1387,12 @@
    "id": 2524942,
    "equip": "GEIEG PACISA",
    "mes_usat": {
-    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ COLOMER / R.CALVET",
     "minuts": 6.4,
     "dif": 9
    },
    "millor": {
-    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ / R.CALVET",
+    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ COLOMER / R.CALVET",
     "minuts": 6.4,
     "dif": 9
    },

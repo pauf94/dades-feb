@@ -635,7 +635,7 @@
    "a": "Q4 05:53",
    "marcador": "54-48 → 63-48",
    "quintet": "A.DUDA / A.SANCHEZ / J.FARRANDO / M.BAUTISTA / S.OSORIO",
-   "quintet_rival": "A.COMA / B.RIBAS / J.FERNANDEZ / M.CARBO / N.MITJANAS",
+   "quintet_rival": "A.COMA / B.RIBAS / J.FERNANDEZ PINSACH / M.CARBO / N.MITJANAS",
    "temps_mort": [
     "Q4 05:59"
    ]
@@ -1120,17 +1120,17 @@
    "id": 2524896,
    "equip": "GEIEG PACISA",
    "mes_usat": {
-    "quintet": "A.COMA / B.RIBAS / J.FERNANDEZ / M.CARBO / N.MITJANAS",
+    "quintet": "A.COMA / B.RIBAS / J.FERNANDEZ PINSACH / M.CARBO / N.MITJANAS",
     "minuts": 6.1,
     "dif": 4
    },
    "millor": {
-    "quintet": "A.COMA / B.RIBAS / J.FERNANDEZ / M.CARBO / N.MITJANAS",
+    "quintet": "A.COMA / B.RIBAS / J.FERNANDEZ PINSACH / M.CARBO / N.MITJANAS",
     "minuts": 6.1,
     "dif": 4
    },
    "pitjor": {
-    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ / N.MITJANAS",
+    "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ PINSACH / N.MITJANAS",
     "minuts": 5.1,
     "dif": 0
    }

@@ -522,7 +522,7 @@
    "de": "Q4 04:44",
    "a": "Q4 00:48",
    "marcador": "70-55 → 83-55",
-   "quintet": "A.COMA / J.FERNANDEZ / J.FERNANDEZ / M.CARBO / R.CALVET",
+   "quintet": "A.COMA / J.FERNANDEZ COLOMER / J.FERNANDEZ PINSACH / M.CARBO / R.CALVET",
    "quintet_rival": "C.FERNANDEZ / L.LACAMBRA / M.MUÑOZ / M.URBANO / Q.UBIA",
    "temps_mort": [
     "Q4 03:27"
@@ -587,7 +587,7 @@
    "de": "Q1 08:45",
    "a": "Q1 06:01",
    "marcador": "0-4 → 11-4",
-   "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ / R.CALVET",
+   "quintet": "A.COMA / B.RIBAS / C.CALVET / J.FERNANDEZ PINSACH / R.CALVET",
    "quintet_rival": "L.LACAMBRA / M.MUÑOZ / M.URBANO / M.VILAFRANCA / Q.UBIA",
    "temps_mort": []
   },
@@ -598,7 +598,7 @@
    "de": "Q1 02:48",
    "a": "Q1 01:11",
    "marcador": "13-8 → 24-8",
-   "quintet": "A.COMA / H.CONDOM / J.FERNANDEZ / M.CARBO / N.MITJANAS",
+   "quintet": "A.COMA / H.CONDOM / J.FERNANDEZ COLOMER / M.CARBO / N.MITJANAS",
    "quintet_rival": "A.COSTA / C.FERNANDEZ / J.TORREÑO / M.VILA / M.ZARZUELO",
    "temps_mort": []
   },
@@ -610,7 +610,7 @@
    "a": "Q2 03:35",
    "marcador": "30-16 → 30-27",
    "quintet": "B.COLLADO / J.TORREÑO / L.LACAMBRA / N.SOLER / Q.UBIA",
-   "quintet_rival": "A.COMA / B.RIBAS / C.MORENO / J.FERNANDEZ / R.CALVET",
+   "quintet_rival": "A.COMA / B.RIBAS / C.MORENO / J.FERNANDEZ PINSACH / R.CALVET",
    "temps_mort": [
     "Q2 04:00"
    ]
@@ -1225,17 +1225,17 @@
    "id": 2524890,
    "equip": "GEIEG PACISA",
    "mes_usat": {
-    "quintet": "B.RIBAS / J.FERNANDEZ / J.FERNANDEZ / M.CARBO / N.MITJANAS",
+    "quintet": "B.RIBAS / J.FERNANDEZ COLOMER / J.FERNANDEZ PINSACH / M.CARBO / N.MITJANAS",
     "minuts": 4.4,
     "dif": 5
    },
    "millor": {
-    "quintet": "B.RIBAS / J.FERNANDEZ / J.FERNANDEZ / M.CARBO / N.MITJANAS",
+    "quintet": "B.RIBAS / J.FERNANDEZ COLOMER / J.FERNANDEZ PINSACH / M.CARBO / N.MITJANAS",
     "minuts": 4.4,
     "dif": 5
    },
    "pitjor": {
-    "quintet": "B.RIBAS / J.FERNANDEZ / J.FERNANDEZ / M.CARBO / N.MITJANAS",
+    "quintet": "B.RIBAS / J.FERNANDEZ COLOMER / J.FERNANDEZ PINSACH / M.CARBO / N.MITJANAS",
     "minuts": 4.4,
     "dif": 5
    }

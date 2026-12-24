@@ -688,7 +688,7 @@
    "a": "Q1 02:22",
    "marcador": "0-0 → 15-0",
    "quintet": "A.SMYKOVSKAIA / B.ASENSIO / D.GARCIA / M.TERMENS / S.FERNANDEZ",
-   "quintet_rival": "A.COMA / B.RIBAS / C.MORENTE / H.CONDOM / J.FERNANDEZ",
+   "quintet_rival": "A.COMA / B.RIBAS / C.MORENTE / H.CONDOM / J.FERNANDEZ COLOMER",
    "temps_mort": [
     "Q1 06:07"
    ]
@@ -1264,7 +1264,7 @@
    "clutch": {
     "minuts": 0.6,
     "parcial": "MANRESA CBF A 0-2 HORBISA SPIRIT AUSARTA BARAKALDO",
-    "destacada": "R. KALAYDJIEV"
+    "destacada": "A. BARNEDA DE SANTOS"
    }
   },
   {
@@ -1366,17 +1366,17 @@
    "id": 2524957,
    "equip": "GEIEG PACISA",
    "mes_usat": {
-    "quintet": "A.COMA / C.MORENTE / H.CONDOM / J.FERNANDEZ / J.FERNANDEZ",
+    "quintet": "A.COMA / C.MORENTE / H.CONDOM / J.FERNANDEZ COLOMER / J.FERNANDEZ PINSACH",
     "minuts": 5.2,
     "dif": 3
    },
    "millor": {
-    "quintet": "A.COMA / C.MORENTE / H.CONDOM / J.FERNANDEZ / J.FERNANDEZ",
+    "quintet": "A.COMA / C.MORENTE / H.CONDOM / J.FERNANDEZ COLOMER / J.FERNANDEZ PINSACH",
     "minuts": 5.2,
     "dif": 3
    },
    "pitjor": {
-    "quintet": "B.RIBAS / C.CALVET / C.MORENTE / H.CONDOM / J.FERNANDEZ",
+    "quintet": "B.RIBAS / C.CALVET / C.MORENTE / H.CONDOM / J.FERNANDEZ COLOMER",
     "minuts": 4.9,
     "dif": -5
    }

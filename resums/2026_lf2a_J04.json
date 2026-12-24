@@ -550,7 +550,7 @@
    "a": "Q4 05:30",
    "marcador": "52-55 → 52-64",
    "quintet": "C.CASO / I.BAEZA / J.FORD / J.RUIZ / K.JAMES",
-   "quintet_rival": "C.RAMIREZ / L.GARCIA / M.CORREA / M.SANROMA / N.MURUGARREN",
+   "quintet_rival": "C.RAMIREZ / L.GARCIA BLANCO / M.CORREA / M.SANROMA / N.MURUGARREN",
    "temps_mort": [
     "Q4 06:53"
    ]
@@ -1165,17 +1165,17 @@
    "id": 2524722,
    "equip": "EL COCHINILLO SEGOVIANO SL",
    "mes_usat": {
-    "quintet": "L.GARCIA / M.SANROMA / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
+    "quintet": "L.GARCIA BLANCO / M.SANROMA / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
     "minuts": 6.4,
     "dif": 10
    },
    "millor": {
-    "quintet": "L.GARCIA / M.SANROMA / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
+    "quintet": "L.GARCIA BLANCO / M.SANROMA / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
     "minuts": 6.4,
     "dif": 10
    },
    "pitjor": {
-    "quintet": "C.RAMIREZ / L.GARCIA / M.CORREA / M.SANROMA / N.MURUGARREN",
+    "quintet": "C.RAMIREZ / L.GARCIA BLANCO / M.CORREA / M.SANROMA / N.MURUGARREN",
     "minuts": 4.4,
     "dif": -3
    }

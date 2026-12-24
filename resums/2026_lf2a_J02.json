@@ -563,7 +563,7 @@
    "de": "Q2 09:15",
    "a": "Q2 07:09",
    "marcador": "13-21 → 23-21",
-   "quintet": "C.RAMIREZ / L.GARCIA / M.SANROMA / N.MURUGARREN / P.HOYUELOS",
+   "quintet": "C.RAMIREZ / L.GARCIA BLANCO / M.SANROMA / N.MURUGARREN / P.HOYUELOS",
    "quintet_rival": "C.ALLER / L.OROSZ / M.GARCIA / S.HAMIDI / S.LLANOS",
    "temps_mort": []
   },
@@ -1169,17 +1169,17 @@
    "id": 2524709,
    "equip": "EL COCHINILLO SEGOVIANO SL",
    "mes_usat": {
-    "quintet": "C.RAMIREZ / L.GARCIA / L.GARCIA / N.HERNANDEZ / P.HOYUELOS",
+    "quintet": "C.RAMIREZ / L.GARCIA ANDURA / L.GARCIA BLANCO / N.HERNANDEZ / P.HOYUELOS",
     "minuts": 6.8,
     "dif": -8
    },
    "millor": {
-    "quintet": "C.RAMIREZ / L.GARCIA / M.SANROMA / N.HERNANDEZ / P.HOYUELOS",
+    "quintet": "C.RAMIREZ / L.GARCIA BLANCO / M.SANROMA / N.HERNANDEZ / P.HOYUELOS",
     "minuts": 5.4,
     "dif": 0
    },
    "pitjor": {
-    "quintet": "C.RAMIREZ / L.GARCIA / L.GARCIA / N.HERNANDEZ / P.HOYUELOS",
+    "quintet": "C.RAMIREZ / L.GARCIA ANDURA / L.GARCIA BLANCO / N.HERNANDEZ / P.HOYUELOS",
     "minuts": 6.8,
     "dif": -8
    }

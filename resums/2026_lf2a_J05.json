@@ -770,7 +770,7 @@
    "de": "Q2 09:39",
    "a": "Q2 05:12",
    "marcador": "18-14 → 18-25",
-   "quintet": "L.GARCIA / L.GARCIA / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
+   "quintet": "L.GARCIA ANDURA / L.GARCIA BLANCO / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
    "quintet_rival": "A.HERNANDEZ / A.MOYANO / E.DAVLAKOU / N.LAGO / T.BURKE",
    "temps_mort": [
     "Q2 05:42"
@@ -783,7 +783,7 @@
    "de": "Q4 03:48",
    "a": "Q4 00:59",
    "marcador": "64-67 → 64-78",
-   "quintet": "L.GARCIA / L.GARCIA / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
+   "quintet": "L.GARCIA ANDURA / L.GARCIA BLANCO / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
    "quintet_rival": "A.MOYANO / M.HOFSCHILD / N.LAGO / P.ASUMU / T.BURKE",
    "temps_mort": [
     "Q4 03:08",
@@ -1543,17 +1543,17 @@
    "id": 2524728,
    "equip": "EL COCHINILLO SEGOVIANO SL",
    "mes_usat": {
-    "quintet": "L.GARCIA / L.GARCIA / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
+    "quintet": "L.GARCIA ANDURA / L.GARCIA BLANCO / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
     "minuts": 8.4,
     "dif": 11
    },
    "millor": {
-    "quintet": "L.GARCIA / L.GARCIA / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
+    "quintet": "L.GARCIA ANDURA / L.GARCIA BLANCO / M.CORREA / N.HERNANDEZ / N.MURUGARREN",
     "minuts": 8.4,
     "dif": 11
    },
    "pitjor": {
-    "quintet": "C.RAMIREZ / L.GARCIA / M.SANROMA / N.HERNANDEZ / P.HOYUELOS",
+    "quintet": "C.RAMIREZ / L.GARCIA BLANCO / M.SANROMA / N.HERNANDEZ / P.HOYUELOS",
     "minuts": 4.7,
     "dif": -10
    }

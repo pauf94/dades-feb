@@ -60,7 +60,7 @@
   2524520
  ],
  "ids_method": 3,
- "generated": "2026-12-23T12:00:30.399602+00:00",
+ "generated": "2026-12-24T12:10:21.475963+00:00",
  "games": [
   {
    "id": 2524519,
@@ -78,9 +78,20 @@
   },
   {
    "id": 2524520,
-   "error": "sense_acta",
+   "teams": [
+    "CLUB JOVENTUT BADALONA",
+    "SEVILLA CAJASOL GARDENSTORE BALONCESTO"
+   ],
+   "score": [
+    85,
+    68
+   ],
+   "error": null,
    "date": "23/12/2026",
-   "fila": "CLUB JOVENTUT BADALONA - SEVILLA CAJASOL GARDENSTORE BALONCESTO *-* 23/12/2026 17:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2524521,
@@ -279,12 +290,6 @@
    "shots_ok": true
   }
  ],
- "pendents": [
-  {
-   "id": 2524520,
-   "date": "23/12/2026",
-   "fila": "CLUB JOVENTUT BADALONA - SEVILLA CAJASOL GARDENSTORE BALONCESTO *-* 23/12/2026 17:00"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }

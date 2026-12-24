@@ -1135,17 +1135,17 @@
    "id": 2524713,
    "equip": "EL COCHINILLO SEGOVIANO SL",
    "mes_usat": {
-    "quintet": "L.GARCIA / L.GARCIA / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
+    "quintet": "L.GARCIA ANDURA / L.GARCIA BLANCO / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
     "minuts": 7.4,
     "dif": -3
    },
    "millor": {
-    "quintet": "C.RAMIREZ / L.GARCIA / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
+    "quintet": "C.RAMIREZ / L.GARCIA BLANCO / N.HERNANDEZ / N.MURUGARREN / P.HOYUELOS",
     "minuts": 4.6,
     "dif": 6
    },
    "pitjor": {
-    "quintet": "C.RAMIREZ / L.GARCIA / L.GARCIA / N.HERNANDEZ / P.HOYUELOS",
+    "quintet": "C.RAMIREZ / L.GARCIA ANDURA / L.GARCIA BLANCO / N.HERNANDEZ / P.HOYUELOS",
     "minuts": 4.1,
     "dif": -5
    }
