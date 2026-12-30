@@ -59,98 +59,145 @@
  ],
  "desplacats": [],
  "ids_method": 3,
- "generated": "2026-12-28T19:44:38.410337+00:00",
+ "generated": "2026-12-30T12:30:20.618314+00:00",
  "games": [
   {
    "id": 2522887,
-   "error": "sense_acta",
+   "teams": [
+    "AZULMARINO MALLORCA PALMA",
+    "INNOVA-TSN LEGANÉS"
+   ],
+   "score": [
+    85,
+    81
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "AZULMARINO MALLORCA PALMA - INNOVA-TSN LEGANÉS *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522888,
-   "error": "sense_acta",
+   "teams": [
+    "SPAR GIRONA",
+    "BAXI FERROL"
+   ],
+   "score": [
+    85,
+    55
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "SPAR GIRONA - BAXI FERROL *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522889,
-   "error": "sense_acta",
+   "teams": [
+    "MIRAI EUSKOTREN",
+    "CADI LA SEU"
+   ],
+   "score": [
+    72,
+    50
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "MIRAI EUSKOTREN - CADI LA SEU *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522890,
-   "error": "sense_acta",
+   "teams": [
+    "IMPULSO 360 ESTEPONA",
+    "KUTXABANK ARASKI"
+   ],
+   "score": [
+    73,
+    61
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "IMPULSO 360 ESTEPONA - KUTXABANK ARASKI *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522891,
-   "error": "sense_acta",
+   "teams": [
+    "HOZONO GLOBAL JAIRIS",
+    "INVERSUS GERNIKA BIZKAIA"
+   ],
+   "score": [
+    85,
+    56
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "HOZONO GLOBAL JAIRIS - INVERSUS GERNIKA BIZKAIA *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522892,
-   "error": "sense_acta",
+   "teams": [
+    "CELTA FEMXA ZORKA",
+    "DURÁN MAQUINARIA ENSINO"
+   ],
+   "score": [
+    83,
+    78
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "CELTA FEMXA ZORKA - DURÁN MAQUINARIA ENSINO *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522893,
-   "error": "sense_acta",
+   "teams": [
+    "MEINS AVENIDA",
+    "MOVISTAR ESTUDIANTES"
+   ],
+   "score": [
+    77,
+    55
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "MEINS AVENIDA - MOVISTAR ESTUDIANTES *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   },
   {
    "id": 2522894,
-   "error": "sense_acta",
+   "teams": [
+    "CASADEMONT ZARAGOZA",
+    "VALENCIA B.C."
+   ],
+   "score": [
+    61,
+    90
+   ],
+   "error": null,
    "date": "29/12/2026",
-   "fila": "CASADEMONT ZARAGOZA - VALENCIA B.C. *-* 29/12/2026 20:00"
+   "pbp_ok": true,
+   "shots_ok": true,
+   "shot_mismatch": [],
+   "shot_orphans": []
   }
  ],
- "pendents": [
-  {
-   "id": 2522887,
-   "date": "29/12/2026",
-   "fila": "AZULMARINO MALLORCA PALMA - INNOVA-TSN LEGANÉS *-* 29/12/2026 20:00"
-  },
-  {
-   "id": 2522888,
-   "date": "29/12/2026",
-   "fila": "SPAR GIRONA - BAXI FERROL *-* 29/12/2026 20:00"
-  },
-  {
-   "id": 2522889,
-   "date": "29/12/2026",
-   "fila": "MIRAI EUSKOTREN - CADI LA SEU *-* 29/12/2026 20:00"
-  },
-  {
-   "id": 2522890,
-   "date": "29/12/2026",
-   "fila": "IMPULSO 360 ESTEPONA - KUTXABANK ARASKI *-* 29/12/2026 20:00"
-  },
-  {
-   "id": 2522891,
-   "date": "29/12/2026",
-   "fila": "HOZONO GLOBAL JAIRIS - INVERSUS GERNIKA BIZKAIA *-* 29/12/2026 20:00"
-  },
-  {
-   "id": 2522892,
-   "date": "29/12/2026",
-   "fila": "CELTA FEMXA ZORKA - DURÁN MAQUINARIA ENSINO *-* 29/12/2026 20:00"
-  },
-  {
-   "id": 2522893,
-   "date": "29/12/2026",
-   "fila": "MEINS AVENIDA - MOVISTAR ESTUDIANTES *-* 29/12/2026 20:00"
-  },
-  {
-   "id": 2522894,
-   "date": "29/12/2026",
-   "fila": "CASADEMONT ZARAGOZA - VALENCIA B.C. *-* 29/12/2026 20:00"
-  }
- ],
- "completa": false
+ "pendents": [],
+ "completa": true
 }
